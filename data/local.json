@@ -17,5 +17,33 @@
  },
  "Las Etnias": {
   "link": "https://en.wikipedia.org/wiki/Eduardo_Kobra"
+ },
+ "Guernica": {
+  "thumb": "img/guernica.jpg",
+  "full": "img/guernica.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:PicassoGuernica.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Pablo Picasso"
+ },
+ "The Two Fridas": {
+  "thumb": "img/the-two-fridas.jpg",
+  "full": "img/the-two-fridas.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:The_Two_Fridas.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Frida Kahlo"
+ },
+ "Autumn Rhythm (Number 30)": {
+  "thumb": "img/autumn-rhythm-number-30.jpg",
+  "full": "img/autumn-rhythm-number-30.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:Autumn_Rhythm.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Jackson Pollock"
+ },
+ "Michelle LaVaughn Robinson Obama": {
+  "thumb": "img/michelle-lavaughn-robinson-obama.jpg",
+  "full": "img/michelle-lavaughn-robinson-obama.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:Michelle_Obama_by_Amy_Sherald.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Amy Sherald"
  }
 }

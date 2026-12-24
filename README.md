@@ -14,4 +14,5 @@ To test locally, run `python3 -m http.server` and open http://localhost:8000.
 
 Each image keeps the licence of its source. `data/curated.json` records the credit and licence.
 The Liang Metanduno figure is CC BY-NC-ND 4.0, so it is for non-commercial use only.
-Five modern works have no freely licensed image, so the site shows a text card for each.
+Guernica, The Two Fridas, Autumn Rhythm and the Michelle Obama portrait are copyrighted. The repository copies their Wikipedia fair-use images. No free licence covers them on this site.
+Las Etnias has no image, so the site shows a text card.

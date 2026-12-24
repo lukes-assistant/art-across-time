@@ -1556,7 +1556,12 @@
   "note": "A monochrome protest against the bombing of a town.",
   "year": 1937,
   "id": "guernica",
-  "link": "https://en.wikipedia.org/wiki/Guernica_%28Picasso%29"
+  "link": "https://en.wikipedia.org/wiki/Guernica_%28Picasso%29",
+  "thumb": "img/guernica.jpg",
+  "full": "img/guernica.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:PicassoGuernica.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Pablo Picasso"
  },
  {
   "date": "1939",
@@ -1568,7 +1573,12 @@
   "note": "Two selves share one circulation.",
   "year": 1939,
   "id": "the-two-fridas",
-  "link": "https://en.wikipedia.org/wiki/The_Two_Fridas"
+  "link": "https://en.wikipedia.org/wiki/The_Two_Fridas",
+  "thumb": "img/the-two-fridas.jpg",
+  "full": "img/the-two-fridas.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:The_Two_Fridas.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Frida Kahlo"
  },
  {
   "date": "1942",
@@ -1597,7 +1607,12 @@
   "note": "Poured paint records the movement of the artist.",
   "year": 1950,
   "id": "autumn-rhythm-number-30",
-  "link": "https://en.wikipedia.org/wiki/Autumn_Rhythm_%28Number_30%29"
+  "link": "https://en.wikipedia.org/wiki/Autumn_Rhythm_%28Number_30%29",
+  "thumb": "img/autumn-rhythm-number-30.jpg",
+  "full": "img/autumn-rhythm-number-30.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:Autumn_Rhythm.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Jackson Pollock"
  },
  {
   "date": "1962",
@@ -1672,6 +1687,11 @@
   "note": "A grisaille face and a geometric gown renew state portraiture.",
   "year": 2018,
   "id": "michelle-lavaughn-robinson-obama",
-  "link": "https://en.wikipedia.org/wiki/First_Lady_Michelle_Obama_%28painting%29"
+  "link": "https://en.wikipedia.org/wiki/First_Lady_Michelle_Obama_%28painting%29",
+  "thumb": "img/michelle-lavaughn-robinson-obama.jpg",
+  "full": "img/michelle-lavaughn-robinson-obama.jpg",
+  "file_page": "https://en.wikipedia.org/wiki/File:Michelle_Obama_by_Amy_Sherald.jpg",
+  "license": "Copyrighted; Wikipedia fair-use copy",
+  "credit": "Amy Sherald"
  }
 ]
