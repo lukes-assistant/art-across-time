@@ -1,4 +1,21 @@
 {
- "Hand stencil, Liang Metanduno": {"thumb":"img/hand-stencil-liang-metanduno.jpg","full":"img/hand-stencil-liang-metanduno.jpg","link":"https://doi.org/10.1038/s41586-025-09968-y","file_page":"https://doi.org/10.1038/s41586-025-09968-y","license":"CC BY-NC-ND 4.0","credit":"Oktaviana et al. 2026, Nature, Fig. 2 (unmodified)"},
- "Pig and human-like figures, Leang Karampuang": {"thumb":"img/pig-leang-karampuang.jpg","full":"img/pig-leang-karampuang.jpg","link":"https://doi.org/10.1038/s41586-024-07541-7","file_page":"https://doi.org/10.1038/s41586-024-07541-7","license":"CC BY 4.0","credit":"Oktaviana et al. 2024, Nature, Fig. 3a (cropped; colours enhanced by the authors)"}
+ "Hand stencil, Liang Metanduno": {
+  "thumb": "img/hand-stencil-liang-metanduno.jpg",
+  "full": "img/hand-stencil-liang-metanduno.jpg",
+  "link": "https://doi.org/10.1038/s41586-025-09968-y",
+  "file_page": "https://doi.org/10.1038/s41586-025-09968-y",
+  "license": "CC BY-NC-ND 4.0",
+  "credit": "Oktaviana et al. 2026, Nature, Fig. 2 (unmodified)"
+ },
+ "Pig and human-like figures, Leang Karampuang": {
+  "thumb": "img/pig-leang-karampuang.jpg",
+  "full": "img/pig-leang-karampuang.jpg",
+  "link": "https://doi.org/10.1038/s41586-024-07541-7",
+  "file_page": "https://doi.org/10.1038/s41586-024-07541-7",
+  "license": "CC BY 4.0",
+  "credit": "Oktaviana et al. 2024, Nature, Fig. 3a (cropped; colours enhanced by the authors)"
+ },
+ "Las Etnias": {
+  "link": "https://en.wikipedia.org/wiki/Eduardo_Kobra"
+ }
 }
