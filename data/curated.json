@@ -14,7 +14,99 @@
   "full": "img/hand-stencil-liang-metanduno.jpg",
   "file_page": "https://doi.org/10.1038/s41586-025-09968-y",
   "license": "CC BY-NC-ND 4.0",
-  "credit": "Oktaviana et al. 2026, Nature, Fig. 2 (unmodified)"
+  "credit": "Oktaviana et al. 2026, Nature, Fig. 2 (unmodified)",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 99,
+     "score": 0.885
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.131
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.038
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.359
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 30,
+     "score": 0.036
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 15,
+     "score": 0.015
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   }
+  }
  },
  {
   "date": "c. 49,200 BCE or earlier",
@@ -31,7 +123,99 @@
   "full": "img/pig-leang-karampuang.jpg",
   "file_page": "https://doi.org/10.1038/s41586-024-07541-7",
   "license": "CC BY 4.0",
-  "credit": "Oktaviana et al. 2024, Nature, Fig. 3a (cropped; colours enhanced by the authors)"
+  "credit": "Oktaviana et al. 2024, Nature, Fig. 3a (cropped; colours enhanced by the authors)",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 99,
+     "score": 0.885
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.201
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.153
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.093
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 87,
+     "score": 0.374
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 35,
+     "score": 0.045
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   }
+  }
  },
  {
   "date": "c. 34,000 BCE",
@@ -48,7 +232,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg/1280px-Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Paintings_from_the_Chauvet_cave_(museum_replica).jpg",
   "license": "Public domain",
-  "credit": "HTO"
+  "credit": "HTO",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 96,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.209
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.505
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 95,
+     "score": 0.544
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.466
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 91,
+     "score": 0.45
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 100,
+     "score": 1.0
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   }
+  }
  },
  {
   "date": "c. 23,000 BCE",
@@ -65,7 +341,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Venus-de-Laussel-vue-generale-noir.jpg/1280px-Venus-de-Laussel-vue-generale-noir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Venus-de-Laussel-vue-generale-noir.jpg",
   "license": "CC BY 3.0",
-  "credit": "photo 120, œuvre dont l'auteur est mort depuis environ 25 000 ans"
+  "credit": "photo 120, œuvre dont l'auteur est mort depuis environ 25 000 ans",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 88,
+     "score": 0.209
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.022
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.093
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 82,
+     "score": 0.304
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.155
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 48,
+     "score": 0.074
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   }
+  }
  },
  {
   "date": "c. 15,000 BCE",
@@ -82,7 +450,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lascaux_painting.jpg/1280px-Lascaux_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
   "license": "Public domain",
-  "credit": "EU"
+  "credit": "EU",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 95,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.335
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 99,
+     "score": 0.808
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.569
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 94,
+     "score": 0.515
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.621
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.794
+    }
+   }
+  }
  },
  {
   "date": "c. 13,000 BCE",
@@ -99,7 +559,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg/1280px-9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
   "license": "CC BY-SA 3.0",
-  "credit": "Museo de Altamira y D. Rodríguez"
+  "credit": "Museo de Altamira y D. Rodríguez",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 93,
+     "score": 0.516
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 91,
+     "score": 0.274
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 98,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.433
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 88,
+     "score": 0.39
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.489
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 97,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 89,
+     "score": 0.397
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.602
+    }
+   }
+  }
  },
  {
   "date": "uncertain, perhaps c. 10,000 BCE",
@@ -116,7 +668,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bradshaw_rock_paintings.jpg/1280px-Bradshaw_rock_paintings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Bradshaw_rock_paintings.jpg",
   "license": "CC BY-SA 2.0",
-  "credit": "TimJN1"
+  "credit": "TimJN1",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 78,
+     "score": 0.099
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.145
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 76,
+     "score": 0.234
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.042
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   }
+  }
  },
  {
   "date": "c. 7300 BCE",
@@ -133,7 +777,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/SantaCruz-CuevaManos-P2210651b.jpg/1280px-SantaCruz-CuevaManos-P2210651b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
   "license": "Public domain",
-  "credit": "Mariano"
+  "credit": "Mariano",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.064
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.027
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.393
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.194
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 25,
+     "score": 0.029
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   }
+  }
  },
  {
   "date": "c. 3100 BCE",
@@ -150,7 +886,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Narmer_Palette.jpg/1280px-Narmer_Palette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Narmer_Palette.jpg",
   "license": "Public domain",
-  "credit": "anonymous"
+  "credit": "anonymous",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 97,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.114
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.061
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 96,
+     "score": 0.579
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.304
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   }
+  }
  },
  {
   "date": "c. 2500 BCE",
@@ -167,7 +995,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg/1280px-Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum,_London_(8747049029)_(2).jpg",
   "license": "CC BY 2.0",
-  "credit": "Denis Bourez from France"
+  "credit": "Denis Bourez from France",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.017
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.183
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.137
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   }
+  }
  },
  {
   "date": "c. 2400 BCE",
@@ -184,7 +1104,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Shiva_Pashupati.jpg/1280px-Shiva_Pashupati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Shiva_Pashupati.jpg",
   "license": "Public domain",
-  "credit": "unknown Indus Valley Civilization sealmaker from Mohenjodaro archaeological site"
+  "credit": "unknown Indus Valley Civilization sealmaker from Mohenjodaro archaeological site",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.047
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 65,
+     "score": 0.119
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.066
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.194
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.042
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   }
+  }
  },
  {
   "date": "c. 1600 BCE",
@@ -201,7 +1213,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Akrotiri_Spring_Fresco.jpg/1280px-Akrotiri_Spring_Fresco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Akrotiri_Spring_Fresco.jpg",
   "license": "CC0",
-  "credit": "Gleb Simonov"
+  "credit": "Gleb Simonov",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 48,
+     "score": 0.074
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 62,
+     "score": 0.027
+    },
+    "now": {
+     "rank": 42,
+     "score": -0.017
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.248
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.042
+    },
+    "now": {
+     "rank": 48,
+     "score": -0.016
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   }
+  }
  },
  {
   "date": "c. 1350 BCE",
@@ -218,7 +1322,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/TombofNebamun-2.jpg/1280px-TombofNebamun-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:TombofNebamun-2.jpg",
   "license": "Public domain",
-  "credit": ""
+  "credit": "",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 40,
+     "score": -0.022
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.248
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 50,
+     "score": 0.0
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.084
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.201
+    }
+   }
+  }
  },
  {
   "date": "c. 1275 BCE",
@@ -235,7 +1431,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/BD_Weighing_of_the_Heart.jpg/1280px-BD_Weighing_of_the_Heart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:BD_Weighing_of_the_Heart.jpg",
   "license": "Public domain",
-  "credit": "Photographed by the British Museum; original artist unknown"
+  "credit": "Photographed by the British Museum; original artist unknown",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.183
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.155
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.224
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   }
+  }
  },
  {
   "date": "c. 645 BCE",
@@ -252,7 +1540,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Exhibition_I_am_Ashurbanipal_king_of_the_world%2C_king_of_Assyria%2C_British_Museum_%2845972455081%29.jpg/1280px-Exhibition_I_am_Ashurbanipal_king_of_the_world%2C_king_of_Assyria%2C_British_Museum_%2845972455081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Exhibition_I_am_Ashurbanipal_king_of_the_world,_king_of_Assyria,_British_Museum_(45972455081).jpg",
   "license": "CC BY-SA 2.0",
-  "credit": "Carole Raddato from FRANKFURT, Germany"
+  "credit": "Carole Raddato from FRANKFURT, Germany",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 64,
+     "score": 0.033
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 96,
+     "score": 0.607
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.478
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.128
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.175
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 93,
+     "score": 0.516
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 97,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   }
+  }
  },
  {
   "date": "c. 575 BCE",
@@ -269,7 +1649,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg/1280px-Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Museo_de_P%C3%A9rgamo_05.jpg",
   "license": "CC BY-SA 4.0",
-  "credit": "LBM1948"
+  "credit": "LBM1948",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 82,
+     "score": 0.131
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.04
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 97,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.393
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.155
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.175
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   }
+  }
  },
  {
   "date": "c. 540 BCE",
@@ -286,7 +1758,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Exekias,_anfora_con_achille_e_aiace_che_giocano_a_dai,_castore_e_polluce,_da_vulci,_540-30_ac_ca._03.JPG",
   "license": "CC BY-SA 3.0",
   "credit": "Sailko",
-  "link": "https://commons.wikimedia.org/wiki/File:Exekias,_anfora_con_achille_e_aiace_che_giocano_a_dai,_castore_e_polluce,_da_vulci,_540-30_ac_ca._03.JPG"
+  "link": "https://commons.wikimedia.org/wiki/File:Exekias,_anfora_con_achille_e_aiace_che_giocano_a_dai,_castore_e_polluce,_da_vulci,_540-30_ac_ca._03.JPG",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.027
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.183
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 74,
+     "score": 0.214
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.137
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   }
+  }
  },
  {
   "date": "c. 515 BCE",
@@ -303,7 +1867,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Persepolis_stairs_of_the_Apadana_relief.jpg/1280px-Persepolis_stairs_of_the_Apadana_relief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Persepolis_stairs_of_the_Apadana_relief.jpg",
   "license": "CC BY-SA 3.0",
-  "credit": "Phillip Maiwald (Nikopol)"
+  "credit": "Phillip Maiwald (Nikopol)",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.064
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.004
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.164
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 66,
+     "score": 0.137
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.067
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 93,
+     "score": 0.516
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   }
+  }
  },
  {
   "date": "c. 475 BCE",
@@ -320,7 +1976,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Diver%2C_painting_from_the_covering_slab_of_the_Tomb_of_the_Diver%2C_470_BC%2C_Paestum_Archaeological_Museum_%28cropped%29.jpg/1280px-The_Diver%2C_painting_from_the_covering_slab_of_the_Tomb_of_the_Diver%2C_470_BC%2C_Paestum_Archaeological_Museum_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:The_Diver,_painting_from_the_covering_slab_of_the_Tomb_of_the_Diver,_470_BC,_Paestum_Archaeological_Museum_(cropped).jpg",
   "license": "CC BY-SA 2.0",
-  "credit": "Carole Raddato"
+  "credit": "Carole Raddato",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 30,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 25,
+     "score": -0.08
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.273
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 30,
+     "score": -0.174
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.016
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 30,
+     "score": 0.036
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   }
+  }
  },
  {
   "date": "c. 438 BCE",
@@ -337,7 +2085,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cavalcade_west_frieze_Parthenon_BM.jpg/1280px-Cavalcade_west_frieze_Parthenon_BM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Cavalcade_west_frieze_Parthenon_BM.jpg",
   "license": "Public domain",
-  "credit": "Unknown artistUnknown artist"
+  "credit": "Unknown artistUnknown artist",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.302
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.335
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.343
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 96,
+     "score": 0.579
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.544
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 97,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.602
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   }
+  }
  },
  {
   "date": "c. 168 BCE",
@@ -354,7 +2194,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mawangdui_silk_banner_from_tomb_no1.jpg/1280px-Mawangdui_silk_banner_from_tomb_no1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Mawangdui_silk_banner_from_tomb_no1.jpg",
   "license": "Public domain",
-  "credit": "anonymous"
+  "credit": "anonymous",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 38,
+     "score": 0.051
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.01
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.145
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 48,
+     "score": -0.016
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.0
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   }
+  }
  },
  {
   "date": "c. 200–100 BCE",
@@ -371,7 +2303,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Paracas_textile%2C_British_Museum.jpg/1280px-Paracas_textile%2C_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Paracas_textile,_British_Museum.jpg",
   "license": "CC BY-SA 4.0",
-  "credit": "Photograph by Mike Peel (www.mikepeel.net)."
+  "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 28,
+     "score": 0.033
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 35,
+     "score": -0.036
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.093
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 50,
+     "score": 0.0
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.084
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 48,
+     "score": 0.074
+    }
+   }
+  }
  },
  {
   "date": "c. 100 BCE",
@@ -388,7 +2412,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg/1280px-Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
   "license": "Public domain",
-  "credit": "Unknown authorUnknown author"
+  "credit": "Unknown authorUnknown author",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 95,
+     "score": 0.569
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.433
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.128
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.224
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 97,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   }
+  }
  },
  {
   "date": "c. 50 BCE",
@@ -405,7 +2521,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Fresque_des_myt%C3%A8res%2C_Pomp%C3%A9i.jpg/1280px-Fresque_des_myt%C3%A8res%2C_Pomp%C3%A9i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Fresque_des_myt%C3%A8res,_Pomp%C3%A9i.jpg",
   "license": "Public domain",
-  "credit": "Unknown authorUnknown author"
+  "credit": "Unknown authorUnknown author",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 40,
+     "score": -0.022
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.017
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 88,
+     "score": 0.393
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.343
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.042
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.101
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   }
+  }
  },
  {
   "date": "c. 100–150",
@@ -422,7 +2630,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Fayum-34.jpg/1280px-Fayum-34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Fayum-34.jpg",
   "license": "Public domain",
-  "credit": "Unknown authorUnknown author"
+  "credit": "Unknown authorUnknown author",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 25,
+     "score": 0.029
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 35,
+     "score": -0.036
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.478
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.042
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.084
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   }
+  }
  },
  {
   "date": "c. 480",
@@ -439,7 +2739,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg/1280px-Bodhisattva_Padmapani%2C_cave_1%2C_Ajanta%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Bodhisattva_Padmapani,_cave_1,_Ajanta,_India.jpg",
   "license": "Public domain",
-  "credit": "Unknown authorUnknown author"
+  "credit": "Unknown authorUnknown author",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.214
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.224
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.175
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   }
+  }
  },
  {
   "date": "c. 547",
@@ -456,7 +2848,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg",
   "license": "CC BY-SA 4.0",
-  "credit": "Petar Milošević"
+  "credit": "Petar Milošević",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.064
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.273
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.194
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.194
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 84,
+     "score": 0.302
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   }
+  }
  },
  {
   "date": "c. 600",
@@ -473,7 +2957,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Spas_vsederzhitel_sinay.jpg/1280px-Spas_vsederzhitel_sinay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg",
   "license": "Public domain",
-  "credit": "Unknown artistUnknown artist"
+  "credit": "Unknown artistUnknown artist",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.074
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.248
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.344
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.28
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   }
+  }
  },
  {
   "date": "c. 650",
@@ -490,7 +3066,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Yan_Liben._Thirteen_Emperors._Boston,_Museum_of_the_Fine_Arts.jpg",
   "license": "Public domain",
   "credit": "Yan Liben",
-  "link": "https://commons.wikimedia.org/wiki/File:Yan_Liben._Thirteen_Emperors._Boston,_Museum_of_the_Fine_Arts.jpg"
+  "link": "https://commons.wikimedia.org/wiki/File:Yan_Liben._Thirteen_Emperors._Boston,_Museum_of_the_Fine_Arts.jpg",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 22,
+     "score": 0.024
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.022
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.022
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 70,
+     "score": 0.164
+    },
+    "now": {
+     "rank": 35,
+     "score": -0.098
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.084
+    },
+    "now": {
+     "rank": 46,
+     "score": -0.033
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 74,
+     "score": 0.193
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   }
+  }
  },
  {
   "date": "c. 709",
@@ -507,7 +3175,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Yaxchilan_Lintel_24.jpg/1280px-Yaxchilan_Lintel_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Yaxchilan_Lintel_24.jpg",
   "license": "CC BY-SA 3.0",
-  "credit": ""
+  "credit": "",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 30,
+     "score": 0.036
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.01
+    },
+    "now": {
+     "rank": 38,
+     "score": -0.027
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.226
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 48,
+     "score": -0.016
+    },
+    "now": {
+     "rank": 46,
+     "score": -0.033
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 30,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   }
+  }
  },
  {
   "date": "c. 700–720",
@@ -524,7 +3284,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/LindisfarneFol27rIncipitMatt.jpg/1280px-LindisfarneFol27rIncipitMatt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg",
   "license": "Public domain",
-  "credit": "Eadfrith of Lindisfarne (presumed)"
+  "credit": "Eadfrith of Lindisfarne (presumed)",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 48,
+     "score": 0.074
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.022
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.204
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.128
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.101
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   }
+  }
  },
  {
   "date": "c. 750",
@@ -541,7 +3393,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Night_Shining_White_%E5%94%90_%E9%9F%93%E5%B9%B9_%E7%85%A7%E5%A4%9C%E7%99%BD%E5%9C%96_%E5%8D%B7.jpg/1280px-Night_Shining_White_%E5%94%90_%E9%9F%93%E5%B9%B9_%E7%85%A7%E5%A4%9C%E7%99%BD%E5%9C%96_%E5%8D%B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Night_Shining_White_%E5%94%90_%E9%9F%93%E5%B9%B9_%E7%85%A7%E5%A4%9C%E7%99%BD%E5%9C%96_%E5%8D%B7.jpg",
   "license": "Public domain",
-  "credit": "Han Gan 韓幹 (active ca. 742–756)"
+  "credit": "Han Gan 韓幹 (active ca. 742–756)",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 38,
+     "score": 0.051
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.064
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.017
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.127
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.224
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.155
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   }
+  }
  },
  {
   "date": "c. 800",
@@ -558,7 +3502,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/KellsFol034rChiRhoMonogram.jpg/1280px-KellsFol034rChiRhoMonogram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:KellsFol034rChiRhoMonogram.jpg",
   "license": "Public domain",
-  "credit": ""
+  "credit": "",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 58,
+     "score": 0.017
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.055
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 97,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.433
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.155
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.234
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.794
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   }
+  }
  },
  {
   "date": "c. 830",
@@ -575,7 +3611,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/1280px-Pradaksina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
   "license": "CC BY-SA 4.0",
-  "credit": "Heri nugroho"
+  "credit": "Heri nugroho",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.226
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.084
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.101
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   }
+  }
  },
  {
   "date": "c. 1000–1050",
@@ -592,7 +3720,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "credit": "Fan Kuan",
-  "link": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg"
+  "link": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.302
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.08
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 88,
+     "score": 0.393
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.093
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.466
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.28
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   }
+  }
  },
  {
   "date": "c. 1070",
@@ -609,7 +3829,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Odo_bayeux_tapestry.png/1280px-Odo_bayeux_tapestry.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png",
   "license": "Public domain",
-  "credit": ""
+  "credit": "",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 52,
+     "score": 0.004
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.055
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 82,
+     "score": 0.299
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.226
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.304
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   }
+  }
  },
  {
   "date": "c. 1130",
@@ -626,7 +3938,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Genji_emaki_azumaya.jpg/1280px-Genji_emaki_azumaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Genji_emaki_azumaya.jpg",
   "license": "Public domain",
-  "credit": "Imperial court in Kyoto"
+  "credit": "Imperial court in Kyoto",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.036
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 78,
+     "score": 0.248
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.016
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.28
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.175
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   }
+  }
  },
  {
   "date": "c. 1150",
@@ -643,7 +4047,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Apsara_Relief_Sculpture_on_Angkor_Wat_Temple_Wall_Feb_10_2000.jpg/1280px-Apsara_Relief_Sculpture_on_Angkor_Wat_Temple_Wall_Feb_10_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Apsara_Relief_Sculpture_on_Angkor_Wat_Temple_Wall_Feb_10_2000.jpg",
   "license": "CC BY-SA 4.0",
-  "credit": "Randy Levine"
+  "credit": "Randy Levine",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 48,
+     "score": -0.004
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 88,
+     "score": 0.393
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.183
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 58,
+     "score": 0.067
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.042
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   }
+  }
  },
  {
   "date": "c. 1150–1200",
@@ -660,7 +4156,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Chouju_sumo2.jpg/1280px-Chouju_sumo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Chouju_sumo2.jpg",
   "license": "Public domain",
-  "credit": "Kyoto National Museum"
+  "credit": "Kyoto National Museum",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.055
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.248
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.155
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.194
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   }
+  }
  },
  {
   "date": "c. 1200–1250",
@@ -677,7 +4265,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dresden_Codex_pp.58-62_78.jpg/1280px-Dresden_Codex_pp.58-62_78.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Dresden_Codex_pp.58-62_78.jpg",
   "license": "Public domain",
-  "credit": "Unknown authorUnknown author"
+  "credit": "Unknown authorUnknown author",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 25,
+     "score": 0.029
+    },
+    "now": {
+     "rank": 30,
+     "score": 0.036
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 30,
+     "score": -0.055
+    },
+    "now": {
+     "rank": 35,
+     "score": -0.036
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 60,
+     "score": 0.077
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.032
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 40,
+     "score": -0.084
+    },
+    "now": {
+     "rank": 48,
+     "score": -0.016
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 20,
+     "score": 0.022
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   }
+  }
  },
  {
   "date": "1237",
@@ -694,7 +4374,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Slaves_Zadib_Yemen_13th_century_BNF_Paris.jpg/1280px-Slaves_Zadib_Yemen_13th_century_BNF_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Slaves_Zadib_Yemen_13th_century_BNF_Paris.jpg",
   "license": "Public domain",
-  "credit": ""
+  "credit": "",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 22,
+     "score": 0.024
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.01
+    },
+    "now": {
+     "rank": 32,
+     "score": -0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 72,
+     "score": 0.183
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.061
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 48,
+     "score": -0.016
+    },
+    "now": {
+     "rank": 38,
+     "score": -0.102
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   }
+  }
  },
  {
   "date": "c. 1305",
@@ -711,7 +4483,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
   "license": "Public domain",
   "credit": "Giotto",
-  "link": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg"
+  "link": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 97,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 97,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.302
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 96,
+     "score": 0.607
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.299
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 97,
+     "score": 0.621
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.515
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   }
+  }
  },
  {
   "date": "1308–1311",
@@ -728,7 +4592,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Duccio_maesta1021.jpg/1280px-Duccio_maesta1021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Duccio_maesta1021.jpg",
   "license": "Public domain",
-  "credit": "Duccio di Buoninsegna"
+  "credit": "Duccio di Buoninsegna",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 82,
+     "score": 0.131
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.027
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 94,
+     "score": 0.534
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.145
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.194
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.101
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 93,
+     "score": 0.516
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   }
+  }
  },
  {
   "date": "1350",
@@ -745,7 +4701,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Ni_Zan_-_Six_Gentlemen.jpg/1280px-Ni_Zan_-_Six_Gentlemen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Ni_Zan_-_Six_Gentlemen.jpg",
   "license": "Public domain",
-  "credit": "Ni Zan"
+  "credit": "Ni Zan",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 15,
+     "score": 0.015
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.047
+    },
+    "now": {
+     "rank": 42,
+     "score": -0.017
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 45,
+     "score": -0.032
+    },
+    "now": {
+     "rank": 25,
+     "score": -0.163
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.155
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.0
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 35,
+     "score": 0.045
+    }
+   }
+  }
  },
  {
   "date": "c. 1411",
@@ -762,7 +4810,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Angelsatmamre-trinity-rublev-1410.jpg/1280px-Angelsatmamre-trinity-rublev-1410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Angelsatmamre-trinity-rublev-1410.jpg",
   "license": "Public domain",
-  "credit": "Andrei Rublev"
+  "credit": "Andrei Rublev",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.04
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 82,
+     "score": 0.299
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.183
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.28
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.234
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   }
+  }
  },
  {
   "date": "c. 1412–1416",
@@ -779,7 +4919,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg/1280px-Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg",
   "license": "Public domain",
-  "credit": "Limbourg brothers"
+  "credit": "Limbourg brothers",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.299
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 62,
+     "score": 0.101
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.155
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 93,
+     "score": 0.516
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   }
+  }
  },
  {
   "date": "1434",
@@ -796,7 +5028,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/1280px-The_Arnolfini_portrait_%281434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg",
   "license": "Public domain",
-  "credit": "Jan van Eyck"
+  "credit": "Jan van Eyck",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.165
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 96,
+     "score": 0.607
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.393
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 88,
+     "score": 0.39
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.425
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   }
+  }
  },
  {
   "date": "1447",
@@ -813,7 +5137,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Dream_Journey_to_the_Peach_Blossom_Land.jpg/1280px-Dream_Journey_to_the_Peach_Blossom_Land.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Dream_Journey_to_the_Peach_Blossom_Land.jpg",
   "license": "Public domain",
-  "credit": "Ahn Gyeon"
+  "credit": "Ahn Gyeon",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 20,
+     "score": 0.022
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 30,
+     "score": -0.055
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.032
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.042
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.084
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   }
+  }
  },
  {
   "date": "c. 1485",
@@ -830,7 +5246,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
   "license": "Public domain",
-  "credit": "Sandro Botticelli"
+  "credit": "Sandro Botticelli",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.209
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.505
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.28
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.515
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   }
+  }
  },
  {
   "date": "c. 1470–1500",
@@ -847,7 +5355,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/SesshuShuutouTou.jpg/1280px-SesshuShuutouTou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:SesshuShuutouTou.jpg",
   "license": "Public domain",
-  "credit": "Sesshū Tōyō"
+  "credit": "Sesshū Tōyō",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 25,
+     "score": 0.029
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 68,
+     "score": 0.145
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.016
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.194
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.101
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   }
+  }
  },
  {
   "date": "c. 1495–1505",
@@ -864,7 +5464,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Unicorn_in_Captivity_%28from_the_Unicorn_Tapestries%29_MET_DP118991.jpg/1280px-The_Unicorn_in_Captivity_%28from_the_Unicorn_Tapestries%29_MET_DP118991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:The_Unicorn_in_Captivity_(from_the_Unicorn_Tapestries)_MET_DP118991.jpg",
   "license": "CC0",
-  "credit": ""
+  "credit": "",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 40,
+     "score": -0.022
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.359
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.042
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.042
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   }
+  }
  },
  {
   "date": "c. 1502–1521",
@@ -881,7 +5573,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Monolito_de_la_Piedra_del_Sol.jpg/1280px-Monolito_de_la_Piedra_del_Sol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Monolito_de_la_Piedra_del_Sol.jpg",
   "license": "CC BY-SA 3.0",
-  "credit": "El Comandante"
+  "credit": "El Comandante",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 50,
+     "score": 0.0
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.343
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.084
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.234
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   }
+  }
  },
  {
   "date": "c. 1503–1519",
@@ -898,7 +5682,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1280px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
   "license": "Public domain",
-  "credit": "Leonardo da Vinci"
+  "credit": "Leonardo da Vinci",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 100,
+     "score": 1.0
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.655
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.299
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.466
+    },
+    "now": {
+     "rank": 99,
+     "score": 0.76
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   }
+  }
  },
  {
   "date": "1504",
@@ -915,7 +5791,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg/1280px-Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Adam_and_Eve,_1504,_Engraving.jpg",
   "license": "Public domain",
-  "credit": "Albrecht Dürer"
+  "credit": "Albrecht Dürer",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.055
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.145
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 82,
+     "score": 0.304
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.175
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   }
+  }
  },
  {
   "date": "c. 1511",
@@ -932,7 +5900,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1280px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
   "license": "Public domain",
-  "credit": "Michelangelo"
+  "credit": "Michelangelo",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 99,
+     "score": 0.885
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 95,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.655
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 99,
+     "score": 0.808
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.569
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 97,
+     "score": 0.621
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.676
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   }
+  }
  },
  {
   "date": "1509–1511",
@@ -949,7 +6009,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
   "license": "Public domain",
-  "credit": "Raphael"
+  "credit": "Raphael",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.302
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.249
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 95,
+     "score": 0.569
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.393
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 93,
+     "score": 0.489
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.466
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 97,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.602
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   }
+  }
  },
  {
   "date": "c. 1530s",
@@ -966,7 +6118,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Court_of_Gayumars.jpg/1280px-The_Court_of_Gayumars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:The_Court_of_Gayumars.jpg",
   "license": "Public domain",
-  "credit": "Attributed to Sultan Muhammad"
+  "credit": "Attributed to Sultan Muhammad",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 28,
+     "score": 0.033
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 48,
+     "score": -0.004
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.273
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.128
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.042
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   }
+  }
  },
  {
   "date": "c. 1550–1600",
@@ -983,7 +6227,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Benin_brass_plaque_03_%28cropped%29.jpg/1280px-Benin_brass_plaque_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Benin_brass_plaque_03_(cropped).jpg",
   "license": "CC BY-SA 3.0",
-  "credit": ""
+  "credit": "",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 42,
+     "score": -0.017
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.017
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 82,
+     "score": 0.299
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.214
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.042
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.128
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 35,
+     "score": 0.045
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   }
+  }
  },
  {
   "date": "1565",
@@ -1000,7 +6336,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "credit": "Pieter Bruegel the Elder"
+  "credit": "Pieter Bruegel the Elder",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.085
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 88,
+     "score": 0.393
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.478
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 82,
+     "score": 0.304
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.304
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   }
+  }
  },
  {
   "date": "c. 1590",
@@ -1017,7 +6445,99 @@
   "link": "https://collections.vam.ac.uk/item/O9408/",
   "file_page": "https://collections.vam.ac.uk/item/O9408/",
   "license": "V&A terms of use",
-  "credit": "Victoria and Albert Museum, London"
+  "credit": "Victoria and Albert Museum, London",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 18,
+     "score": 0.019
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.01
+    },
+    "now": {
+     "rank": 25,
+     "score": -0.08
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 82,
+     "score": 0.299
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.093
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.042
+    },
+    "now": {
+     "rank": 35,
+     "score": -0.128
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   }
+  }
  },
  {
   "date": "c. 1599–1600",
@@ -1034,7 +6554,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/1280px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
   "license": "CC0",
-  "credit": "Gleb Simonov"
+  "credit": "Gleb Simonov",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 96,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.249
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 96,
+     "score": 0.607
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.359
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.466
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.425
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   }
+  }
  },
  {
   "date": "c. 1620",
@@ -1051,7 +6663,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Judit_decapitando_a_Holofernes%2C_por_Artemisia_Gentileschi.jpg/1280px-Judit_decapitando_a_Holofernes%2C_por_Artemisia_Gentileschi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg",
   "license": "Public domain",
-  "credit": "Artemisia Gentileschi"
+  "credit": "Artemisia Gentileschi",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.01
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.04
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.534
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 68,
+     "score": 0.155
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.214
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   }
+  }
  },
  {
   "date": "1642",
@@ -1068,7 +6772,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1280px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg",
   "license": "Public domain",
-  "credit": "Rembrandt"
+  "credit": "Rembrandt",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.022
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.131
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 88,
+     "score": 0.393
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.343
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.344
+    },
+    "now": {
+     "rank": 91,
+     "score": 0.444
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   }
+  }
  },
  {
   "date": "1656",
@@ -1085,7 +6881,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/1280px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
   "license": "Public domain",
-  "credit": "Diego Velázquez"
+  "credit": "Diego Velázquez",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.302
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 88,
+     "score": 0.393
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.273
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 93,
+     "score": 0.489
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.515
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.602
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   }
+  }
  },
  {
   "date": "c. 1665",
@@ -1102,7 +6990,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/1280px-1665_Girl_with_a_Pearl_Earring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
   "license": "Public domain",
-  "credit": "Johannes Vermeer"
+  "credit": "Johannes Vermeer",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 20,
+     "score": 0.022
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 15,
+     "score": -0.165
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.064
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 70,
+     "score": 0.164
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.478
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.359
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 87,
+     "score": 0.354
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   }
+  }
  },
  {
   "date": "c. 1705",
@@ -1119,7 +7099,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ogata_Korin_-_RED_AND_WHITE_PLUM_BLOSSOMS_%28National_Treasure%29_-_Google_Art_Project.jpg/1280px-Ogata_Korin_-_RED_AND_WHITE_PLUM_BLOSSOMS_%28National_Treasure%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Ogata_Korin_-_RED_AND_WHITE_PLUM_BLOSSOMS_(National_Treasure)_-_Google_Art_Project.jpg",
   "license": "Public domain",
-  "credit": "Ogata Kōrin"
+  "credit": "Ogata Kōrin",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 58,
+     "score": 0.106
+    },
+    "now": {
+     "rank": 48,
+     "score": 0.074
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 62,
+     "score": 0.027
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.248
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 64,
+     "score": 0.119
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   }
+  }
  },
  {
   "date": "c. 1750–1775",
@@ -1136,7 +7208,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/4_Radha_%28Bani_Thani%29%2C_Kishangarh%2C_ca._1750%2C_National_Museum_New_Delhi.jpg/1280px-4_Radha_%28Bani_Thani%29%2C_Kishangarh%2C_ca._1750%2C_National_Museum_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:4_Radha_(Bani_Thani),_Kishangarh,_ca._1750,_National_Museum_New_Delhi.jpg",
   "license": "Public domain",
-  "credit": "Eugene a"
+  "credit": "Eugene a",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 58,
+     "score": 0.106
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 28,
+     "score": 0.033
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 42,
+     "score": -0.017
+    },
+    "now": {
+     "rank": 35,
+     "score": -0.036
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 72,
+     "score": 0.183
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.077
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.042
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.084
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 76,
+     "score": 0.209
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   }
+  }
  },
  {
   "date": "c. 1767",
@@ -1153,7 +7317,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Swing_%28P430%29.jpg/1280px-The_Swing_%28P430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg",
   "license": "Public domain",
-  "credit": "Jean-Honoré Fragonard"
+  "credit": "Jean-Honoré Fragonard",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.201
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 52,
+     "score": 0.004
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 82,
+     "score": 0.299
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.273
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 55,
+     "score": 0.042
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.101
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   }
+  }
  },
  {
   "date": "1793",
@@ -1170,7 +7426,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/1280px-Death_of_Marat_by_David.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
   "license": "Public domain",
-  "credit": "Jacques-Louis David"
+  "credit": "Jacques-Louis David",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.064
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 93,
+     "score": 0.505
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.343
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.28
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.234
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   }
+  }
  },
  {
   "date": "1814",
@@ -1187,7 +7535,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/1280px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg",
   "license": "Public domain",
-  "credit": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya derivative work: Papa Lima Whiskey 2"
+  "credit": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya derivative work: Papa Lima Whiskey 2",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 98,
+     "score": 0.794
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.209
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 94,
+     "score": 0.534
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.478
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.425
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.425
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   }
+  }
  },
  {
   "date": "c. 1818",
@@ -1204,7 +7644,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
   "license": "Public domain",
-  "credit": "Caspar David Friedrich"
+  "credit": "Caspar David Friedrich",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 25,
+     "score": 0.029
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 30,
+     "score": -0.055
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.08
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 75,
+     "score": 0.214
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.359
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.128
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.304
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 87,
+     "score": 0.354
+    }
+   }
+  }
  },
  {
   "date": "1818–1819",
@@ -1221,7 +7753,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
   "license": "Public domain",
-  "credit": "Théodore Géricault"
+  "credit": "Théodore Géricault",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 78,
+     "score": 0.099
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.074
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 96,
+     "score": 0.607
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.393
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.28
+    },
+    "now": {
+     "rank": 77,
+     "score": 0.246
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.201
+    }
+   }
+  }
  },
  {
   "date": "c. 1831",
@@ -1238,7 +7862,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
   "license": "Public domain",
-  "credit": "Katsushika Hokusai"
+  "credit": "Katsushika Hokusai",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 99,
+     "score": 0.885
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.335
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.607
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.425
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.544
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   }
+  }
  },
  {
   "date": "1838",
@@ -1255,7 +7971,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Boulevard_du_Temple_by_Daguerre.jpg/1280px-Boulevard_du_Temple_by_Daguerre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg",
   "license": "Public domain",
-  "credit": "Louis Daguerre"
+  "credit": "Louis Daguerre",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.602
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 95,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.114
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.066
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.466
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.304
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 30,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 18,
+     "score": 0.019
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 20,
+     "score": 0.022
+    },
+    "now": {
+     "rank": 10,
+     "score": 0.01
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   }
+  }
  },
  {
   "date": "1857",
@@ -1272,7 +8080,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg/1280px-Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg",
   "license": "Public domain",
-  "credit": "Utagawa Hiroshige"
+  "credit": "Utagawa Hiroshige",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 58,
+     "score": 0.106
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.064
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 82,
+     "score": 0.299
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.273
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.194
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.214
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 86,
+     "score": 0.335
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.136
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   }
+  }
  },
  {
   "date": "1857",
@@ -1289,7 +8189,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
   "license": "Public domain",
-  "credit": "Jean-François Millet"
+  "credit": "Jean-François Millet",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 62,
+     "score": 0.027
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.022
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 68,
+     "score": 0.145
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.119
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.137
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   }
+  }
  },
  {
   "date": "1863",
@@ -1306,7 +8298,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg/1280px-Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg",
   "license": "Public domain",
-  "credit": "Édouard Manet"
+  "credit": "Édouard Manet",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.178
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.164
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.425
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.344
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   }
+  }
  },
  {
   "date": "1872",
@@ -1323,7 +8407,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1280px-Monet_-_Impression%2C_Sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
   "license": "Public domain",
-  "credit": "Claude Monet"
+  "credit": "Claude Monet",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 88,
+     "score": 0.209
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.249
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 62,
+     "score": 0.093
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.077
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.466
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.425
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 35,
+     "score": 0.045
+    },
+    "now": {
+     "rank": 30,
+     "score": 0.036
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   }
+  }
  },
  {
   "date": "1884–1886",
@@ -1340,7 +8516,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/1280px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
   "license": "Public domain",
-  "credit": "Georges Seurat"
+  "credit": "Georges Seurat",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.114
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 88,
+     "score": 0.393
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.273
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 82,
+     "score": 0.304
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.304
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   }
+  }
  },
  {
   "date": "1889",
@@ -1357,7 +8625,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/VanGogh-starry_night_ballance1.jpg/1280px-VanGogh-starry_night_ballance1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg",
   "license": "Public domain",
-  "credit": "Vincent van Gogh"
+  "credit": "Vincent van Gogh",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 10,
+     "score": 0.01
+    },
+    "now": {
+     "rank": 99,
+     "score": 0.885
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 10,
+     "score": -0.249
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.374
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 75,
+     "score": 0.214
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.655
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 80,
+     "score": 0.28
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.579
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.794
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.794
+    }
+   }
+  }
  },
  {
   "date": "1891",
@@ -1374,7 +8734,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Lautrec_moulin_rouge,_la_goulue_(poster)_1891.jpg",
   "license": "Public domain",
   "credit": "Henri de Toulouse-Lautrec",
-  "link": "https://commons.wikimedia.org/wiki/File:Lautrec_moulin_rouge,_la_goulue_(poster)_1891.jpg"
+  "link": "https://commons.wikimedia.org/wiki/File:Lautrec_moulin_rouge,_la_goulue_(poster)_1891.jpg",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.183
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.137
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   }
+  }
  },
  {
   "date": "1893",
@@ -1391,7 +8843,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/1280px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
   "license": "Public domain",
-  "credit": "Edvard Munch"
+  "credit": "Edvard Munch",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 94,
+     "score": 0.556
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 98,
+     "score": 0.794
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.302
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 92,
+     "score": 0.478
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.534
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.425
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.515
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 35,
+     "score": 0.045
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 95,
+     "score": 0.602
+    }
+   }
+  }
  },
  {
   "date": "1897–1898",
@@ -1408,7 +8952,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg/1280px-Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_(1897-98).jpg",
   "license": "Public domain",
-  "credit": "Paul Gauguin"
+  "credit": "Paul Gauguin",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 35,
+     "score": 0.045
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 40,
+     "score": -0.022
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.004
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 75,
+     "score": 0.214
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.145
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 62,
+     "score": 0.101
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.084
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   }
+  }
  },
  {
   "date": "c. 1895–1898",
@@ -1425,7 +9061,99 @@
   "full": "https://upload.wikimedia.org/wikipedia/commons/3/36/PowersBibleQuilt_1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "file_page": "https://commons.wikimedia.org/wiki/File:PowersBibleQuilt_1898.jpg",
   "license": "Public domain",
-  "credit": "Original uploader was Jreferee at en.wikipedia"
+  "credit": "Original uploader was Jreferee at en.wikipedia",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 25,
+     "score": 0.029
+    },
+    "now": {
+     "rank": 30,
+     "score": 0.036
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 15,
+     "score": -0.165
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 68,
+     "score": 0.145
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.127
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 40,
+     "score": -0.084
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.016
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 58,
+     "score": 0.106
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   }
+  }
  },
  {
   "date": "1907–1908",
@@ -1442,7 +9170,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/1280px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
   "license": "Public domain",
-  "credit": "Gustav Klimt"
+  "credit": "Gustav Klimt",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.481
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.022
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.055
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 90,
+     "score": 0.433
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.478
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 72,
+     "score": 0.194
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.304
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 95,
+     "score": 0.602
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   }
+  }
  },
  {
   "date": "1915",
@@ -1459,7 +9279,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_1907_-_Altarpiece_-_No_1_-_Group_X_-_Altarpieces.jpg",
   "license": "Public domain",
   "credit": "Hilma af Klint",
-  "link": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_1907_-_Altarpiece_-_No_1_-_Group_X_-_Altarpieces.jpg"
+  "link": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_1907_-_Altarpiece_-_No_1_-_Group_X_-_Altarpieces.jpg",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 2,
+     "score": 0.002
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 2,
+     "score": -0.655
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.327
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 50,
+     "score": 0.0
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.137
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 78,
+     "score": 0.228
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 48,
+     "score": 0.074
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   }
+  }
  },
  {
   "date": "1915",
@@ -1476,7 +9388,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg/1280px-Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg",
   "license": "Public domain",
-  "credit": "Kazimir Malevich"
+  "credit": "Kazimir Malevich",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 97,
+     "score": 0.718
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.249
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 40,
+     "score": -0.066
+    },
+    "now": {
+     "rank": 20,
+     "score": -0.197
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 92,
+     "score": 0.466
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.39
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 8,
+     "score": 0.008
+    },
+    "now": {
+     "rank": 8,
+     "score": 0.008
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 5,
+     "score": 0.005
+    },
+    "now": {
+     "rank": 4,
+     "score": 0.004
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   }
+  }
  },
  {
   "date": "1923",
@@ -1493,7 +9497,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg",
   "license": "Public domain",
   "credit": "Wassily Kandinsky",
-  "link": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg"
+  "link": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.201
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 36,
+     "score": 0.047
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 65,
+     "score": 0.036
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 68,
+     "score": 0.145
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.093
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.137
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   }
+  }
  },
  {
   "date": "1930",
@@ -1510,7 +9606,99 @@
   "file_page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
   "license": "Public domain",
   "credit": "Piet Mondrian",
-  "link": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg"
+  "link": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.318
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 75,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.165
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 50,
+     "score": 0.002
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.032
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.344
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.33
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 25,
+     "score": 0.029
+    },
+    "now": {
+     "rank": 15,
+     "score": 0.015
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   }
+  }
  },
  {
   "date": "1930",
@@ -1527,7 +9715,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Grant_Wood_-_American_Gothic_%281930%29.jpg/1280px-Grant_Wood_-_American_Gothic_%281930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Grant_Wood_-_American_Gothic_(1930).jpg",
   "license": "Public domain",
-  "credit": "Grant Wood"
+  "credit": "Grant Wood",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 35,
+     "score": -0.036
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.027
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 72,
+     "score": 0.183
+    },
+    "now": {
+     "rank": 75,
+     "score": 0.214
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.084
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.214
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.178
+    }
+   }
+  }
  },
  {
   "date": "1936",
@@ -1544,7 +9824,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/1280px-Lange-MigrantMother02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
   "license": "Public domain",
-  "credit": "Dorothea Lange"
+  "credit": "Dorothea Lange",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.249
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 72,
+     "score": 0.064
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 94,
+     "score": 0.534
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.433
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 82,
+     "score": 0.304
+    },
+    "now": {
+     "rank": 80,
+     "score": 0.28
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.422
+    }
+   }
+  }
  },
  {
   "date": "1937",
@@ -1561,7 +9933,99 @@
   "full": "img/guernica.jpg",
   "file_page": "https://en.wikipedia.org/wiki/File:PicassoGuernica.jpg",
   "license": "Copyrighted; Wikipedia fair-use copy",
-  "credit": "Pablo Picasso"
+  "credit": "Pablo Picasso",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 99,
+     "score": 0.885
+    },
+    "now": {
+     "rank": 99,
+     "score": 0.885
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 97,
+     "score": 0.718
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.516
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.249
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 95,
+     "score": 0.569
+    },
+    "now": {
+     "rank": 92,
+     "score": 0.478
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 93,
+     "score": 0.489
+    },
+    "now": {
+     "rank": 93,
+     "score": 0.489
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 75,
+     "score": 0.201
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.165
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 96,
+     "score": 0.655
+    }
+   }
+  }
  },
  {
   "date": "1939",
@@ -1578,7 +10042,99 @@
   "full": "img/the-two-fridas.jpg",
   "file_page": "https://en.wikipedia.org/wiki/File:The_Two_Fridas.jpg",
   "license": "Copyrighted; Wikipedia fair-use copy",
-  "credit": "Frida Kahlo"
+  "credit": "Frida Kahlo",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 88,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 30,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.228
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 25,
+     "score": -0.08
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.04
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.299
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 60,
+     "score": 0.084
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.175
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   }
+  }
  },
  {
   "date": "1942",
@@ -1595,7 +10151,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg/1280px-Nighthawks_by_Edward_Hopper_1942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg",
   "license": "Public domain",
-  "credit": "Edward Hopper"
+  "credit": "Edward Hopper",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 66,
+     "score": 0.142
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 40,
+     "score": -0.022
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.047
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 82,
+     "score": 0.299
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.299
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 70,
+     "score": 0.175
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.234
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.209
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 82,
+     "score": 0.274
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   }
+  }
  },
  {
   "date": "1950",
@@ -1612,7 +10260,99 @@
   "full": "img/autumn-rhythm-number-30.jpg",
   "file_page": "https://en.wikipedia.org/wiki/File:Autumn_Rhythm.jpg",
   "license": "Copyrighted; Wikipedia fair-use copy",
-  "credit": "Jackson Pollock"
+  "credit": "Jackson Pollock",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 38,
+     "score": 0.051
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.131
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 70,
+     "score": 0.164
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.066
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 85,
+     "score": 0.344
+    },
+    "now": {
+     "rank": 78,
+     "score": 0.256
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 35,
+     "score": 0.045
+    },
+    "now": {
+     "rank": 20,
+     "score": 0.022
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 38,
+     "score": 0.051
+    }
+   }
+  }
  },
  {
   "date": "1962",
@@ -1629,7 +10369,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg/1280px-Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg",
   "license": "Public domain",
-  "credit": "Brandon Fick"
+  "credit": "Brandon Fick",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 84,
+     "score": 0.302
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 74,
+     "score": 0.193
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 94,
+     "score": 0.374
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.249
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 60,
+     "score": 0.077
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.066
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 90,
+     "score": 0.425
+    },
+    "now": {
+     "rank": 85,
+     "score": 0.344
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 25,
+     "score": 0.029
+    },
+    "now": {
+     "rank": 28,
+     "score": 0.033
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 15,
+     "score": 0.015
+    },
+    "now": {
+     "rank": 12,
+     "score": 0.012
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   }
+  }
  },
  {
   "date": "1987 onward",
@@ -1646,7 +10478,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Aids_Quilt.jpg/1280px-Aids_Quilt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Aids_Quilt.jpg",
   "license": "Public domain",
-  "credit": "National Institutes of Health"
+  "credit": "National Institutes of Health",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 80,
+     "score": 0.249
+    },
+    "now": {
+     "rank": 82,
+     "score": 0.274
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 96,
+     "score": 0.655
+    },
+    "now": {
+     "rank": 94,
+     "score": 0.556
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.022
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 95,
+     "score": 0.569
+    },
+    "now": {
+     "rank": 90,
+     "score": 0.433
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 65,
+     "score": 0.128
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.101
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 90,
+     "score": 0.422
+    },
+    "now": {
+     "rank": 88,
+     "score": 0.374
+    }
+   }
+  }
  },
  {
   "date": "1990",
@@ -1663,7 +10587,99 @@
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bundesarchiv_B_145_Bild-F088809-0038%2C_Berlin%2C_East_Side_Gallery.jpg/1280px-Bundesarchiv_B_145_Bild-F088809-0038%2C_Berlin%2C_East_Side_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F088809-0038,_Berlin,_East_Side_Gallery.jpg",
   "license": "CC BY-SA 3.0 de",
-  "credit": "Joachim F. Thurn"
+  "credit": "Joachim F. Thurn",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 86,
+     "score": 0.335
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 85,
+     "score": 0.318
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.01
+    },
+    "now": {
+     "rank": 45,
+     "score": -0.01
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 85,
+     "score": 0.343
+    },
+    "now": {
+     "rank": 76,
+     "score": 0.226
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 50,
+     "score": 0.0
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.016
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 40,
+     "score": 0.055
+    },
+    "now": {
+     "rank": 40,
+     "score": 0.055
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   }
+  }
  },
  {
   "date": "2016",
@@ -1675,7 +10691,99 @@
   "note": "Faces from five continents fill a port-side wall.",
   "year": 2016,
   "id": "las-etnias",
-  "link": "https://en.wikipedia.org/wiki/Eduardo_Kobra"
+  "link": "https://en.wikipedia.org/wiki/Eduardo_Kobra",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 30,
+     "score": 0.036
+    },
+    "now": {
+     "rank": 28,
+     "score": 0.033
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 70,
+     "score": 0.165
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 65,
+     "score": 0.136
+    },
+    "now": {
+     "rank": 35,
+     "score": 0.045
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 30,
+     "score": -0.055
+    },
+    "now": {
+     "rank": 25,
+     "score": -0.08
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 80,
+     "score": 0.273
+    },
+    "now": {
+     "rank": 70,
+     "score": 0.164
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 50,
+     "score": 0.0
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.0
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 62,
+     "score": 0.122
+    },
+    "now": {
+     "rank": 60,
+     "score": 0.114
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 72,
+     "score": 0.178
+    },
+    "now": {
+     "rank": 68,
+     "score": 0.153
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 60,
+     "score": 0.114
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.08
+    }
+   }
+  }
  },
  {
   "date": "2018",
@@ -1692,6 +10800,98 @@
   "full": "img/michelle-lavaughn-robinson-obama.jpg",
   "file_page": "https://en.wikipedia.org/wiki/File:Michelle_Obama_by_Amy_Sherald.jpg",
   "license": "Copyrighted; Wikipedia fair-use copy",
-  "credit": "Amy Sherald"
+  "credit": "Amy Sherald",
+  "scores": {
+   "originality": {
+    "then": {
+     "rank": 50,
+     "score": 0.08
+    },
+    "now": {
+     "rank": 45,
+     "score": 0.066
+    }
+   },
+   "message": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 58,
+     "score": 0.106
+    }
+   },
+   "hype": {
+    "then": {
+     "rank": 92,
+     "score": 0.481
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.095
+    }
+   },
+   "impact": {
+    "then": {
+     "rank": 45,
+     "score": -0.01
+    },
+    "now": {
+     "rank": 40,
+     "score": -0.022
+    }
+   },
+   "first_impression": {
+    "then": {
+     "rank": 65,
+     "score": 0.119
+    },
+    "now": {
+     "rank": 55,
+     "score": 0.038
+    }
+   },
+   "lasting_impact": {
+    "then": {
+     "rank": 50,
+     "score": 0.0
+    },
+    "now": {
+     "rank": 50,
+     "score": 0.0
+    }
+   },
+   "aesthetic": {
+    "then": {
+     "rank": 55,
+     "score": 0.095
+    },
+    "now": {
+     "rank": 52,
+     "score": 0.085
+    }
+   },
+   "skill": {
+    "then": {
+     "rank": 68,
+     "score": 0.153
+    },
+    "now": {
+     "rank": 62,
+     "score": 0.122
+    }
+   },
+   "human_value": {
+    "then": {
+     "rank": 45,
+     "score": 0.066
+    },
+    "now": {
+     "rank": 42,
+     "score": 0.059
+    }
+   }
+  }
  }
 ]

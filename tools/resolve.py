@@ -77,3 +77,6 @@ for i,r in enumerate(sorted(rows,key=lambda r:int(r['year']))):
     out.append(o)
 json.dump(out,open('data/curated.json','w'),ensure_ascii=False,indent=1)
 print(len(out),sum('thumb' in o for o in out))
+
+import score
+score.main()
