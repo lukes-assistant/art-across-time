@@ -10,13 +10,13 @@ A static site that browses two-dimensional and low-relief art by year.
 
 Each work has nine criteria, scored "then" (against surviving art up to its creation) and "now" (in 2026).
 
-- `data/ranks.tsv` holds the percentile ranks, set by hand. Edit this file to change an opinion.
-- `tools/score.py` converts each rank into a value on the distribution of its criterion, and writes `data/curated.json`.
-- `data/criteria.json` records the distributions and ranges.
+- `data/scores.tsv` holds the 18 scores of each work, set by hand. Edit this file to change an opinion.
+- `data/criteria.json` records the range of each criterion and the distribution that all art follows for it.
+- `tools/score.py` copies the scores into `data/curated.json` without a transformation.
 
-The scores are opinions, not measurements. Works from 2016 onward have a lasting impact of 0.
+The scores are opinions. Works from 2016 onward have a lasting impact of 0.
 
-To add a work, add a row to `data/curation.tsv`, add its ranks to `data/ranks.tsv`, then run `tools/resolve.py` and `tools/thumbs.py` from the repository root.
+To add a work, add a row to `data/curation.tsv`, add its scores to `data/scores.tsv`, then run `tools/resolve.py` and `tools/thumbs.py` from the repository root.
 
 To test locally, run `python3 -m http.server` and open http://localhost:8000.
 

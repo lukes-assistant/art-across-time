@@ -1,89 +1,14 @@
 {
+ "note": "Each distribution describes the scores of all surviving art. A score is a direct judgement on that scale.",
  "criteria": [
-  {
-   "key": "originality",
-   "label": "Originality",
-   "distribution": "pareto",
-   "range": [
-    0,
-    1
-   ]
-  },
-  {
-   "key": "message",
-   "label": "Communication of message",
-   "distribution": "pareto",
-   "range": [
-    0,
-    1
-   ]
-  },
-  {
-   "key": "hype",
-   "label": "Public consciousness or hype",
-   "distribution": "pareto",
-   "range": [
-    0,
-    1
-   ]
-  },
-  {
-   "key": "impact",
-   "label": "Impact on artists and culture",
-   "distribution": "double_pareto",
-   "range": [
-    -1,
-    1
-   ]
-  },
-  {
-   "key": "first_impression",
-   "label": "First impression",
-   "distribution": "skewed_gaussian",
-   "range": [
-    -1,
-    1
-   ]
-  },
-  {
-   "key": "lasting_impact",
-   "label": "Lasting impact",
-   "distribution": "gaussian",
-   "range": [
-    -1,
-    1
-   ]
-  },
-  {
-   "key": "aesthetic",
-   "label": "Aesthetic value",
-   "distribution": "pareto",
-   "range": [
-    0,
-    1
-   ]
-  },
-  {
-   "key": "skill",
-   "label": "Evident skill or effort",
-   "distribution": "pareto",
-   "range": [
-    0,
-    1
-   ]
-  },
-  {
-   "key": "human_value",
-   "label": "General value to humanity",
-   "distribution": "pareto",
-   "range": [
-    0,
-    1
-   ]
-  }
- ],
- "pareto": {
-  "alpha": 1.16,
-  "bound_ratio": 10
- }
+  {"key": "originality", "label": "Originality", "distribution": "pareto", "range": [0, 1]},
+  {"key": "message", "label": "Communication of message", "distribution": "pareto", "range": [0, 1]},
+  {"key": "hype", "label": "Public consciousness or hype", "distribution": "pareto", "range": [0, 1]},
+  {"key": "impact", "label": "Impact on artists and culture", "distribution": "double_pareto", "range": [-1, 1]},
+  {"key": "first_impression", "label": "First impression", "distribution": "positively_skewed_gaussian", "range": [-1, 1]},
+  {"key": "lasting_impact", "label": "Lasting impact", "distribution": "symmetric_gaussian", "range": [-1, 1]},
+  {"key": "aesthetic", "label": "Aesthetic value", "distribution": "pareto", "range": [0, 1]},
+  {"key": "skill", "label": "Evident skill or effort", "distribution": "pareto", "range": [0, 1]},
+  {"key": "human_value", "label": "General value to humanity", "distribution": "pareto", "range": [0, 1]}
+ ]
 }

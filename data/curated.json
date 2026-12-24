@@ -17,94 +17,40 @@
   "credit": "Oktaviana et al. 2026, Nature, Fig. 2 (unmodified)",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 99,
-     "score": 0.885
-    }
+    "then": 1.0,
+    "now": 0.99
    },
    "message": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 1.0,
+    "now": 0.7
    },
    "hype": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 1.0,
+    "now": 0.72
    },
    "impact": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.131
-    }
+    "then": 1.0,
+    "now": 0.64
    },
    "first_impression": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.038
-    }
+    "then": 1.0,
+    "now": 0.1
    },
    "lasting_impact": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.359
-    }
+    "then": 1.0,
+    "now": 0.72
    },
    "aesthetic": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 30,
-     "score": 0.036
-    }
+    "then": 1.0,
+    "now": 0.3
    },
    "skill": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 15,
-     "score": 0.015
-    }
+    "then": 1.0,
+    "now": 0.15
    },
    "human_value": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 1.0,
+    "now": 0.97
    }
   }
  },
@@ -126,94 +72,40 @@
   "credit": "Oktaviana et al. 2024, Nature, Fig. 3a (cropped; colours enhanced by the authors)",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 99,
-     "score": 0.885
-    }
+    "then": 1.0,
+    "now": 0.99
    },
    "message": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 1.0,
+    "now": 0.8
    },
    "hype": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.201
-    }
+    "then": 1.0,
+    "now": 0.75
    },
    "impact": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.153
-    }
+    "then": 1.0,
+    "now": 0.68
    },
    "first_impression": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.093
-    }
+    "then": 1.0,
+    "now": 0.24
    },
    "lasting_impact": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 87,
-     "score": 0.374
-    }
+    "then": 1.0,
+    "now": 0.74
    },
    "aesthetic": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 1.0,
+    "now": 0.45
    },
    "skill": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 35,
-     "score": 0.045
-    }
+    "then": 1.0,
+    "now": 0.35
    },
    "human_value": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 1.0,
+    "now": 0.97
    }
   }
  },
@@ -235,94 +127,40 @@
   "credit": "HTO",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.99,
+    "now": 0.96
    },
    "message": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.96,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.98,
+    "now": 0.88
    },
    "impact": {
-    "then": {
-     "rank": 96,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.209
-    }
+    "then": 0.92,
+    "now": 0.76
    },
    "first_impression": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.505
-    }
+    "then": 1.0,
+    "now": 0.86
    },
    "lasting_impact": {
-    "then": {
-     "rank": 95,
-     "score": 0.544
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.466
-    }
+    "then": 0.9,
+    "now": 0.84
    },
    "aesthetic": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 91,
-     "score": 0.45
-    }
+    "then": 0.99,
+    "now": 0.91
    },
    "skill": {
-    "then": {
-     "rank": 100,
-     "score": 1.0
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 1.0,
+    "now": 0.9
    },
    "human_value": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.98,
+    "now": 0.96
    }
   }
  },
@@ -344,94 +182,40 @@
   "credit": "photo 120, œuvre dont l'auteur est mort depuis environ 25 000 ans",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.92,
+    "now": 0.85
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.9,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.9,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 88,
-     "score": 0.209
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.022
-    }
+    "then": 0.76,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.093
-    }
+    "then": 0.84,
+    "now": 0.24
    },
    "lasting_impact": {
-    "then": {
-     "rank": 82,
-     "score": 0.304
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.155
-    }
+    "then": 0.64,
+    "now": 0.36
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.9,
+    "now": 0.55
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 48,
-     "score": 0.074
-    }
+    "then": 0.92,
+    "now": 0.48
    },
    "human_value": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.92,
+    "now": 0.8
    }
   }
  },
@@ -453,94 +237,40 @@
   "credit": "EU",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.95,
+    "now": 0.9
    },
    "message": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.94,
+    "now": 0.8
    },
    "hype": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.99,
+    "now": 0.96
    },
    "impact": {
-    "then": {
-     "rank": 95,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.335
-    }
+    "then": 0.9,
+    "now": 0.86
    },
    "first_impression": {
-    "then": {
-     "rank": 99,
-     "score": 0.808
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.569
-    }
+    "then": 0.98,
+    "now": 0.9
    },
    "lasting_impact": {
-    "then": {
-     "rank": 94,
-     "score": 0.515
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.621
-    }
+    "then": 0.88,
+    "now": 0.94
    },
    "aesthetic": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.99,
+    "now": 0.93
    },
    "skill": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.99,
+    "now": 0.88
    },
    "human_value": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.794
-    }
+    "then": 0.98,
+    "now": 0.98
    }
   }
  },
@@ -562,94 +292,40 @@
   "credit": "Museo de Altamira y D. Rodríguez",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 93,
-     "score": 0.516
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.93,
+    "now": 0.88
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.85,
+    "now": 0.7
    },
    "hype": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.96,
+    "now": 0.9
    },
    "impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 91,
-     "score": 0.274
-    }
+    "then": 0.8,
+    "now": 0.82
    },
    "first_impression": {
-    "then": {
-     "rank": 98,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.433
-    }
+    "then": 0.96,
+    "now": 0.8
    },
    "lasting_impact": {
-    "then": {
-     "rank": 88,
-     "score": 0.39
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.489
-    }
+    "then": 0.76,
+    "now": 0.86
    },
    "aesthetic": {
-    "then": {
-     "rank": 97,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 89,
-     "score": 0.397
-    }
+    "then": 0.97,
+    "now": 0.89
    },
    "skill": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.98,
+    "now": 0.86
    },
    "human_value": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.602
-    }
+    "then": 0.95,
+    "now": 0.95
    }
   }
  },
@@ -671,94 +347,40 @@
   "credit": "TimJN1",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.92,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.82,
+    "now": 0.52
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.85,
+    "now": 0.4
    },
    "impact": {
-    "then": {
-     "rank": 78,
-     "score": 0.099
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.01
-    }
+    "then": 0.56,
+    "now": 0.15
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.145
-    }
+    "then": 0.8,
+    "now": 0.36
    },
    "lasting_impact": {
-    "then": {
-     "rank": 76,
-     "score": 0.234
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.042
-    }
+    "then": 0.52,
+    "now": 0.1
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.92,
+    "now": 0.7
    },
    "skill": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.88,
+    "now": 0.58
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.8,
+    "now": 0.72
    }
   }
  },
@@ -780,94 +402,40 @@
   "credit": "Mariano",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.6,
+    "now": 0.7
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.92,
+    "now": 0.85
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.85,
+    "now": 0.74
    },
    "impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.064
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.027
-    }
+    "then": 0.44,
+    "now": 0.24
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.393
-    }
+    "then": 0.84,
+    "now": 0.76
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.194
-    }
+    "then": 0.4,
+    "now": 0.44
    },
    "aesthetic": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.82,
+    "now": 0.78
    },
    "skill": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 25,
-     "score": 0.029
-    }
+    "then": 0.45,
+    "now": 0.25
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.85,
+    "now": 0.9
    }
   }
  },
@@ -889,94 +457,40 @@
   "credit": "anonymous",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.95,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.96,
+    "now": 0.78
    },
    "hype": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.92,
+    "now": 0.62
    },
    "impact": {
-    "then": {
-     "rank": 97,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.114
-    }
+    "then": 0.94,
+    "now": 0.6
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.061
-    }
+    "then": 0.8,
+    "now": 0.16
    },
    "lasting_impact": {
-    "then": {
-     "rank": 96,
-     "score": 0.579
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.304
-    }
+    "then": 0.92,
+    "now": 0.64
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.9,
+    "now": 0.65
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.92,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.85,
+    "now": 0.8
    }
   }
  },
@@ -998,94 +512,40 @@
   "credit": "Denis Bourez from France",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.9,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.85,
+    "now": 0.65
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.017
-    }
+    "then": 0.5,
+    "now": 0.16
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.183
-    }
+    "then": 0.8,
+    "now": 0.44
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.137
-    }
+    "then": 0.4,
+    "now": 0.32
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.9,
+    "now": 0.72
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.92,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.8,
+    "now": 0.74
    }
   }
  },
@@ -1107,94 +567,40 @@
   "credit": "unknown Indus Valley Civilization sealmaker from Mohenjodaro archaeological site",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.75,
+    "now": 0.62
    },
    "message": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.65,
+    "now": 0.42
    },
    "hype": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.6,
+    "now": 0.4
    },
    "impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.047
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.01
-    }
+    "then": 0.36,
+    "now": 0.25
    },
    "first_impression": {
-    "then": {
-     "rank": 65,
-     "score": 0.119
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.066
-    }
+    "then": 0.3,
+    "now": -0.2
    },
    "lasting_impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.194
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.042
-    }
+    "then": 0.44,
+    "now": 0.1
    },
    "aesthetic": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.7,
+    "now": 0.45
    },
    "skill": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.8,
+    "now": 0.5
    },
    "human_value": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.6,
+    "now": 0.55
    }
   }
  },
@@ -1216,94 +622,40 @@
   "credit": "Gleb Simonov",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.9,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.78,
+    "now": 0.55
    },
    "hype": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 48,
-     "score": 0.074
-    }
+    "then": 0.78,
+    "now": 0.48
    },
    "impact": {
-    "then": {
-     "rank": 62,
-     "score": 0.027
-    },
-    "now": {
-     "rank": 42,
-     "score": -0.017
-    }
+    "then": 0.24,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.248
-    }
+    "then": 0.84,
+    "now": 0.56
    },
    "lasting_impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.042
-    },
-    "now": {
-     "rank": 48,
-     "score": -0.016
-    }
+    "then": 0.1,
+    "now": -0.04
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.92,
+    "now": 0.8
    },
    "skill": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.82,
+    "now": 0.55
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.8,
+    "now": 0.68
    }
   }
  },
@@ -1325,94 +677,40 @@
   "credit": "",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.55,
+    "now": 0.58
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.45,
+    "now": 0.65
    },
    "impact": {
-    "then": {
-     "rank": 40,
-     "score": -0.022
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.15,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.248
-    }
+    "then": 0.7,
+    "now": 0.56
    },
    "lasting_impact": {
-    "then": {
-     "rank": 50,
-     "score": 0.0
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.084
-    }
+    "then": 0.0,
+    "now": 0.2
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.9,
+    "now": 0.8
    },
    "skill": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.88,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.201
-    }
+    "then": 0.75,
+    "now": 0.75
    }
   }
  },
@@ -1434,94 +732,40 @@
   "credit": "Photographed by the British Museum; original artist unknown",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.45,
+    "now": 0.55
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.92,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.55,
+    "now": 0.76
    },
    "impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.047
-    }
+    "then": 0.1,
+    "now": 0.36
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.183
-    }
+    "then": 0.6,
+    "now": 0.44
    },
    "lasting_impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.155
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.224
-    }
+    "then": 0.36,
+    "now": 0.5
    },
    "aesthetic": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.82,
+    "now": 0.74
    },
    "skill": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.85,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.65,
+    "now": 0.72
    }
   }
  },
@@ -1543,94 +787,40 @@
   "credit": "Carole Raddato from FRANKFURT, Germany",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.88,
+    "now": 0.85
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.92,
+    "now": 0.85
    },
    "hype": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.92,
+    "now": 0.62
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 64,
-     "score": 0.033
-    }
+    "then": 0.5,
+    "now": 0.28
    },
    "first_impression": {
-    "then": {
-     "rank": 96,
-     "score": 0.607
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.478
-    }
+    "then": 0.92,
+    "now": 0.84
    },
    "lasting_impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.128
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.175
-    }
+    "then": 0.3,
+    "now": 0.4
    },
    "aesthetic": {
-    "then": {
-     "rank": 93,
-     "score": 0.516
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.93,
+    "now": 0.88
    },
    "skill": {
-    "then": {
-     "rank": 97,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.97,
+    "now": 0.94
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.75,
+    "now": 0.85
    }
   }
  },
@@ -1652,94 +842,40 @@
   "credit": "LBM1948",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.78,
+    "now": 0.7
    },
    "message": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.8,
+    "now": 0.58
    },
    "hype": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.96,
+    "now": 0.82
    },
    "impact": {
-    "then": {
-     "rank": 82,
-     "score": 0.131
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.04
-    }
+    "then": 0.64,
+    "now": 0.32
    },
    "first_impression": {
-    "then": {
-     "rank": 97,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.393
-    }
+    "then": 0.94,
+    "now": 0.76
    },
    "lasting_impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.155
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.175
-    }
+    "then": 0.36,
+    "now": 0.4
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.92,
+    "now": 0.82
    },
    "skill": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.9,
+    "now": 0.76
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.7,
+    "now": 0.78
    }
   }
  },
@@ -1761,94 +897,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Exekias,_anfora_con_achille_e_aiace_che_giocano_a_dai,_castore_e_polluce,_da_vulci,_540-30_ac_ca._03.JPG",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.9,
+    "now": 0.76
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.85,
+    "now": 0.7
    },
    "hype": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.75,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.027
-    }
+    "then": 0.6,
+    "now": 0.24
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.183
-    }
+    "then": 0.7,
+    "now": 0.44
    },
    "lasting_impact": {
-    "then": {
-     "rank": 74,
-     "score": 0.214
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.137
-    }
+    "then": 0.48,
+    "now": 0.32
    },
    "aesthetic": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.88,
+    "now": 0.78
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.92,
+    "now": 0.82
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.8,
+    "now": 0.68
    }
   }
  },
@@ -1870,94 +952,40 @@
   "credit": "Phillip Maiwald (Nikopol)",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.6,
+    "now": 0.5
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.9,
+    "now": 0.65
    },
    "hype": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.92,
+    "now": 0.62
    },
    "impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.064
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.004
-    }
+    "then": 0.44,
+    "now": 0.04
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.164
-    }
+    "then": 0.84,
+    "now": 0.4
    },
    "lasting_impact": {
-    "then": {
-     "rank": 66,
-     "score": 0.137
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.067
-    }
+    "then": 0.32,
+    "now": 0.16
    },
    "aesthetic": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.88,
+    "now": 0.72
    },
    "skill": {
-    "then": {
-     "rank": 93,
-     "score": 0.516
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.93,
+    "now": 0.8
    },
    "human_value": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.65,
+    "now": 0.65
    }
   }
  },
@@ -1979,94 +1007,40 @@
   "credit": "Carole Raddato",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.85,
+    "now": 0.8
    },
    "message": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.82,
+    "now": 0.74
    },
    "hype": {
-    "then": {
-     "rank": 30,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.3,
+    "now": 0.52
    },
    "impact": {
-    "then": {
-     "rank": 25,
-     "score": -0.08
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.01
-    }
+    "then": 0.02,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.273
-    }
+    "then": 0.6,
+    "now": 0.6
    },
    "lasting_impact": {
-    "then": {
-     "rank": 30,
-     "score": -0.174
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.016
-    }
+    "then": 0.0,
+    "now": 0.04
    },
    "aesthetic": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.75,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 30,
-     "score": 0.036
-    }
+    "then": 0.55,
+    "now": 0.3
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.7,
+    "now": 0.7
    }
   }
  },
@@ -2088,94 +1062,40 @@
   "credit": "Unknown artistUnknown artist",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.75,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.9,
+    "now": 0.85
    },
    "impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.302
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.335
-    }
+    "then": 0.84,
+    "now": 0.86
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.343
-    }
+    "then": 0.84,
+    "now": 0.7
    },
    "lasting_impact": {
-    "then": {
-     "rank": 96,
-     "score": 0.579
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.544
-    }
+    "then": 0.92,
+    "now": 0.9
    },
    "aesthetic": {
-    "then": {
-     "rank": 97,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.97,
+    "now": 0.92
    },
    "skill": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.602
-    }
+    "then": 0.98,
+    "now": 0.95
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.8,
+    "now": 0.9
    }
   }
  },
@@ -2197,94 +1117,40 @@
   "credit": "anonymous",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.8,
+    "now": 0.78
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.92,
+    "now": 0.7
    },
    "hype": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 38,
-     "score": 0.051
-    }
+    "then": 0.4,
+    "now": 0.38
    },
    "impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.01
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.01
-    }
+    "then": 0.1,
+    "now": 0.15
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.145
-    }
+    "then": 0.7,
+    "now": 0.36
    },
    "lasting_impact": {
-    "then": {
-     "rank": 48,
-     "score": -0.016
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.0
-    }
+    "then": 0.1,
+    "now": 0.0
    },
    "aesthetic": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.85,
+    "now": 0.7
    },
    "skill": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.9,
+    "now": 0.8
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.55,
+    "now": 0.58
    }
   }
  },
@@ -2306,94 +1172,40 @@
   "credit": "Photograph by Mike Peel (www.mikepeel.net).",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.75,
+    "now": 0.74
    },
    "message": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.6,
+    "now": 0.4
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 28,
-     "score": 0.033
-    }
+    "then": 0.55,
+    "now": 0.28
    },
    "impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 35,
-     "score": -0.036
-    }
+    "then": 0.1,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.093
-    }
+    "then": 0.7,
+    "now": 0.24
    },
    "lasting_impact": {
-    "then": {
-     "rank": 50,
-     "score": 0.0
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.084
-    }
+    "then": 0.1,
+    "now": -0.2
    },
    "aesthetic": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.86,
+    "now": 0.7
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.92,
+    "now": 0.82
    },
    "human_value": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 48,
-     "score": 0.074
-    }
+    "then": 0.5,
+    "now": 0.48
    }
   }
  },
@@ -2415,94 +1227,40 @@
   "credit": "Unknown authorUnknown author",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.7,
+    "now": 0.65
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.85,
+    "now": 0.8
    },
    "hype": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.8,
+    "now": 0.72
    },
    "impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.047
-    }
+    "then": 0.3,
+    "now": 0.36
    },
    "first_impression": {
-    "then": {
-     "rank": 95,
-     "score": 0.569
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.433
-    }
+    "then": 0.9,
+    "now": 0.8
    },
    "lasting_impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.128
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.224
-    }
+    "then": 0.3,
+    "now": 0.5
    },
    "aesthetic": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.94,
+    "now": 0.86
    },
    "skill": {
-    "then": {
-     "rank": 97,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.97,
+    "now": 0.93
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.75,
+    "now": 0.8
    }
   }
  },
@@ -2524,94 +1282,40 @@
   "credit": "Unknown authorUnknown author",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.68,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.7,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.4,
+    "now": 0.65
    },
    "impact": {
-    "then": {
-     "rank": 40,
-     "score": -0.022
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.017
-    }
+    "then": 0.1,
+    "now": 0.16
    },
    "first_impression": {
-    "then": {
-     "rank": 88,
-     "score": 0.393
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.343
-    }
+    "then": 0.76,
+    "now": 0.7
    },
    "lasting_impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.042
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.101
-    }
+    "then": 0.15,
+    "now": 0.24
    },
    "aesthetic": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.85,
+    "now": 0.82
    },
    "skill": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.85,
+    "now": 0.76
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.55,
+    "now": 0.68
    }
   }
  },
@@ -2633,94 +1337,40 @@
   "credit": "Unknown authorUnknown author",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.78,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.8,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 25,
-     "score": 0.029
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.25,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 35,
-     "score": -0.036
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.1,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.478
-    }
+    "then": 0.8,
+    "now": 0.84
    },
    "lasting_impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.042
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.084
-    }
+    "then": 0.1,
+    "now": 0.2
    },
    "aesthetic": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.8,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.86,
+    "now": 0.74
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.7,
+    "now": 0.82
    }
   }
  },
@@ -2742,94 +1392,40 @@
   "credit": "Unknown authorUnknown author",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.65,
+    "now": 0.62
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.85,
+    "now": 0.7
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.65,
+    "now": 0.5
    },
    "impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.047
-    }
+    "then": 0.4,
+    "now": 0.36
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.214
-    }
+    "then": 0.7,
+    "now": 0.5
    },
    "lasting_impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.224
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.175
-    }
+    "then": 0.5,
+    "now": 0.4
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.9,
+    "now": 0.82
    },
    "skill": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.88,
+    "now": 0.76
    },
    "human_value": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.65,
+    "now": 0.7
    }
   }
  },
@@ -2851,94 +1447,40 @@
   "credit": "Petar Milošević",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.55,
+    "now": 0.6
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.92,
+    "now": 0.76
    },
    "hype": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.8,
+    "now": 0.65
    },
    "impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.064
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.047
-    }
+    "then": 0.44,
+    "now": 0.36
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.273
-    }
+    "then": 0.8,
+    "now": 0.6
    },
    "lasting_impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.194
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.194
-    }
+    "then": 0.44,
+    "now": 0.44
    },
    "aesthetic": {
-    "then": {
-     "rank": 84,
-     "score": 0.302
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.84,
+    "now": 0.78
    },
    "skill": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.85,
+    "now": 0.76
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.45,
+    "now": 0.58
    }
   }
  },
@@ -2960,94 +1502,40 @@
   "credit": "Unknown artistUnknown artist",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.7,
+    "now": 0.68
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.92,
+    "now": 0.8
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.55,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.074
-    }
+    "then": 0.5,
+    "now": 0.48
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.248
-    }
+    "then": 0.7,
+    "now": 0.56
    },
    "lasting_impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.344
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.28
-    }
+    "then": 0.7,
+    "now": 0.6
    },
    "aesthetic": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.78,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.8,
+    "now": 0.66
    },
    "human_value": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.4,
+    "now": 0.52
    }
   }
  },
@@ -3069,94 +1557,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Yan_Liben._Thirteen_Emperors._Boston,_Museum_of_the_Fine_Arts.jpg",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.65,
+    "now": 0.55
    },
    "message": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.82,
+    "now": 0.55
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 22,
-     "score": 0.024
-    }
+    "then": 0.65,
+    "now": 0.22
    },
    "impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.022
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.022
-    }
+    "then": 0.2,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 70,
-     "score": 0.164
-    },
-    "now": {
-     "rank": 35,
-     "score": -0.098
-    }
+    "then": 0.4,
+    "now": -0.3
    },
    "lasting_impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.084
-    },
-    "now": {
-     "rank": 46,
-     "score": -0.033
-    }
+    "then": 0.2,
+    "now": -0.08
    },
    "aesthetic": {
-    "then": {
-     "rank": 74,
-     "score": 0.193
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.74,
+    "now": 0.52
    },
    "skill": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.82,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.45,
+    "now": 0.4
    }
   }
  },
@@ -3178,94 +1612,40 @@
   "credit": "",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.75,
+    "now": 0.8
    },
    "message": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.86,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 30,
-     "score": 0.036
-    }
+    "then": 0.65,
+    "now": 0.3
    },
    "impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.01
-    },
-    "now": {
-     "rank": 38,
-     "score": -0.027
-    }
+    "then": 0.2,
+    "now": 0.15
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.226
-    }
+    "then": 0.8,
+    "now": 0.52
    },
    "lasting_impact": {
-    "then": {
-     "rank": 48,
-     "score": -0.016
-    },
-    "now": {
-     "rank": 46,
-     "score": -0.033
-    }
+    "then": 0.15,
+    "now": 0.2
    },
    "aesthetic": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.85,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.92,
+    "now": 0.86
    },
    "human_value": {
-    "then": {
-     "rank": 30,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.3,
+    "now": 0.45
    }
   }
  },
@@ -3287,94 +1667,40 @@
   "credit": "Eadfrith of Lindisfarne (presumed)",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.72,
+    "now": 0.65
    },
    "message": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.55,
+    "now": 0.45
    },
    "hype": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 48,
-     "score": 0.074
-    }
+    "then": 0.45,
+    "now": 0.48
    },
    "impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.022
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.2,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.204
-    }
+    "then": 0.84,
+    "now": 0.48
    },
    "lasting_impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.128
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.101
-    }
+    "then": 0.3,
+    "now": 0.24
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.9,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.96,
+    "now": 0.9
    },
    "human_value": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.4,
+    "now": 0.45
    }
   }
  },
@@ -3396,94 +1722,40 @@
   "credit": "Han Gan 韓幹 (active ca. 742–756)",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.72,
+    "now": 0.7
    },
    "message": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.75,
+    "now": 0.68
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 38,
-     "score": 0.051
-    }
+    "then": 0.65,
+    "now": 0.38
    },
    "impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.064
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.017
-    }
+    "then": 0.44,
+    "now": 0.16
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.127
-    }
+    "then": 0.6,
+    "now": 0.32
    },
    "lasting_impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.224
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.155
-    }
+    "then": 0.5,
+    "now": 0.36
    },
    "aesthetic": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.8,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.85,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.7,
+    "now": 0.68
    }
   }
  },
@@ -3505,94 +1777,40 @@
   "credit": "",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.85,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.62,
+    "now": 0.52
    },
    "hype": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.6,
+    "now": 0.8
    },
    "impact": {
-    "then": {
-     "rank": 58,
-     "score": 0.017
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.055
-    }
+    "then": 0.16,
+    "now": 0.4
    },
    "first_impression": {
-    "then": {
-     "rank": 97,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.433
-    }
+    "then": 0.94,
+    "now": 0.8
    },
    "lasting_impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.155
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.234
-    }
+    "then": 0.36,
+    "now": 0.52
    },
    "aesthetic": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.95,
+    "now": 0.9
    },
    "skill": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.794
-    }
+    "then": 0.99,
+    "now": 0.98
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.45,
+    "now": 0.65
    }
   }
  },
@@ -3614,94 +1832,40 @@
   "credit": "Heri nugroho",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.6,
+    "now": 0.52
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.85,
+    "now": 0.68
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.1,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.226
-    }
+    "then": 0.84,
+    "now": 0.52
    },
    "lasting_impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.084
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.101
-    }
+    "then": 0.2,
+    "now": 0.24
    },
    "aesthetic": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.85,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.95,
+    "now": 0.92
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.55,
+    "now": 0.72
    }
   }
  },
@@ -3723,94 +1887,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.88,
+    "now": 0.78
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.65,
+    "now": 0.42
    },
    "impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.302
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.08
-    }
+    "then": 0.84,
+    "now": 0.5
    },
    "first_impression": {
-    "then": {
-     "rank": 88,
-     "score": 0.393
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.093
-    }
+    "then": 0.76,
+    "now": 0.24
    },
    "lasting_impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.466
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.28
-    }
+    "then": 0.84,
+    "now": 0.6
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.92,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.94,
+    "now": 0.85
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.85,
+    "now": 0.7
    }
   }
  },
@@ -3832,94 +1942,40 @@
   "credit": "",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.8,
+    "now": 0.84
    },
    "message": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.95,
+    "now": 0.93
    },
    "hype": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.72,
+    "now": 0.86
    },
    "impact": {
-    "then": {
-     "rank": 52,
-     "score": 0.004
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.055
-    }
+    "then": 0.04,
+    "now": 0.4
    },
    "first_impression": {
-    "then": {
-     "rank": 82,
-     "score": 0.299
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.226
-    }
+    "then": 0.64,
+    "now": 0.52
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.304
-    }
+    "then": 0.4,
+    "now": 0.64
    },
    "aesthetic": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.62,
+    "now": 0.62
    },
    "skill": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.75,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.6,
+    "now": 0.78
    }
   }
  },
@@ -3941,94 +1997,40 @@
   "credit": "Imperial court in Kyoto",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.85,
+    "now": 0.78
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.85,
+    "now": 0.68
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.55,
+    "now": 0.45
    },
    "impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.036
-    }
+    "then": 0.4,
+    "now": 0.3
    },
    "first_impression": {
-    "then": {
-     "rank": 78,
-     "score": 0.248
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.016
-    }
+    "then": 0.56,
+    "now": 0.04
    },
    "lasting_impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.28
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.175
-    }
+    "then": 0.6,
+    "now": 0.4
    },
    "aesthetic": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.82,
+    "now": 0.66
    },
    "skill": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.8,
+    "now": 0.62
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.55,
+    "now": 0.52
    }
   }
  },
@@ -4050,94 +2052,40 @@
   "credit": "Randy Levine",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.5,
+    "now": 0.45
    },
    "message": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.65,
+    "now": 0.45
    },
    "hype": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.82,
+    "now": 0.68
    },
    "impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 48,
-     "score": -0.004
-    }
+    "then": 0.3,
+    "now": -0.04
    },
    "first_impression": {
-    "then": {
-     "rank": 88,
-     "score": 0.393
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.183
-    }
+    "then": 0.76,
+    "now": 0.44
    },
    "lasting_impact": {
-    "then": {
-     "rank": 58,
-     "score": 0.067
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.042
-    }
+    "then": 0.16,
+    "now": 0.1
    },
    "aesthetic": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.82,
+    "now": 0.72
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.92,
+    "now": 0.86
    },
    "human_value": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.5,
+    "now": 0.55
    }
   }
  },
@@ -4159,94 +2107,40 @@
   "credit": "Kyoto National Museum",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.88,
+    "now": 0.9
    },
    "message": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.68,
+    "now": 0.68
    },
    "hype": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.4,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.055
-    }
+    "then": 0.1,
+    "now": 0.4
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.248
-    }
+    "then": 0.6,
+    "now": 0.56
    },
    "lasting_impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.155
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.194
-    }
+    "then": 0.36,
+    "now": 0.44
    },
    "aesthetic": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.7,
+    "now": 0.65
    },
    "skill": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.75,
+    "now": 0.58
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.75,
+    "now": 0.76
    }
   }
  },
@@ -4268,94 +2162,40 @@
   "credit": "Unknown authorUnknown author",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.45,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.9,
+    "now": 0.65
    },
    "hype": {
-    "then": {
-     "rank": 25,
-     "score": 0.029
-    },
-    "now": {
-     "rank": 30,
-     "score": 0.036
-    }
+    "then": 0.25,
+    "now": 0.3
    },
    "impact": {
-    "then": {
-     "rank": 30,
-     "score": -0.055
-    },
-    "now": {
-     "rank": 35,
-     "score": -0.036
-    }
+    "then": 0.1,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 60,
-     "score": 0.077
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.032
-    }
+    "then": 0.2,
+    "now": -0.1
    },
    "lasting_impact": {
-    "then": {
-     "rank": 40,
-     "score": -0.084
-    },
-    "now": {
-     "rank": 48,
-     "score": -0.016
-    }
+    "then": 0.1,
+    "now": 0.25
    },
    "aesthetic": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.55,
+    "now": 0.4
    },
    "skill": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.7,
+    "now": 0.62
    },
    "human_value": {
-    "then": {
-     "rank": 20,
-     "score": 0.022
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.2,
+    "now": 0.42
    }
   }
  },
@@ -4377,94 +2217,40 @@
   "credit": "",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.72,
+    "now": 0.62
    },
    "message": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.8,
+    "now": 0.58
    },
    "hype": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 22,
-     "score": 0.024
-    }
+    "then": 0.4,
+    "now": 0.22
    },
    "impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.01
-    },
-    "now": {
-     "rank": 32,
-     "score": -0.047
-    }
+    "then": 0.2,
+    "now": 0.15
    },
    "first_impression": {
-    "then": {
-     "rank": 72,
-     "score": 0.183
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.061
-    }
+    "then": 0.44,
+    "now": 0.16
    },
    "lasting_impact": {
-    "then": {
-     "rank": 48,
-     "score": -0.016
-    },
-    "now": {
-     "rank": 38,
-     "score": -0.102
-    }
+    "then": 0.2,
+    "now": 0.15
    },
    "aesthetic": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.68,
+    "now": 0.55
    },
    "skill": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.72,
+    "now": 0.5
    },
    "human_value": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.6,
+    "now": 0.55
    }
   }
  },
@@ -4486,94 +2272,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.96,
+    "now": 0.88
    },
    "message": {
-    "then": {
-     "rank": 97,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.97,
+    "now": 0.9
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "impact": {
-    "then": {
-     "rank": 97,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.302
-    }
+    "then": 0.94,
+    "now": 0.84
    },
    "first_impression": {
-    "then": {
-     "rank": 96,
-     "score": 0.607
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.299
-    }
+    "then": 0.92,
+    "now": 0.64
    },
    "lasting_impact": {
-    "then": {
-     "rank": 97,
-     "score": 0.621
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.515
-    }
+    "then": 0.94,
+    "now": 0.88
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.9,
+    "now": 0.84
    },
    "skill": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.9,
+    "now": 0.8
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.75,
+    "now": 0.78
    }
   }
  },
@@ -4595,94 +2327,40 @@
   "credit": "Duccio di Buoninsegna",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.6,
+    "now": 0.45
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.9,
+    "now": 0.68
    },
    "hype": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.96,
+    "now": 0.45
    },
    "impact": {
-    "then": {
-     "rank": 82,
-     "score": 0.131
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.027
-    }
+    "then": 0.64,
+    "now": 0.24
    },
    "first_impression": {
-    "then": {
-     "rank": 94,
-     "score": 0.534
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.145
-    }
+    "then": 0.88,
+    "now": 0.36
    },
    "lasting_impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.194
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.101
-    }
+    "then": 0.44,
+    "now": 0.24
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.92,
+    "now": 0.7
    },
    "skill": {
-    "then": {
-     "rank": 93,
-     "score": 0.516
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.93,
+    "now": 0.82
    },
    "human_value": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.4,
+    "now": 0.42
    }
   }
  },
@@ -4704,94 +2382,40 @@
   "credit": "Ni Zan",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.65,
+    "now": 0.52
    },
    "message": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.7,
+    "now": 0.45
    },
    "hype": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 15,
-     "score": 0.015
-    }
+    "then": 0.4,
+    "now": 0.15
    },
    "impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.047
-    },
-    "now": {
-     "rank": 42,
-     "score": -0.017
-    }
+    "then": 0.25,
+    "now": -0.16
    },
    "first_impression": {
-    "then": {
-     "rank": 45,
-     "score": -0.032
-    },
-    "now": {
-     "rank": 25,
-     "score": -0.163
-    }
+    "then": -0.1,
+    "now": -0.5
    },
    "lasting_impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.155
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.0
-    }
+    "then": 0.36,
+    "now": 0.0
    },
    "aesthetic": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.65,
+    "now": 0.4
    },
    "skill": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.68,
+    "now": 0.4
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 35,
-     "score": 0.045
-    }
+    "then": 0.45,
+    "now": 0.35
    }
   }
  },
@@ -4813,94 +2437,40 @@
   "credit": "Andrei Rublev",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.72,
+    "now": 0.68
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.92,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.6,
+    "now": 0.58
    },
    "impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.04
-    }
+    "then": 0.4,
+    "now": 0.32
    },
    "first_impression": {
-    "then": {
-     "rank": 82,
-     "score": 0.299
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.183
-    }
+    "then": 0.64,
+    "now": 0.44
    },
    "lasting_impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.28
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.234
-    }
+    "then": 0.6,
+    "now": 0.52
    },
    "aesthetic": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.85,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.8,
+    "now": 0.66
    },
    "human_value": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.5,
+    "now": 0.58
    }
   }
  },
@@ -4922,94 +2492,40 @@
   "credit": "Limbourg brothers",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.82,
+    "now": 0.74
    },
    "message": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.72,
+    "now": 0.7
    },
    "hype": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.45,
+    "now": 0.62
    },
    "impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.1,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.299
-    }
+    "then": 0.84,
+    "now": 0.64
    },
    "lasting_impact": {
-    "then": {
-     "rank": 62,
-     "score": 0.101
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.155
-    }
+    "then": 0.24,
+    "now": 0.36
    },
    "aesthetic": {
-    "then": {
-     "rank": 93,
-     "score": 0.516
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.93,
+    "now": 0.84
    },
    "skill": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.94,
+    "now": 0.88
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.7,
+    "now": 0.72
    }
   }
  },
@@ -5031,94 +2547,40 @@
   "credit": "Jan van Eyck",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.92,
+    "now": 0.88
    },
    "message": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.82,
+    "now": 0.8
    },
    "hype": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.6,
+    "now": 0.84
    },
    "impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.165
-    }
+    "then": 0.7,
+    "now": 0.7
    },
    "first_impression": {
-    "then": {
-     "rank": 96,
-     "score": 0.607
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.393
-    }
+    "then": 0.92,
+    "now": 0.76
    },
    "lasting_impact": {
-    "then": {
-     "rank": 88,
-     "score": 0.39
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.425
-    }
+    "then": 0.76,
+    "now": 0.8
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.9,
+    "now": 0.82
    },
    "skill": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.98,
+    "now": 0.96
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.75,
+    "now": 0.8
    }
   }
  },
@@ -5140,94 +2602,40 @@
   "credit": "Ahn Gyeon",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.68,
+    "now": 0.5
    },
    "message": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.72,
+    "now": 0.45
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 20,
-     "score": 0.022
-    }
+    "then": 0.65,
+    "now": 0.2
    },
    "impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 30,
-     "score": -0.055
-    }
+    "then": 0.1,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.032
-    }
+    "then": 0.6,
+    "now": -0.1
    },
    "lasting_impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.042
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.084
-    }
+    "then": 0.15,
+    "now": -0.2
    },
    "aesthetic": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.8,
+    "now": 0.58
    },
    "skill": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.86,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.55,
+    "now": 0.42
    }
   }
  },
@@ -5249,94 +2657,40 @@
   "credit": "Sandro Botticelli",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.86,
+    "now": 0.8
    },
    "message": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.8,
+    "now": 0.78
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.65,
+    "now": 0.97
    },
    "impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.209
-    }
+    "then": 0.3,
+    "now": 0.76
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.505
-    }
+    "then": 0.84,
+    "now": 0.86
    },
    "lasting_impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.28
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.515
-    }
+    "then": 0.6,
+    "now": 0.88
    },
    "aesthetic": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.94,
+    "now": 0.97
    },
    "skill": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.85,
+    "now": 0.82
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.85,
+    "now": 0.92
    }
   }
  },
@@ -5358,94 +2712,40 @@
   "credit": "Sesshū Tōyō",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.78,
+    "now": 0.7
    },
    "message": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.62,
+    "now": 0.45
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 25,
-     "score": 0.029
-    }
+    "then": 0.55,
+    "now": 0.25
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.5,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 68,
-     "score": 0.145
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.016
-    }
+    "then": 0.36,
+    "now": 0.04
    },
    "lasting_impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.194
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.101
-    }
+    "then": 0.44,
+    "now": 0.24
    },
    "aesthetic": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.72,
+    "now": 0.62
    },
    "skill": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.8,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.6,
+    "now": 0.5
    }
   }
  },
@@ -5467,94 +2767,40 @@
   "credit": "",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.6,
+    "now": 0.65
    },
    "message": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.72,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.55,
+    "now": 0.65
    },
    "impact": {
-    "then": {
-     "rank": 40,
-     "score": -0.022
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.01
-    }
+    "then": 0.1,
+    "now": 0.3
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.359
-    }
+    "then": 0.8,
+    "now": 0.72
    },
    "lasting_impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.042
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.042
-    }
+    "then": 0.2,
+    "now": 0.1
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.92,
+    "now": 0.86
    },
    "skill": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.95,
+    "now": 0.9
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.7,
+    "now": 0.72
    }
   }
  },
@@ -5576,94 +2822,40 @@
   "credit": "El Comandante",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.65,
+    "now": 0.7
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.85,
+    "now": 0.65
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.85,
+    "now": 0.9
    },
    "impact": {
-    "then": {
-     "rank": 50,
-     "score": 0.0
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.047
-    }
+    "then": 0.0,
+    "now": 0.36
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.343
-    }
+    "then": 0.84,
+    "now": 0.7
    },
    "lasting_impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.084
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.234
-    }
+    "then": 0.2,
+    "now": 0.52
    },
    "aesthetic": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.82,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.88,
+    "now": 0.8
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.45,
+    "now": 0.65
    }
   }
  },
@@ -5685,94 +2877,40 @@
   "credit": "Leonardo da Vinci",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.9,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.62,
+    "now": 0.66
    },
    "hype": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 100,
-     "score": 1.0
-    }
+    "then": 0.6,
+    "now": 1.0
    },
    "impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.655
-    }
+    "then": 0.7,
+    "now": 0.96
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.299
-    }
+    "then": 0.84,
+    "now": 0.64
    },
    "lasting_impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.466
-    },
-    "now": {
-     "rank": 99,
-     "score": 0.76
-    }
+    "then": 0.84,
+    "now": 0.98
    },
    "aesthetic": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.95,
+    "now": 0.93
    },
    "skill": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.96,
+    "now": 0.92
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.85,
+    "now": 0.97
    }
   }
  },
@@ -5794,94 +2932,40 @@
   "credit": "Albrecht Dürer",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.75,
+    "now": 0.62
    },
    "message": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.75,
+    "now": 0.6
    },
    "hype": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.88,
+    "now": 0.52
    },
    "impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.055
-    }
+    "then": 0.8,
+    "now": 0.4
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.145
-    }
+    "then": 0.8,
+    "now": 0.36
    },
    "lasting_impact": {
-    "then": {
-     "rank": 82,
-     "score": 0.304
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.175
-    }
+    "then": 0.64,
+    "now": 0.4
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.9,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.98,
+    "now": 0.92
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.75,
+    "now": 0.6
    }
   }
  },
@@ -5903,94 +2987,40 @@
   "credit": "Michelangelo",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.94,
+    "now": 0.93
    },
    "message": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.96,
+    "now": 0.96
    },
    "hype": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 99,
-     "score": 0.885
-    }
+    "then": 0.96,
+    "now": 0.99
    },
    "impact": {
-    "then": {
-     "rank": 95,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.655
-    }
+    "then": 0.9,
+    "now": 0.96
    },
    "first_impression": {
-    "then": {
-     "rank": 99,
-     "score": 0.808
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.569
-    }
+    "then": 0.98,
+    "now": 0.9
    },
    "lasting_impact": {
-    "then": {
-     "rank": 97,
-     "score": 0.621
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.676
-    }
+    "then": 0.94,
+    "now": 0.96
    },
    "aesthetic": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.96,
+    "now": 0.96
    },
    "skill": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.98,
+    "now": 0.97
    },
    "human_value": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.92,
+    "now": 0.97
    }
   }
  },
@@ -6012,94 +3042,40 @@
   "credit": "Raphael",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.72,
+    "now": 0.65
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.9,
+    "now": 0.85
    },
    "hype": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.9,
+    "now": 0.92
    },
    "impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.302
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.249
-    }
+    "then": 0.84,
+    "now": 0.8
    },
    "first_impression": {
-    "then": {
-     "rank": 95,
-     "score": 0.569
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.393
-    }
+    "then": 0.9,
+    "now": 0.76
    },
    "lasting_impact": {
-    "then": {
-     "rank": 93,
-     "score": 0.489
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.466
-    }
+    "then": 0.86,
+    "now": 0.84
    },
    "aesthetic": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.95,
+    "now": 0.92
    },
    "skill": {
-    "then": {
-     "rank": 97,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.602
-    }
+    "then": 0.97,
+    "now": 0.95
    },
    "human_value": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.82,
+    "now": 0.88
    }
   }
  },
@@ -6121,94 +3097,40 @@
   "credit": "Attributed to Sultan Muhammad",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.72,
+    "now": 0.7
    },
    "message": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.7,
+    "now": 0.45
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 28,
-     "score": 0.033
-    }
+    "then": 0.55,
+    "now": 0.28
    },
    "impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 48,
-     "score": -0.004
-    }
+    "then": 0.4,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.273
-    }
+    "then": 0.8,
+    "now": 0.6
    },
    "lasting_impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.128
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.042
-    }
+    "then": 0.3,
+    "now": 0.1
    },
    "aesthetic": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.94,
+    "now": 0.86
    },
    "skill": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.98,
+    "now": 0.96
    },
    "human_value": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.5,
+    "now": 0.5
    }
   }
  },
@@ -6230,94 +3152,40 @@
   "credit": "",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.6,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.75,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.6,
+    "now": 0.58
    },
    "impact": {
-    "then": {
-     "rank": 42,
-     "score": -0.017
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.017
-    }
+    "then": 0.2,
+    "now": 0.16
    },
    "first_impression": {
-    "then": {
-     "rank": 82,
-     "score": 0.299
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.214
-    }
+    "then": 0.64,
+    "now": 0.5
    },
    "lasting_impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.042
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.128
-    }
+    "then": 0.1,
+    "now": 0.3
    },
    "aesthetic": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.75,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.9,
+    "now": 0.84
    },
    "human_value": {
-    "then": {
-     "rank": 35,
-     "score": 0.045
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.35,
+    "now": 0.58
    }
   }
  },
@@ -6339,94 +3207,40 @@
   "credit": "Pieter Bruegel the Elder",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.88,
+    "now": 0.85
    },
    "message": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.75,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.5,
+    "now": 0.78
    },
    "impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.085
-    }
+    "then": 0.4,
+    "now": 0.52
    },
    "first_impression": {
-    "then": {
-     "rank": 88,
-     "score": 0.393
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.478
-    }
+    "then": 0.76,
+    "now": 0.84
    },
    "lasting_impact": {
-    "then": {
-     "rank": 82,
-     "score": 0.304
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.304
-    }
+    "then": 0.64,
+    "now": 0.64
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.9,
+    "now": 0.9
    },
    "skill": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.9,
+    "now": 0.86
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.85,
+    "now": 0.88
    }
   }
  },
@@ -6448,94 +3262,40 @@
   "credit": "Victoria and Albert Museum, London",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.6,
+    "now": 0.52
    },
    "message": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.8,
+    "now": 0.55
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 18,
-     "score": 0.019
-    }
+    "then": 0.55,
+    "now": 0.18
    },
    "impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.01
-    },
-    "now": {
-     "rank": 25,
-     "score": -0.08
-    }
+    "then": 0.2,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 82,
-     "score": 0.299
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.093
-    }
+    "then": 0.64,
+    "now": 0.24
    },
    "lasting_impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.042
-    },
-    "now": {
-     "rank": 35,
-     "score": -0.128
-    }
+    "then": 0.15,
+    "now": 0.1
    },
    "aesthetic": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.8,
+    "now": 0.62
    },
    "skill": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.88,
+    "now": 0.78
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.45,
+    "now": 0.4
    }
   }
  },
@@ -6557,94 +3317,40 @@
   "credit": "Gleb Simonov",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.94,
+    "now": 0.88
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.9,
+    "now": 0.85
    },
    "hype": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.92,
+    "now": 0.72
    },
    "impact": {
-    "then": {
-     "rank": 96,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.249
-    }
+    "then": 0.92,
+    "now": 0.8
    },
    "first_impression": {
-    "then": {
-     "rank": 96,
-     "score": 0.607
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.359
-    }
+    "then": 0.92,
+    "now": 0.72
    },
    "lasting_impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.466
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.425
-    }
+    "then": 0.84,
+    "now": 0.8
    },
    "aesthetic": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.86,
+    "now": 0.82
    },
    "skill": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.92,
+    "now": 0.88
    },
    "human_value": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.65,
+    "now": 0.7
    }
   }
  },
@@ -6666,94 +3372,40 @@
   "credit": "Artemisia Gentileschi",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.65,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.85,
+    "now": 0.92
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.55,
+    "now": 0.78
    },
    "impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.01
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.04
-    }
+    "then": 0.15,
+    "now": 0.32
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.534
-    }
+    "then": 0.84,
+    "now": 0.88
    },
    "lasting_impact": {
-    "then": {
-     "rank": 68,
-     "score": 0.155
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.214
-    }
+    "then": 0.36,
+    "now": 0.48
    },
    "aesthetic": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.75,
+    "now": 0.7
    },
    "skill": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.9,
+    "now": 0.88
    },
    "human_value": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.6,
+    "now": 0.68
    }
   }
  },
@@ -6775,94 +3427,40 @@
   "credit": "Rembrandt",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.82,
+    "now": 0.8
    },
    "message": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.65,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.62,
+    "now": 0.94
    },
    "impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.022
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.131
-    }
+    "then": 0.2,
+    "now": 0.64
    },
    "first_impression": {
-    "then": {
-     "rank": 88,
-     "score": 0.393
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.343
-    }
+    "then": 0.76,
+    "now": 0.7
    },
    "lasting_impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.344
-    },
-    "now": {
-     "rank": 91,
-     "score": 0.444
-    }
+    "then": 0.7,
+    "now": 0.82
    },
    "aesthetic": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.85,
+    "now": 0.86
    },
    "skill": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.94,
+    "now": 0.93
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.7,
+    "now": 0.85
    }
   }
  },
@@ -6884,94 +3482,40 @@
   "credit": "Diego Velázquez",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.95,
+    "now": 0.94
    },
    "message": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.88,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.45,
+    "now": 0.86
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.302
-    }
+    "then": 0.5,
+    "now": 0.84
    },
    "first_impression": {
-    "then": {
-     "rank": 88,
-     "score": 0.393
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.273
-    }
+    "then": 0.76,
+    "now": 0.6
    },
    "lasting_impact": {
-    "then": {
-     "rank": 93,
-     "score": 0.489
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.515
-    }
+    "then": 0.86,
+    "now": 0.88
    },
    "aesthetic": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.9,
+    "now": 0.88
    },
    "skill": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.602
-    }
+    "then": 0.96,
+    "now": 0.95
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.8,
+    "now": 0.85
    }
   }
  },
@@ -6993,94 +3537,40 @@
   "credit": "Johannes Vermeer",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.6,
+    "now": 0.68
    },
    "message": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.5,
+    "now": 0.58
    },
    "hype": {
-    "then": {
-     "rank": 20,
-     "score": 0.022
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.2,
+    "now": 0.96
    },
    "impact": {
-    "then": {
-     "rank": 15,
-     "score": -0.165
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.064
-    }
+    "then": 0.0,
+    "now": 0.44
    },
    "first_impression": {
-    "then": {
-     "rank": 70,
-     "score": 0.164
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.478
-    }
+    "then": 0.4,
+    "now": 0.84
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.359
-    }
+    "then": 0.4,
+    "now": 0.72
    },
    "aesthetic": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.88,
+    "now": 0.96
    },
    "skill": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 87,
-     "score": 0.354
-    }
+    "then": 0.88,
+    "now": 0.87
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.8,
+    "now": 0.94
    }
   }
  },
@@ -7102,94 +3592,40 @@
   "credit": "Ogata Kōrin",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.86,
+    "now": 0.8
    },
    "message": {
-    "then": {
-     "rank": 58,
-     "score": 0.106
-    },
-    "now": {
-     "rank": 48,
-     "score": 0.074
-    }
+    "then": 0.58,
+    "now": 0.48
    },
    "hype": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.5,
+    "now": 0.45
    },
    "impact": {
-    "then": {
-     "rank": 62,
-     "score": 0.027
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.24,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.248
-    }
+    "then": 0.7,
+    "now": 0.56
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 64,
-     "score": 0.119
-    }
+    "then": 0.4,
+    "now": 0.28
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.92,
+    "now": 0.86
    },
    "skill": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.82,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.75,
+    "now": 0.7
    }
   }
  },
@@ -7211,94 +3647,40 @@
   "credit": "Eugene a",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 58,
-     "score": 0.106
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.58,
+    "now": 0.55
    },
    "message": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.55,
+    "now": 0.42
    },
    "hype": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 28,
-     "score": 0.033
-    }
+    "then": 0.4,
+    "now": 0.28
    },
    "impact": {
-    "then": {
-     "rank": 42,
-     "score": -0.017
-    },
-    "now": {
-     "rank": 35,
-     "score": -0.036
-    }
+    "then": 0.2,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 72,
-     "score": 0.183
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.077
-    }
+    "then": 0.44,
+    "now": 0.2
    },
    "lasting_impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.042
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.084
-    }
+    "then": 0.2,
+    "now": 0.15
    },
    "aesthetic": {
-    "then": {
-     "rank": 76,
-     "score": 0.209
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.76,
+    "now": 0.66
    },
    "skill": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.72,
+    "now": 0.55
    },
    "human_value": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.4,
+    "now": 0.4
    }
   }
  },
@@ -7320,94 +3702,40 @@
   "credit": "Jean-Honoré Fragonard",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.62,
+    "now": 0.58
    },
    "message": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.7,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.201
-    }
+    "then": 0.65,
+    "now": 0.75
    },
    "impact": {
-    "then": {
-     "rank": 52,
-     "score": 0.004
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.04,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 82,
-     "score": 0.299
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.273
-    }
+    "then": 0.64,
+    "now": 0.6
    },
    "lasting_impact": {
-    "then": {
-     "rank": 55,
-     "score": 0.042
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.101
-    }
+    "then": 0.1,
+    "now": 0.24
    },
    "aesthetic": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.85,
+    "now": 0.82
    },
    "skill": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.85,
+    "now": 0.82
    },
    "human_value": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.5,
+    "now": 0.55
    }
   }
  },
@@ -7429,94 +3757,40 @@
   "credit": "Jacques-Louis David",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.72,
+    "now": 0.68
    },
    "message": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.96,
+    "now": 0.9
    },
    "hype": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.95,
+    "now": 0.72
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.064
-    }
+    "then": 0.5,
+    "now": 0.44
    },
    "first_impression": {
-    "then": {
-     "rank": 93,
-     "score": 0.505
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.343
-    }
+    "then": 0.86,
+    "now": 0.7
    },
    "lasting_impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.28
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.234
-    }
+    "then": 0.6,
+    "now": 0.52
    },
    "aesthetic": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.78,
+    "now": 0.74
    },
    "skill": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.86,
+    "now": 0.84
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.7,
+    "now": 0.68
    }
   }
  },
@@ -7538,94 +3812,40 @@
   "credit": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya derivative work: Papa Lima Whiskey 2",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.92,
+    "now": 0.9
    },
    "message": {
-    "then": {
-     "rank": 98,
-     "score": 0.794
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.98,
+    "now": 0.97
    },
    "hype": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.45,
+    "now": 0.78
    },
    "impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.209
-    }
+    "then": 0.3,
+    "now": 0.76
    },
    "first_impression": {
-    "then": {
-     "rank": 94,
-     "score": 0.534
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.478
-    }
+    "then": 0.88,
+    "now": 0.84
    },
    "lasting_impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.425
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.425
-    }
+    "then": 0.8,
+    "now": 0.8
    },
    "aesthetic": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.72,
+    "now": 0.7
    },
    "skill": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.82,
+    "now": 0.76
    },
    "human_value": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.92,
+    "now": 0.93
    }
   }
  },
@@ -7647,94 +3867,40 @@
   "credit": "Caspar David Friedrich",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.78,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.72,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 25,
-     "score": 0.029
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.25,
+    "now": 0.9
    },
    "impact": {
-    "then": {
-     "rank": 30,
-     "score": -0.055
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.08
-    }
+    "then": 0.05,
+    "now": 0.5
    },
    "first_impression": {
-    "then": {
-     "rank": 75,
-     "score": 0.214
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.359
-    }
+    "then": 0.5,
+    "now": 0.72
    },
    "lasting_impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.128
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.304
-    }
+    "then": 0.3,
+    "now": 0.64
    },
    "aesthetic": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.78,
+    "now": 0.86
    },
    "skill": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.75,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 87,
-     "score": 0.354
-    }
+    "then": 0.82,
+    "now": 0.87
    }
   }
  },
@@ -7756,94 +3922,40 @@
   "credit": "Théodore Géricault",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.78,
+    "now": 0.7
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.92,
+    "now": 0.86
    },
    "hype": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.96,
+    "now": 0.76
    },
    "impact": {
-    "then": {
-     "rank": 78,
-     "score": 0.099
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.074
-    }
+    "then": 0.56,
+    "now": 0.48
    },
    "first_impression": {
-    "then": {
-     "rank": 96,
-     "score": 0.607
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.393
-    }
+    "then": 0.92,
+    "now": 0.76
    },
    "lasting_impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.28
-    },
-    "now": {
-     "rank": 77,
-     "score": 0.246
-    }
+    "then": 0.6,
+    "now": 0.54
    },
    "aesthetic": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.82,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.94,
+    "now": 0.9
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.201
-    }
+    "then": 0.75,
+    "now": 0.75
    }
   }
  },
@@ -7865,94 +3977,40 @@
   "credit": "Katsushika Hokusai",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.85,
+    "now": 0.86
    },
    "message": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.65,
+    "now": 0.68
    },
    "hype": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 99,
-     "score": 0.885
-    }
+    "then": 0.75,
+    "now": 0.99
    },
    "impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.335
-    }
+    "then": 0.6,
+    "now": 0.86
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.607
-    }
+    "then": 0.84,
+    "now": 0.92
    },
    "lasting_impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.425
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.544
-    }
+    "then": 0.8,
+    "now": 0.9
    },
    "aesthetic": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.92,
+    "now": 0.96
    },
    "skill": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.8,
+    "now": 0.74
    },
    "human_value": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.9,
+    "now": 0.97
    }
   }
  },
@@ -7974,94 +4032,40 @@
   "credit": "Louis Daguerre",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.602
-    }
+    "then": 0.99,
+    "now": 0.95
    },
    "message": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.7,
+    "now": 0.45
    },
    "hype": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.9,
+    "now": 0.4
    },
    "impact": {
-    "then": {
-     "rank": 95,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.114
-    }
+    "then": 0.9,
+    "now": 0.6
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.066
-    }
+    "then": 0.8,
+    "now": -0.2
    },
    "lasting_impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.466
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.304
-    }
+    "then": 0.84,
+    "now": 0.64
    },
    "aesthetic": {
-    "then": {
-     "rank": 30,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 18,
-     "score": 0.019
-    }
+    "then": 0.3,
+    "now": 0.18
    },
    "skill": {
-    "then": {
-     "rank": 20,
-     "score": 0.022
-    },
-    "now": {
-     "rank": 10,
-     "score": 0.01
-    }
+    "then": 0.2,
+    "now": 0.1
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.8,
+    "now": 0.68
    }
   }
  },
@@ -8083,94 +4087,40 @@
   "credit": "Utagawa Hiroshige",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.72,
+    "now": 0.74
    },
    "message": {
-    "then": {
-     "rank": 58,
-     "score": 0.106
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.58,
+    "now": 0.55
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.65,
+    "now": 0.62
    },
    "impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.064
-    }
+    "then": 0.3,
+    "now": 0.44
    },
    "first_impression": {
-    "then": {
-     "rank": 82,
-     "score": 0.299
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.273
-    }
+    "then": 0.64,
+    "now": 0.6
    },
    "lasting_impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.194
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.214
-    }
+    "then": 0.44,
+    "now": 0.48
    },
    "aesthetic": {
-    "then": {
-     "rank": 86,
-     "score": 0.335
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.86,
+    "now": 0.84
    },
    "skill": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.136
-    }
+    "then": 0.72,
+    "now": 0.65
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.75,
+    "now": 0.74
    }
   }
  },
@@ -8192,94 +4142,40 @@
   "credit": "Jean-François Millet",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.65,
+    "now": 0.55
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.9,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.75,
+    "now": 0.68
    },
    "impact": {
-    "then": {
-     "rank": 62,
-     "score": 0.027
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.022
-    }
+    "then": 0.24,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 68,
-     "score": 0.145
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.119
-    }
+    "then": 0.36,
+    "now": 0.3
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.137
-    }
+    "then": 0.4,
+    "now": 0.32
    },
    "aesthetic": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.72,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.8,
+    "now": 0.72
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.85,
+    "now": 0.8
    }
   }
  },
@@ -8301,94 +4197,40 @@
   "credit": "Édouard Manet",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.85,
+    "now": 0.8
    },
    "message": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.88,
+    "now": 0.8
    },
    "hype": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.99,
+    "now": 0.7
    },
    "impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.178
-    }
+    "then": 0.8,
+    "now": 0.72
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.164
-    }
+    "then": -0.5,
+    "now": 0.4
    },
    "lasting_impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.425
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.344
-    }
+    "then": 0.8,
+    "now": 0.7
    },
    "aesthetic": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.55,
+    "now": 0.52
    },
    "skill": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.6,
+    "now": 0.58
    },
    "human_value": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.6,
+    "now": 0.58
    }
   }
  },
@@ -8410,94 +4252,40 @@
   "credit": "Claude Monet",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.88,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.65,
+    "now": 0.52
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.85,
+    "now": 0.82
    },
    "impact": {
-    "then": {
-     "rank": 88,
-     "score": 0.209
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.249
-    }
+    "then": 0.76,
+    "now": 0.8
    },
    "first_impression": {
-    "then": {
-     "rank": 62,
-     "score": 0.093
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.077
-    }
+    "then": -0.3,
+    "now": 0.2
    },
    "lasting_impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.466
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.425
-    }
+    "then": 0.84,
+    "now": 0.8
    },
    "aesthetic": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.5,
+    "now": 0.62
    },
    "skill": {
-    "then": {
-     "rank": 35,
-     "score": 0.045
-    },
-    "now": {
-     "rank": 30,
-     "score": 0.036
-    }
+    "then": 0.35,
+    "now": 0.3
    },
    "human_value": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.65,
+    "now": 0.72
    }
   }
  },
@@ -8519,94 +4307,40 @@
   "credit": "Georges Seurat",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.92,
+    "now": 0.86
    },
    "message": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.68,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.82,
+    "now": 0.86
    },
    "impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.114
-    }
+    "then": 0.6,
+    "now": 0.6
    },
    "first_impression": {
-    "then": {
-     "rank": 88,
-     "score": 0.393
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.273
-    }
+    "then": 0.76,
+    "now": 0.6
    },
    "lasting_impact": {
-    "then": {
-     "rank": 82,
-     "score": 0.304
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.304
-    }
+    "then": 0.64,
+    "now": 0.64
    },
    "aesthetic": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.78,
+    "now": 0.8
    },
    "skill": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.85,
+    "now": 0.86
    },
    "human_value": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.65,
+    "now": 0.76
    }
   }
  },
@@ -8628,94 +4362,40 @@
   "credit": "Vincent van Gogh",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.9,
+    "now": 0.9
    },
    "message": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.72,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 10,
-     "score": 0.01
-    },
-    "now": {
-     "rank": 99,
-     "score": 0.885
-    }
+    "then": 0.1,
+    "now": 0.99
    },
    "impact": {
-    "then": {
-     "rank": 10,
-     "score": -0.249
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.374
-    }
+    "then": 0.0,
+    "now": 0.88
    },
    "first_impression": {
-    "then": {
-     "rank": 75,
-     "score": 0.214
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.655
-    }
+    "then": 0.5,
+    "now": 0.94
    },
    "lasting_impact": {
-    "then": {
-     "rank": 80,
-     "score": 0.28
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.579
-    }
+    "then": 0.6,
+    "now": 0.92
    },
    "aesthetic": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.794
-    }
+    "then": 0.82,
+    "now": 0.98
    },
    "skill": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.62,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.794
-    }
+    "then": 0.8,
+    "now": 0.98
    }
   }
  },
@@ -8737,94 +4417,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Lautrec_moulin_rouge,_la_goulue_(poster)_1891.jpg",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.85,
+    "now": 0.66
    },
    "hype": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.88,
+    "now": 0.62
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.047
-    }
+    "then": 0.5,
+    "now": 0.36
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.183
-    }
+    "then": 0.8,
+    "now": 0.44
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.137
-    }
+    "then": 0.4,
+    "now": 0.32
    },
    "aesthetic": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.75,
+    "now": 0.7
    },
    "skill": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.62,
+    "now": 0.45
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.55,
+    "now": 0.52
    }
   }
  },
@@ -8846,94 +4472,40 @@
   "credit": "Edvard Munch",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 94,
-     "score": 0.556
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.94,
+    "now": 0.92
    },
    "message": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.95,
+    "now": 0.96
    },
    "hype": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 98,
-     "score": 0.794
-    }
+    "then": 0.7,
+    "now": 0.98
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.302
-    }
+    "then": 0.5,
+    "now": 0.84
    },
    "first_impression": {
-    "then": {
-     "rank": 92,
-     "score": 0.478
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.534
-    }
+    "then": 0.84,
+    "now": 0.88
    },
    "lasting_impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.425
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.515
-    }
+    "then": 0.8,
+    "now": 0.88
    },
    "aesthetic": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.45,
+    "now": 0.6
    },
    "skill": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 35,
-     "score": 0.045
-    }
+    "then": 0.4,
+    "now": 0.35
    },
    "human_value": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 95,
-     "score": 0.602
-    }
+    "then": 0.85,
+    "now": 0.95
    }
   }
  },
@@ -8955,94 +4527,40 @@
   "credit": "Paul Gauguin",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.72,
+    "now": 0.58
    },
    "message": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.85,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 35,
-     "score": 0.045
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.35,
+    "now": 0.52
    },
    "impact": {
-    "then": {
-     "rank": 40,
-     "score": -0.022
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.004
-    }
+    "then": 0.15,
+    "now": 0.04
    },
    "first_impression": {
-    "then": {
-     "rank": 75,
-     "score": 0.214
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.145
-    }
+    "then": 0.5,
+    "now": 0.36
    },
    "lasting_impact": {
-    "then": {
-     "rank": 62,
-     "score": 0.101
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.084
-    }
+    "then": 0.24,
+    "now": 0.2
    },
    "aesthetic": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.68,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.65,
+    "now": 0.55
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.7,
+    "now": 0.66
    }
   }
  },
@@ -9064,94 +4582,40 @@
   "credit": "Original uploader was Jreferee at en.wikipedia",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.85,
+    "now": 0.88
    },
    "message": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.9,
+    "now": 0.8
    },
    "hype": {
-    "then": {
-     "rank": 25,
-     "score": 0.029
-    },
-    "now": {
-     "rank": 30,
-     "score": 0.036
-    }
+    "then": 0.25,
+    "now": 0.3
    },
    "impact": {
-    "then": {
-     "rank": 15,
-     "score": -0.165
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.01
-    }
+    "then": 0.0,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 68,
-     "score": 0.145
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.127
-    }
+    "then": 0.36,
+    "now": 0.32
    },
    "lasting_impact": {
-    "then": {
-     "rank": 40,
-     "score": -0.084
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.016
-    }
+    "then": 0.1,
+    "now": 0.04
    },
    "aesthetic": {
-    "then": {
-     "rank": 58,
-     "score": 0.106
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.58,
+    "now": 0.55
    },
    "skill": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.75,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.55,
+    "now": 0.6
    }
   }
  },
@@ -9173,94 +4637,40 @@
   "credit": "Gustav Klimt",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.82,
+    "now": 0.76
    },
    "message": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.78,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.481
-    }
+    "then": 0.75,
+    "now": 0.92
    },
    "impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.022
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.055
-    }
+    "then": 0.2,
+    "now": 0.4
    },
    "first_impression": {
-    "then": {
-     "rank": 90,
-     "score": 0.433
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.478
-    }
+    "then": 0.8,
+    "now": 0.84
    },
    "lasting_impact": {
-    "then": {
-     "rank": 72,
-     "score": 0.194
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.304
-    }
+    "then": 0.44,
+    "now": 0.64
    },
    "aesthetic": {
-    "then": {
-     "rank": 95,
-     "score": 0.602
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.95,
+    "now": 0.94
    },
    "skill": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.88,
+    "now": 0.8
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.75,
+    "now": 0.84
    }
   }
  },
@@ -9282,94 +4692,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_1907_-_Altarpiece_-_No_1_-_Group_X_-_Altarpieces.jpg",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.99,
+    "now": 0.94
    },
    "message": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.6,
+    "now": 0.55
    },
    "hype": {
-    "then": {
-     "rank": 2,
-     "score": 0.002
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.02,
+    "now": 0.6
    },
    "impact": {
-    "then": {
-     "rank": 2,
-     "score": -0.655
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.01
-    }
+    "then": 0.0,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.327
-    }
+    "then": 0.6,
+    "now": 0.68
    },
    "lasting_impact": {
-    "then": {
-     "rank": 50,
-     "score": 0.0
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.137
-    }
+    "then": 0.0,
+    "now": 0.32
    },
    "aesthetic": {
-    "then": {
-     "rank": 78,
-     "score": 0.228
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.78,
+    "now": 0.8
    },
    "skill": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 48,
-     "score": 0.074
-    }
+    "then": 0.6,
+    "now": 0.48
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.45,
+    "now": 0.6
    }
   }
  },
@@ -9391,94 +4747,40 @@
   "credit": "Kazimir Malevich",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 97,
-     "score": 0.718
-    }
+    "then": 0.99,
+    "now": 0.97
    },
    "message": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.8,
+    "now": 0.74
    },
    "hype": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.7,
+    "now": 0.72
    },
    "impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.249
-    }
+    "then": 0.7,
+    "now": 0.8
    },
    "first_impression": {
-    "then": {
-     "rank": 40,
-     "score": -0.066
-    },
-    "now": {
-     "rank": 20,
-     "score": -0.197
-    }
+    "then": -0.2,
+    "now": -0.2
    },
    "lasting_impact": {
-    "then": {
-     "rank": 92,
-     "score": 0.466
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.39
-    }
+    "then": 0.84,
+    "now": 0.76
    },
    "aesthetic": {
-    "then": {
-     "rank": 8,
-     "score": 0.008
-    },
-    "now": {
-     "rank": 8,
-     "score": 0.008
-    }
+    "then": 0.08,
+    "now": 0.08
    },
    "skill": {
-    "then": {
-     "rank": 5,
-     "score": 0.005
-    },
-    "now": {
-     "rank": 4,
-     "score": 0.004
-    }
+    "then": 0.05,
+    "now": 0.04
    },
    "human_value": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.4,
+    "now": 0.4
    }
   }
  },
@@ -9500,94 +4802,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.201
-    }
+    "then": 0.88,
+    "now": 0.75
    },
    "message": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 36,
-     "score": 0.047
-    }
+    "then": 0.45,
+    "now": 0.36
    },
    "hype": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.55,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 65,
-     "score": 0.036
-    }
+    "then": 0.4,
+    "now": 0.3
    },
    "first_impression": {
-    "then": {
-     "rank": 68,
-     "score": 0.145
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.093
-    }
+    "then": 0.36,
+    "now": 0.24
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.137
-    }
+    "then": 0.4,
+    "now": 0.32
    },
    "aesthetic": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.68,
+    "now": 0.68
    },
    "skill": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.55,
+    "now": 0.45
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.45,
+    "now": 0.5
    }
   }
  },
@@ -9609,94 +4857,40 @@
   "link": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.318
-    }
+    "then": 0.92,
+    "now": 0.85
    },
    "message": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.55,
+    "now": 0.52
    },
    "hype": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.45,
+    "now": 0.74
    },
    "impact": {
-    "then": {
-     "rank": 75,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.165
-    }
+    "then": 0.5,
+    "now": 0.7
    },
    "first_impression": {
-    "then": {
-     "rank": 50,
-     "score": 0.002
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.032
-    }
+    "then": 0.0,
+    "now": -0.1
    },
    "lasting_impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.344
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.33
-    }
+    "then": 0.7,
+    "now": 0.68
    },
    "aesthetic": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.55,
+    "now": 0.6
    },
    "skill": {
-    "then": {
-     "rank": 25,
-     "score": 0.029
-    },
-    "now": {
-     "rank": 15,
-     "score": 0.015
-    }
+    "then": 0.25,
+    "now": 0.15
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.45,
+    "now": 0.52
    }
   }
  },
@@ -9718,94 +4912,40 @@
   "credit": "Grant Wood",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.6,
+    "now": 0.62
    },
    "message": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.75,
+    "now": 0.72
    },
    "hype": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.75,
+    "now": 0.9
    },
    "impact": {
-    "then": {
-     "rank": 35,
-     "score": -0.036
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.027
-    }
+    "then": 0.35,
+    "now": 0.24
    },
    "first_impression": {
-    "then": {
-     "rank": 72,
-     "score": 0.183
-    },
-    "now": {
-     "rank": 75,
-     "score": 0.214
-    }
+    "then": 0.44,
+    "now": 0.5
    },
    "lasting_impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.084
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.214
-    }
+    "then": 0.2,
+    "now": 0.48
    },
    "aesthetic": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.45,
+    "now": 0.45
    },
    "skill": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.75,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.178
-    }
+    "then": 0.75,
+    "now": 0.72
    }
   }
  },
@@ -9827,94 +4967,40 @@
   "credit": "Dorothea Lange",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.65,
+    "now": 0.62
    },
    "message": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.96,
+    "now": 0.94
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.249
-    }
+    "then": 0.85,
+    "now": 0.8
    },
    "impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 72,
-     "score": 0.064
-    }
+    "then": 0.4,
+    "now": 0.44
    },
    "first_impression": {
-    "then": {
-     "rank": 94,
-     "score": 0.534
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.433
-    }
+    "then": 0.88,
+    "now": 0.8
    },
    "lasting_impact": {
-    "then": {
-     "rank": 82,
-     "score": 0.304
-    },
-    "now": {
-     "rank": 80,
-     "score": 0.28
-    }
+    "then": 0.64,
+    "now": 0.6
    },
    "aesthetic": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.68,
+    "now": 0.66
    },
    "skill": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.5,
+    "now": 0.4
    },
    "human_value": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.422
-    }
+    "then": 0.92,
+    "now": 0.9
    }
   }
  },
@@ -9936,94 +5022,40 @@
   "credit": "Pablo Picasso",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.9,
+    "now": 0.86
    },
    "message": {
-    "then": {
-     "rank": 99,
-     "score": 0.885
-    },
-    "now": {
-     "rank": 99,
-     "score": 0.885
-    }
+    "then": 0.99,
+    "now": 0.99
    },
    "hype": {
-    "then": {
-     "rank": 97,
-     "score": 0.718
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.516
-    }
+    "then": 0.97,
+    "now": 0.93
    },
    "impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.249
-    }
+    "then": 0.7,
+    "now": 0.8
    },
    "first_impression": {
-    "then": {
-     "rank": 95,
-     "score": 0.569
-    },
-    "now": {
-     "rank": 92,
-     "score": 0.478
-    }
+    "then": 0.9,
+    "now": 0.84
    },
    "lasting_impact": {
-    "then": {
-     "rank": 93,
-     "score": 0.489
-    },
-    "now": {
-     "rank": 93,
-     "score": 0.489
-    }
+    "then": 0.86,
+    "now": 0.86
    },
    "aesthetic": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.55,
+    "now": 0.58
    },
    "skill": {
-    "then": {
-     "rank": 75,
-     "score": 0.201
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.165
-    }
+    "then": 0.75,
+    "now": 0.7
    },
    "human_value": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 96,
-     "score": 0.655
-    }
+    "then": 0.96,
+    "now": 0.96
    }
   }
  },
@@ -10045,94 +5077,40 @@
   "credit": "Frida Kahlo",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.8,
+    "now": 0.78
    },
    "message": {
-    "then": {
-     "rank": 88,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.88,
+    "now": 0.86
    },
    "hype": {
-    "then": {
-     "rank": 30,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.228
-    }
+    "then": 0.3,
+    "now": 0.78
    },
    "impact": {
-    "then": {
-     "rank": 25,
-     "score": -0.08
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.04
-    }
+    "then": 0.05,
+    "now": 0.32
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.299
-    }
+    "then": 0.6,
+    "now": 0.64
    },
    "lasting_impact": {
-    "then": {
-     "rank": 60,
-     "score": 0.084
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.175
-    }
+    "then": 0.2,
+    "now": 0.4
    },
    "aesthetic": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.65,
+    "now": 0.66
    },
    "skill": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.65,
+    "now": 0.6
    },
    "human_value": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.7,
+    "now": 0.76
    }
   }
  },
@@ -10154,94 +5132,40 @@
   "credit": "Edward Hopper",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 66,
-     "score": 0.142
-    }
+    "then": 0.65,
+    "now": 0.66
    },
    "message": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.82,
+    "now": 0.82
    },
    "hype": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.7,
+    "now": 0.88
    },
    "impact": {
-    "then": {
-     "rank": 40,
-     "score": -0.022
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.047
-    }
+    "then": 0.3,
+    "now": 0.36
    },
    "first_impression": {
-    "then": {
-     "rank": 82,
-     "score": 0.299
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.299
-    }
+    "then": 0.64,
+    "now": 0.64
    },
    "lasting_impact": {
-    "then": {
-     "rank": 70,
-     "score": 0.175
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.234
-    }
+    "then": 0.4,
+    "now": 0.52
    },
    "aesthetic": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.209
-    }
+    "then": 0.72,
+    "now": 0.76
    },
    "skill": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.72,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 82,
-     "score": 0.274
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.82,
+    "now": 0.84
    }
   }
  },
@@ -10263,94 +5187,40 @@
   "credit": "Jackson Pollock",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.96,
+    "now": 0.86
    },
    "message": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 38,
-     "score": 0.051
-    }
+    "then": 0.5,
+    "now": 0.38
    },
    "hype": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.9,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.131
-    }
+    "then": 0.8,
+    "now": 0.64
    },
    "first_impression": {
-    "then": {
-     "rank": 70,
-     "score": 0.164
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.066
-    }
+    "then": 0.4,
+    "now": -0.2
    },
    "lasting_impact": {
-    "then": {
-     "rank": 85,
-     "score": 0.344
-    },
-    "now": {
-     "rank": 78,
-     "score": 0.256
-    }
+    "then": 0.7,
+    "now": 0.56
    },
    "aesthetic": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.45,
+    "now": 0.42
    },
    "skill": {
-    "then": {
-     "rank": 35,
-     "score": 0.045
-    },
-    "now": {
-     "rank": 20,
-     "score": 0.022
-    }
+    "then": 0.35,
+    "now": 0.2
    },
    "human_value": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 38,
-     "score": 0.051
-    }
+    "then": 0.4,
+    "now": 0.38
    }
   }
  },
@@ -10372,94 +5242,40 @@
   "credit": "Brandon Fick",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 84,
-     "score": 0.302
-    }
+    "then": 0.9,
+    "now": 0.84
    },
    "message": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 74,
-     "score": 0.193
-    }
+    "then": 0.8,
+    "now": 0.74
    },
    "hype": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.92,
+    "now": 0.88
    },
    "impact": {
-    "then": {
-     "rank": 94,
-     "score": 0.374
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.249
-    }
+    "then": 0.88,
+    "now": 0.8
    },
    "first_impression": {
-    "then": {
-     "rank": 60,
-     "score": 0.077
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.066
-    }
+    "then": 0.2,
+    "now": -0.2
    },
    "lasting_impact": {
-    "then": {
-     "rank": 90,
-     "score": 0.425
-    },
-    "now": {
-     "rank": 85,
-     "score": 0.344
-    }
+    "then": 0.8,
+    "now": 0.7
    },
    "aesthetic": {
-    "then": {
-     "rank": 25,
-     "score": 0.029
-    },
-    "now": {
-     "rank": 28,
-     "score": 0.033
-    }
+    "then": 0.25,
+    "now": 0.28
    },
    "skill": {
-    "then": {
-     "rank": 15,
-     "score": 0.015
-    },
-    "now": {
-     "rank": 12,
-     "score": 0.012
-    }
+    "then": 0.15,
+    "now": 0.12
    },
    "human_value": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.55,
+    "now": 0.55
    }
   }
  },
@@ -10481,94 +5297,40 @@
   "credit": "National Institutes of Health",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 80,
-     "score": 0.249
-    },
-    "now": {
-     "rank": 82,
-     "score": 0.274
-    }
+    "then": 0.8,
+    "now": 0.82
    },
    "message": {
-    "then": {
-     "rank": 96,
-     "score": 0.655
-    },
-    "now": {
-     "rank": 94,
-     "score": 0.556
-    }
+    "then": 0.96,
+    "now": 0.94
    },
    "hype": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.9,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.022
-    }
+    "then": 0.3,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 95,
-     "score": 0.569
-    },
-    "now": {
-     "rank": 90,
-     "score": 0.433
-    }
+    "then": 0.9,
+    "now": 0.8
    },
    "lasting_impact": {
-    "then": {
-     "rank": 65,
-     "score": 0.128
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.101
-    }
+    "then": 0.3,
+    "now": 0.24
    },
    "aesthetic": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.45,
+    "now": 0.45
    },
    "skill": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.6,
+    "now": 0.55
    },
    "human_value": {
-    "then": {
-     "rank": 90,
-     "score": 0.422
-    },
-    "now": {
-     "rank": 88,
-     "score": 0.374
-    }
+    "then": 0.9,
+    "now": 0.88
    }
   }
  },
@@ -10590,94 +5352,40 @@
   "credit": "Joachim F. Thurn",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.55,
+    "now": 0.52
    },
    "message": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 86,
-     "score": 0.335
-    }
+    "then": 0.92,
+    "now": 0.86
    },
    "hype": {
-    "then": {
-     "rank": 85,
-     "score": 0.318
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.85,
+    "now": 0.68
    },
    "impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.01
-    },
-    "now": {
-     "rank": 45,
-     "score": -0.01
-    }
+    "then": 0.3,
+    "now": 0.15
    },
    "first_impression": {
-    "then": {
-     "rank": 85,
-     "score": 0.343
-    },
-    "now": {
-     "rank": 76,
-     "score": 0.226
-    }
+    "then": 0.7,
+    "now": 0.52
    },
    "lasting_impact": {
-    "then": {
-     "rank": 50,
-     "score": 0.0
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.016
-    }
+    "then": 0.0,
+    "now": 0.04
    },
    "aesthetic": {
-    "then": {
-     "rank": 40,
-     "score": 0.055
-    },
-    "now": {
-     "rank": 40,
-     "score": 0.055
-    }
+    "then": 0.4,
+    "now": 0.4
    },
    "skill": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.55,
+    "now": 0.45
    },
    "human_value": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.65,
+    "now": 0.62
    }
   }
  },
@@ -10694,94 +5402,40 @@
   "link": "https://en.wikipedia.org/wiki/Eduardo_Kobra",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 30,
-     "score": 0.036
-    },
-    "now": {
-     "rank": 28,
-     "score": 0.033
-    }
+    "then": 0.3,
+    "now": 0.28
    },
    "message": {
-    "then": {
-     "rank": 70,
-     "score": 0.165
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.7,
+    "now": 0.62
    },
    "hype": {
-    "then": {
-     "rank": 65,
-     "score": 0.136
-    },
-    "now": {
-     "rank": 35,
-     "score": 0.045
-    }
+    "then": 0.65,
+    "now": 0.35
    },
    "impact": {
-    "then": {
-     "rank": 30,
-     "score": -0.055
-    },
-    "now": {
-     "rank": 25,
-     "score": -0.08
-    }
+    "then": 0.15,
+    "now": 0.1
    },
    "first_impression": {
-    "then": {
-     "rank": 80,
-     "score": 0.273
-    },
-    "now": {
-     "rank": 70,
-     "score": 0.164
-    }
+    "then": 0.6,
+    "now": 0.4
    },
    "lasting_impact": {
-    "then": {
-     "rank": 50,
-     "score": 0.0
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.0
-    }
+    "then": 0.0,
+    "now": 0.0
    },
    "aesthetic": {
-    "then": {
-     "rank": 62,
-     "score": 0.122
-    },
-    "now": {
-     "rank": 60,
-     "score": 0.114
-    }
+    "then": 0.62,
+    "now": 0.6
    },
    "skill": {
-    "then": {
-     "rank": 72,
-     "score": 0.178
-    },
-    "now": {
-     "rank": 68,
-     "score": 0.153
-    }
+    "then": 0.72,
+    "now": 0.68
    },
    "human_value": {
-    "then": {
-     "rank": 60,
-     "score": 0.114
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.08
-    }
+    "then": 0.6,
+    "now": 0.5
    }
   }
  },
@@ -10803,94 +5457,40 @@
   "credit": "Amy Sherald",
   "scores": {
    "originality": {
-    "then": {
-     "rank": 50,
-     "score": 0.08
-    },
-    "now": {
-     "rank": 45,
-     "score": 0.066
-    }
+    "then": 0.5,
+    "now": 0.45
    },
    "message": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 58,
-     "score": 0.106
-    }
+    "then": 0.68,
+    "now": 0.58
    },
    "hype": {
-    "then": {
-     "rank": 92,
-     "score": 0.481
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.095
-    }
+    "then": 0.92,
+    "now": 0.55
    },
    "impact": {
-    "then": {
-     "rank": 45,
-     "score": -0.01
-    },
-    "now": {
-     "rank": 40,
-     "score": -0.022
-    }
+    "then": 0.25,
+    "now": 0.2
    },
    "first_impression": {
-    "then": {
-     "rank": 65,
-     "score": 0.119
-    },
-    "now": {
-     "rank": 55,
-     "score": 0.038
-    }
+    "then": 0.3,
+    "now": 0.1
    },
    "lasting_impact": {
-    "then": {
-     "rank": 50,
-     "score": 0.0
-    },
-    "now": {
-     "rank": 50,
-     "score": 0.0
-    }
+    "then": 0.0,
+    "now": 0.0
    },
    "aesthetic": {
-    "then": {
-     "rank": 55,
-     "score": 0.095
-    },
-    "now": {
-     "rank": 52,
-     "score": 0.085
-    }
+    "then": 0.55,
+    "now": 0.52
    },
    "skill": {
-    "then": {
-     "rank": 68,
-     "score": 0.153
-    },
-    "now": {
-     "rank": 62,
-     "score": 0.122
-    }
+    "then": 0.68,
+    "now": 0.62
    },
    "human_value": {
-    "then": {
-     "rank": 45,
-     "score": 0.066
-    },
-    "now": {
-     "rank": 42,
-     "score": 0.059
-    }
+    "then": 0.45,
+    "now": 0.42
    }
   }
  }
