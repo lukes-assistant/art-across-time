@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Art Across Time</title>
+<meta name="description" content="Browse two-dimensional and low-relief art by year, from Sulawesi cave painting to today.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><a href="#/">Art Across Time</a></h1>
+  <p>Paintings, drawings, prints, photographs, textiles and reliefs, from about 67,800 years ago to today.</p>
+</header>
+
+<nav class="bar" aria-label="Choose a year and a medium">
+  <div class="yearrow">
+    <button id="prev" title="Earlier" aria-label="Earlier">◀</button>
+    <output id="yearLabel">All years</output>
+    <button id="next" title="Later" aria-label="Later">▶</button>
+    <form id="yearForm">
+      <input id="yearInput" inputmode="numeric" placeholder="1650 or 500 BCE" aria-label="Year">
+      <button>Go</button>
+    </form>
+    <a id="home" href="#/">The 100</a>
+  </div>
+  <input id="slider" type="range" min="0" max="1000" value="1000" aria-label="Timeline">
+  <div id="ticks"></div>
+  <div id="media" class="chips"></div>
+</nav>
+
+<main>
+  <div id="jump" class="chips"></div>
+  <section id="index"></section>
+  <section id="live" hidden></section>
+</main>
+
+<dialog id="view">
+  <button id="close" aria-label="Close">✕</button>
+  <img id="vimg" alt="">
+  <div id="vtext"></div>
+</dialog>
+
+<footer>
+  <p>The index holds 100 works that Claude, an AI assistant, chose by hand. Live results come from
+  <a href="https://api.artic.edu/docs/">Art Institute of Chicago</a>,
+  <a href="https://metmuseum.github.io/">The Met</a>,
+  <a href="https://openaccess-api.clevelandart.org/">Cleveland Museum of Art</a>,
+  <a href="https://developers.vam.ac.uk/">V&amp;A</a>,
+  <a href="https://www.loc.gov/apis/">Library of Congress</a>,
+  <a href="https://developers.wellcomecollection.org/">Wellcome Collection</a> and
+  <a href="https://query.wikidata.org/">Wikidata / Wikimedia Commons</a>.
+  Each image keeps the rights and licence of its source.</p>
+</footer>
+<script src="sources.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
