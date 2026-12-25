@@ -16,10 +16,7 @@
   "license": "CC BY-NC-ND 4.0",
   "credit": "Oktaviana et al. 2026, Nature, Fig. 2 (unmodified)",
   "scores": {
-   "originality": {
-    "then": 1.0,
-    "now": 0.99
-   },
+   "originality": 1.0,
    "message": {
     "then": 1.0,
     "now": 0.7
@@ -48,10 +45,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "No older surviving image exists to compare with it.",
-    "now": "A hand outline as art remains a startling first idea."
-   },
+   "originality": "No older surviving image exists to compare with it.",
    "message": {
     "then": "The hand says \"I was here\" without any convention.",
     "now": "A modern viewer reads the human presence at once."
@@ -97,10 +91,7 @@
   "license": "CC BY 4.0",
   "credit": "Oktaviana et al. 2024, Nature, Fig. 3a (cropped; colours enhanced by the authors)",
   "scores": {
-   "originality": {
-    "then": 1.0,
-    "now": 0.99
-   },
+   "originality": 1.0,
    "message": {
     "then": 1.0,
     "now": 0.8
@@ -129,10 +120,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "No surviving earlier narrative scene rivals it.",
-    "now": "It is among the earliest known scenes with interaction."
-   },
+   "originality": "No surviving earlier narrative scene rivals it.",
    "message": {
     "then": "The figures gathered around a pig imply an event.",
     "now": "The pig is clear, but the meaning of the scene is lost."
@@ -178,10 +166,7 @@
   "license": "Public domain",
   "credit": "HTO",
   "scores": {
-   "originality": {
-    "then": 0.99,
-    "now": 0.96
-   },
+   "originality": 0.99,
    "message": {
     "then": 0.96,
     "now": 0.82
@@ -210,10 +195,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Overlapping heads in motion had no known equal.",
-    "now": "The composition still looks inventive and fresh."
-   },
+   "originality": "Overlapping heads in motion had no known equal.",
    "message": {
     "then": "The hunting pride is clear at once.",
     "now": "The lions read clearly without any context."
@@ -259,10 +241,7 @@
   "license": "CC BY 3.0",
   "credit": "photo 120, œuvre dont l'auteur est mort depuis environ 25 000 ans",
   "scores": {
-   "originality": {
-    "then": 0.92,
-    "now": 0.85
-   },
+   "originality": 0.92,
    "message": {
     "then": 0.9,
     "now": 0.62
@@ -291,10 +270,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A woman with a horn in relief was a rare idea.",
-    "now": "The pose and horn still intrigue."
-   },
+   "originality": "A woman with a horn in relief was a rare idea.",
    "message": {
     "then": "The raised horn marks a meaningful act.",
     "now": "We sense ritual, but we cannot read it."
@@ -340,10 +316,7 @@
   "license": "Public domain",
   "credit": "EU",
   "scores": {
-   "originality": {
-    "then": 0.95,
-    "now": 0.9
-   },
+   "originality": 0.95,
    "message": {
     "then": 0.94,
     "now": 0.8
@@ -372,10 +345,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Huge running animals filled a whole chamber.",
-    "now": "The scale and layout remain distinctive."
-   },
+   "originality": "Huge running animals filled a whole chamber.",
    "message": {
     "then": "The herd conveys power and movement.",
     "now": "The animals need no explanation."
@@ -421,10 +391,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "Museo de Altamira y D. Rodríguez",
   "scores": {
-   "originality": {
-    "then": 0.93,
-    "now": 0.88
-   },
+   "originality": 0.93,
    "message": {
     "then": 0.85,
     "now": 0.7
@@ -453,10 +420,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Using ceiling bulges as bodies was brilliant.",
-    "now": "The use of relief in the rock still surprises."
-   },
+   "originality": "Using ceiling bulges as bodies was brilliant.",
    "message": {
     "then": "The resting bison are clear and vivid.",
     "now": "We see bison, but not the purpose."
@@ -502,10 +466,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "TimJN1",
   "scores": {
-   "originality": {
-    "then": 0.92,
-    "now": 0.82
-   },
+   "originality": 0.92,
    "message": {
     "then": 0.82,
     "now": 0.52
@@ -534,10 +495,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The slender adorned figures formed a new style.",
-    "now": "The elongated style looks unlike other rock art."
-   },
+   "originality": "The slender adorned figures formed a new style.",
    "message": {
     "then": "Dress and posture suggest ceremony.",
     "now": "The meaning is largely closed to outsiders."
@@ -583,10 +541,7 @@
   "license": "Public domain",
   "credit": "Mariano",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.7
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.92,
     "now": 0.85
@@ -615,10 +570,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Hand stencils were already a very old idea.",
-    "now": "The massed hands make an unusual composition."
-   },
+   "originality": "Hand stencils were already a very old idea.",
    "message": {
     "then": "Many hands state the presence of a community.",
     "now": "The message crosses every language."
@@ -664,10 +616,7 @@
   "license": "Public domain",
   "credit": "anonymous",
   "scores": {
-   "originality": {
-    "then": 0.95,
-    "now": 0.82
-   },
+   "originality": 0.95,
    "message": {
     "then": 0.96,
     "now": 0.78
@@ -696,10 +645,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "It fixed a new way to show a king.",
-    "now": "The early royal formula is still distinctive."
-   },
+   "originality": "It fixed a new way to show a king.",
    "message": {
     "then": "Scale and registers announce victory clearly.",
     "now": "The smiting king reads at once, but details need study."
@@ -745,10 +691,7 @@
   "license": "CC BY 2.0",
   "credit": "Denis Bourez from France",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.72
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.9,
     "now": 0.72
@@ -777,10 +720,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Inlaid registers told war and peace together.",
-    "now": "The paired narrative remains clever."
-   },
+   "originality": "Inlaid registers told war and peace together.",
    "message": {
     "then": "Rows of figures make the sequence clear.",
     "now": "The story is mostly readable today."
@@ -826,10 +766,7 @@
   "license": "Public domain",
   "credit": "unknown Indus Valley Civilization sealmaker from Mohenjodaro archaeological site",
   "scores": {
-   "originality": {
-    "then": 0.75,
-    "now": 0.62
-   },
+   "originality": 0.75,
    "message": {
     "then": 0.65,
     "now": 0.42
@@ -858,10 +795,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A seated horned figure among beasts was striking.",
-    "now": "The image still provokes new readings."
-   },
+   "originality": "A seated horned figure among beasts was striking.",
    "message": {
     "then": "The pose signals sacred status.",
     "now": "The script and figure remain unread."
@@ -907,10 +841,7 @@
   "license": "CC0",
   "credit": "Gleb Simonov",
   "scores": {
-   "originality": {
-    "then": 0.9,
-    "now": 0.82
-   },
+   "originality": 0.9,
    "message": {
     "then": 0.78,
     "now": 0.55
@@ -939,10 +870,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A landscape without people was very unusual.",
-    "now": "It remains an early pure landscape."
-   },
+   "originality": "A landscape without people was very unusual.",
    "message": {
     "then": "Flowers and swallows convey spring directly.",
     "now": "The season is easy to feel."
@@ -988,10 +916,7 @@
   "license": "Public domain",
   "credit": "",
   "scores": {
-   "originality": {
-    "then": 0.55,
-    "now": 0.58
-   },
+   "originality": 0.55,
    "message": {
     "then": 0.85,
     "now": 0.72
@@ -1020,10 +945,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "It followed an established tomb formula with flair.",
-    "now": "The formula is familiar, but the naturalism stands out."
-   },
+   "originality": "It followed an established tomb formula with flair.",
    "message": {
     "then": "The scene states abundance and mastery.",
     "now": "The hunt reads clearly today."
@@ -1069,10 +991,7 @@
   "license": "Public domain",
   "credit": "Photographed by the British Museum; original artist unknown",
   "scores": {
-   "originality": {
-    "then": 0.45,
-    "now": 0.55
-   },
+   "originality": 0.45,
    "message": {
     "then": 0.92,
     "now": 0.82
@@ -1101,10 +1020,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The judgement formula was already known.",
-    "now": "The weighing scene remains a memorable idea."
-   },
+   "originality": "The judgement formula was already known.",
    "message": {
     "then": "The scales explain moral judgement clearly.",
     "now": "Most viewers grasp that a life is weighed."
@@ -1150,10 +1066,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "Carole Raddato from FRANKFURT, Germany",
   "scores": {
-   "originality": {
-    "then": 0.88,
-    "now": 0.85
-   },
+   "originality": 0.88,
    "message": {
     "then": 0.92,
     "now": 0.85
@@ -1182,10 +1095,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Animal suffering was shown with new intensity.",
-    "now": "The sympathy for the lions still feels fresh."
-   },
+   "originality": "Animal suffering was shown with new intensity.",
    "message": {
     "then": "The king's triumph is unmistakable.",
     "now": "The drama reads without context."
@@ -1231,10 +1141,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "LBM1948",
   "scores": {
-   "originality": {
-    "then": 0.78,
-    "now": 0.7
-   },
+   "originality": 0.78,
    "message": {
     "then": 0.8,
     "now": 0.58
@@ -1263,10 +1170,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Molded glazed brick on this scale was bold.",
-    "now": "Repeated animals in blue remain distinctive."
-   },
+   "originality": "Molded glazed brick on this scale was bold.",
    "message": {
     "then": "The beasts declare divine protection.",
     "now": "Grandeur is clear, but the gods are unfamiliar."
@@ -1312,10 +1216,7 @@
   "credit": "Sailko",
   "link": "https://commons.wikimedia.org/wiki/File:Exekias,_anfora_con_achille_e_aiace_che_giocano_a_dai,_castore_e_polluce,_da_vulci,_540-30_ac_ca._03.JPG",
   "scores": {
-   "originality": {
-    "then": 0.9,
-    "now": 0.76
-   },
+   "originality": 0.9,
    "message": {
     "then": 0.85,
     "now": 0.7
@@ -1344,10 +1245,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Heroes at play in armour was an inspired choice.",
-    "now": "The quiet moment is still clever."
-   },
+   "originality": "Heroes at play in armour was an inspired choice.",
    "message": {
     "then": "The bent heads show intense focus.",
     "now": "The game reads, but the heroes need a label."
@@ -1393,10 +1291,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "Phillip Maiwald (Nikopol)",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.5
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.9,
     "now": 0.6
@@ -1425,10 +1320,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Orderly tribute bearers extended older formulas.",
-    "now": "The repetition feels formal more than new."
-   },
+   "originality": "Orderly tribute bearers extended older formulas.",
    "message": {
     "then": "The procession states a vast, peaceful empire.",
     "now": "The idea of tribute is fairly clear."
@@ -1474,10 +1366,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "Carole Raddato",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.8
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.82,
     "now": 0.74
@@ -1506,10 +1395,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A leap as an image of death was fresh.",
-    "now": "The lone diver looks strikingly modern."
-   },
+   "originality": "A leap as an image of death was fresh.",
    "message": {
     "then": "The dive suggests passage between worlds.",
     "now": "The calm leap speaks, though its sense is debated."
@@ -1555,10 +1441,7 @@
   "license": "Public domain",
   "credit": "Unknown artistUnknown artist",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.72
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.75,
     "now": 0.62
@@ -1587,10 +1470,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A civic procession on a temple was bold.",
-    "now": "The flowing ranks remain a high invention."
-   },
+   "originality": "A civic procession on a temple was bold.",
    "message": {
     "then": "The riders express a proud city.",
     "now": "Movement is clear, but the occasion is debated."
@@ -1636,10 +1516,7 @@
   "license": "Public domain",
   "credit": "anonymous",
   "scores": {
-   "originality": {
-    "then": 0.8,
-    "now": 0.78
-   },
+   "originality": 0.8,
    "message": {
     "then": 0.92,
     "now": 0.7
@@ -1668,10 +1545,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A vertical map of the cosmos was elaborate.",
-    "now": "The layered cosmos still looks original."
-   },
+   "originality": "A vertical map of the cosmos was elaborate.",
    "message": {
     "then": "It guides the dead through clear realms.",
     "now": "Outsiders need help to read the realms."
@@ -1717,10 +1591,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Photograph by Mike Peel (www.mikepeel.net).",
   "scores": {
-   "originality": {
-    "then": 0.75,
-    "now": 0.74
-   },
+   "originality": 0.75,
    "message": {
     "then": 0.6,
     "now": 0.4
@@ -1749,10 +1620,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Dense repeated figures showed rich invention.",
-    "now": "The flying figures look inventive today."
-   },
+   "originality": "Dense repeated figures showed rich invention.",
    "message": {
     "then": "The figures likely carried ritual ideas.",
     "now": "The meaning is obscure now."
@@ -1798,10 +1666,7 @@
   "license": "Public domain",
   "credit": "Unknown authorUnknown author",
   "scores": {
-   "originality": {
-    "then": 0.7,
-    "now": 0.65
-   },
+   "originality": 0.7,
    "message": {
     "then": 0.85,
     "now": 0.8
@@ -1830,10 +1695,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "It translated a great battle painting into stone.",
-    "now": "It is our best trace of a lost style."
-   },
+   "originality": "It translated a great battle painting into stone.",
    "message": {
     "then": "The charge and the flight are vivid.",
     "now": "The confrontation reads despite damage."
@@ -1879,10 +1741,7 @@
   "license": "Public domain",
   "credit": "Unknown authorUnknown author",
   "scores": {
-   "originality": {
-    "then": 0.68,
-    "now": 0.72
-   },
+   "originality": 0.68,
    "message": {
     "then": 0.7,
     "now": 0.62
@@ -1911,10 +1770,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A continuous life-size rite was unusual.",
-    "now": "The immersive red room remains distinctive."
-   },
+   "originality": "A continuous life-size rite was unusual.",
    "message": {
     "then": "The sequence suggests initiation.",
     "now": "The mystery itself holds attention."
@@ -1960,10 +1816,7 @@
   "license": "Public domain",
   "credit": "Unknown authorUnknown author",
   "scores": {
-   "originality": {
-    "then": 0.78,
-    "now": 0.82
-   },
+   "originality": 0.78,
    "message": {
     "then": 0.8,
     "now": 0.82
@@ -1992,10 +1845,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Lifelike wax likeness on mummies joined two traditions.",
-    "now": "The direct realism still surprises."
-   },
+   "originality": "Lifelike wax likeness on mummies joined two traditions.",
    "message": {
     "then": "The eyes present a real person.",
     "now": "The face speaks across two millennia."
@@ -2041,10 +1891,7 @@
   "license": "Public domain",
   "credit": "Unknown authorUnknown author",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.62
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.85,
     "now": 0.7
@@ -2073,10 +1920,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The gentle swaying figure refined a mural tradition.",
-    "now": "The pose remains distinctive."
-   },
+   "originality": "The gentle swaying figure refined a mural tradition.",
    "message": {
     "then": "Calm compassion is clearly expressed.",
     "now": "The serenity reads without doctrine."
@@ -2122,10 +1966,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Petar Milošević",
   "scores": {
-   "originality": {
-    "then": 0.55,
-    "now": 0.6
-   },
+   "originality": 0.55,
    "message": {
     "then": 0.92,
     "now": 0.76
@@ -2154,10 +1995,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Gold mosaic fused emperor and sacred order.",
-    "now": "The flat frontal majesty is still distinctive."
-   },
+   "originality": "Gold mosaic fused emperor and sacred order.",
    "message": {
     "then": "Halo and regalia state authority.",
     "now": "Power is clear, but the politics need context."
@@ -2203,10 +2041,7 @@
   "license": "Public domain",
   "credit": "Unknown artistUnknown artist",
   "scores": {
-   "originality": {
-    "then": 0.7,
-    "now": 0.68
-   },
+   "originality": 0.7,
    "message": {
     "then": 0.92,
     "now": 0.8
@@ -2235,10 +2070,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The living, asymmetric face was powerful.",
-    "now": "The two-sided face still intrigues."
-   },
+   "originality": "The living, asymmetric face was powerful.",
    "message": {
     "then": "Blessing hand and book make the role plain.",
     "now": "Christians and many others know the figure."
@@ -2284,10 +2116,7 @@
   "credit": "Yan Liben",
   "link": "https://commons.wikimedia.org/wiki/File:Yan_Liben._Thirteen_Emperors._Boston,_Museum_of_the_Fine_Arts.jpg",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.55
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.82,
     "now": 0.35
@@ -2316,10 +2145,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A row of rulers as moral types was effective.",
-    "now": "The format now looks repetitive."
-   },
+   "originality": "A row of rulers as moral types was effective.",
    "message": {
     "then": "Posture conveys each ruler's character.",
     "now": "The lessons need Chinese history."
@@ -2365,10 +2191,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "",
   "scores": {
-   "originality": {
-    "then": 0.75,
-    "now": 0.8
-   },
+   "originality": 0.75,
    "message": {
     "then": 0.86,
     "now": 0.62
@@ -2397,10 +2220,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Deep carving of a bloodletting rite was daring.",
-    "now": "The composition still looks startling."
-   },
+   "originality": "Deep carving of a bloodletting rite was daring.",
    "message": {
     "then": "The rite and ranks were plain to the Maya.",
     "now": "The rope through the tongue shocks, but context is needed."
@@ -2446,10 +2266,7 @@
   "license": "Public domain",
   "credit": "Eadfrith of Lindisfarne (presumed)",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.65
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.55,
     "now": 0.45
@@ -2478,10 +2295,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The interlaced initial pages were inventive.",
-    "now": "The geometry is still distinctive within its school."
-   },
+   "originality": "The interlaced initial pages were inventive.",
    "message": {
     "then": "The sacred opening is exalted.",
     "now": "The words and faith need context."
@@ -2527,10 +2341,7 @@
   "license": "Public domain",
   "credit": "Han Gan 韓幹 (active ca. 742–756)",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.7
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.75,
     "now": 0.68
@@ -2559,10 +2370,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A rearing horse alone on paper was vivid.",
-    "now": "The tethered energy still looks fresh."
-   },
+   "originality": "A rearing horse alone on paper was vivid.",
    "message": {
     "then": "The straining horse shows spirit.",
     "now": "Restraint and will are easy to read."
@@ -2608,10 +2416,7 @@
   "license": "Public domain",
   "credit": "",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.82
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.62,
     "now": 0.4
@@ -2640,10 +2445,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Two letters became a whole universe.",
-    "now": "The exuberant design remains unique."
-   },
+   "originality": "Two letters became a whole universe.",
    "message": {
     "then": "The page announces the birth of Christ.",
     "now": "Few modern viewers read the letters."
@@ -2689,10 +2491,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Heri nugroho",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.52
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.85,
     "now": 0.68
@@ -2721,10 +2520,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A walkable teaching in relief was ambitious.",
-    "now": "The scale of the programme remains notable."
-   },
+   "originality": "A walkable teaching in relief was ambitious.",
    "message": {
     "then": "Panels guide pilgrims through stories.",
     "now": "The stories need a guide today."
@@ -2770,10 +2566,7 @@
   "credit": "Fan Kuan",
   "link": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
   "scores": {
-   "originality": {
-    "then": 0.88,
-    "now": 0.78
-   },
+   "originality": 0.88,
    "message": {
     "then": 0.85,
     "now": 0.72
@@ -2802,10 +2595,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A monumental mountain with tiny travellers was definitive.",
-    "now": "The scale contrast still feels original."
-   },
+   "originality": "A monumental mountain with tiny travellers was definitive.",
    "message": {
     "then": "Nature dwarfs human life.",
     "now": "Awe at nature reads immediately."
@@ -2851,10 +2641,7 @@
   "license": "Public domain",
   "credit": "",
   "scores": {
-   "originality": {
-    "then": 0.8,
-    "now": 0.84
-   },
+   "originality": 0.8,
    "message": {
     "then": 0.95,
     "now": 0.93
@@ -2883,10 +2670,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A huge stitched chronicle was exceptional.",
-    "now": "The comic-strip flow still feels inventive."
-   },
+   "originality": "A huge stitched chronicle was exceptional.",
    "message": {
     "then": "Scenes and captions tell the conquest.",
     "now": "Anyone can follow the action."
@@ -2932,10 +2716,7 @@
   "license": "Public domain",
   "credit": "Imperial court in Kyoto",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.78
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.85,
     "now": 0.68
@@ -2964,10 +2745,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Roofless rooms showed private feeling.",
-    "now": "The viewpoint remains distinctive."
-   },
+   "originality": "Roofless rooms showed private feeling.",
    "message": {
     "then": "Composed rooms convey restrained emotion.",
     "now": "The mood is clear, the plot is not."
@@ -3013,10 +2791,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Randy Levine",
   "scores": {
-   "originality": {
-    "then": 0.5,
-    "now": 0.3
-   },
+   "originality": 0.5,
    "message": {
     "then": 0.65,
     "now": 0.45
@@ -3045,10 +2820,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Dancers carried familiar South Asian forms.",
-    "now": "The type is repeated many times."
-   },
+   "originality": "Dancers carried familiar South Asian forms.",
    "message": {
     "then": "Grace signals a heavenly realm.",
     "now": "The dancers read as celestial beauty."
@@ -3094,10 +2866,7 @@
   "license": "Public domain",
   "credit": "Kyoto National Museum",
   "scores": {
-   "originality": {
-    "then": 0.88,
-    "now": 0.9
-   },
+   "originality": 0.88,
    "message": {
     "then": 0.68,
     "now": 0.68
@@ -3126,10 +2895,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Animals parodying people with pure line was brilliant.",
-    "now": "The wit still feels new."
-   },
+   "originality": "Animals parodying people with pure line was brilliant.",
    "message": {
     "then": "The satire of behaviour is instant.",
     "now": "The joke works for modern viewers."
@@ -3175,10 +2941,7 @@
   "license": "Public domain",
   "credit": "Unknown authorUnknown author",
   "scores": {
-   "originality": {
-    "then": 0.4,
-    "now": 0.72
-   },
+   "originality": 0.4,
    "message": {
     "then": 0.9,
     "now": 0.65
@@ -3207,10 +2970,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "It followed an established scribal form.",
-    "now": "Its system looks utterly unfamiliar and striking."
-   },
+   "originality": "It followed an established scribal form.",
    "message": {
     "then": "Priests could read exact astronomical data.",
     "now": "Few can read the glyphs."
@@ -3256,10 +3016,7 @@
   "license": "Public domain",
   "credit": "",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.62
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.8,
     "now": 0.58
@@ -3288,10 +3045,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Lively street scenes in books were fresh.",
-    "now": "The everyday detail is still engaging."
-   },
+   "originality": "Lively street scenes in books were fresh.",
    "message": {
     "then": "Gesture and grouping explain the episode.",
     "now": "The setting reads, but the tale does not."
@@ -3337,10 +3091,7 @@
   "credit": "Giotto",
   "link": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-36-_-_Lamentation_(The_Mourning_of_Christ)_adj.jpg",
   "scores": {
-   "originality": {
-    "then": 0.96,
-    "now": 0.88
-   },
+   "originality": 0.96,
    "message": {
     "then": 0.97,
     "now": 0.9
@@ -3369,10 +3120,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Bodies that grieve with weight changed painting.",
-    "now": "The staging still feels inventive."
-   },
+   "originality": "Bodies that grieve with weight changed painting.",
    "message": {
     "then": "Grief is unmistakable.",
     "now": "Mourning is universal."
@@ -3418,10 +3166,7 @@
   "license": "Public domain",
   "credit": "Duccio di Buoninsegna",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.45
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.9,
     "now": 0.68
@@ -3450,10 +3195,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "It enlarged a known altar formula.",
-    "now": "The formula now looks conventional."
-   },
+   "originality": "It enlarged a known altar formula.",
    "message": {
     "then": "The enthroned Virgin is clear and majestic.",
     "now": "The devotional meaning needs some context."
@@ -3499,10 +3241,7 @@
   "license": "Public domain",
   "credit": "Ni Zan",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.52
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.7,
     "now": 0.45
@@ -3531,10 +3270,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Six trees as six scholars was subtle.",
-    "now": "The sparse idea is quiet today."
-   },
+   "originality": "Six trees as six scholars was subtle.",
    "message": {
     "then": "Friends understood the moral code.",
     "now": "Outsiders miss the symbol."
@@ -3580,10 +3316,7 @@
   "license": "Public domain",
   "credit": "Andrei Rublev",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.68
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.92,
     "now": 0.82
@@ -3612,10 +3345,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Reducing the story to a calm circle was inspired.",
-    "now": "The circular design remains elegant."
-   },
+   "originality": "Reducing the story to a calm circle was inspired.",
    "message": {
     "then": "Harmony expresses the doctrine.",
     "now": "The calm reads, but the theology does not."
@@ -3661,10 +3391,7 @@
   "license": "Public domain",
   "credit": "Limbourg brothers",
   "scores": {
-   "originality": {
-    "then": 0.82,
-    "now": 0.74
-   },
+   "originality": 0.82,
    "message": {
     "then": 0.72,
     "now": 0.7
@@ -3693,10 +3420,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Seasonal peasant life in a prayer book was fresh.",
-    "now": "The snow scene remains charming."
-   },
+   "originality": "Seasonal peasant life in a prayer book was fresh.",
    "message": {
     "then": "Winter is told through small acts.",
     "now": "Cold and work are easy to read."
@@ -3742,10 +3466,7 @@
   "license": "Public domain",
   "credit": "Jan van Eyck",
   "scores": {
-   "originality": {
-    "then": 0.92,
-    "now": 0.88
-   },
+   "originality": 0.92,
    "message": {
     "then": 0.82,
     "now": 0.8
@@ -3774,10 +3495,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Oil realism of a private interior was new.",
-    "now": "The mirror device still feels clever."
-   },
+   "originality": "Oil realism of a private interior was new.",
    "message": {
     "then": "The couple and room signal status.",
     "now": "The occasion is puzzling, the presence is clear."
@@ -3823,10 +3541,7 @@
   "license": "Public domain",
   "credit": "Ahn Gyeon",
   "scores": {
-   "originality": {
-    "then": 0.68,
-    "now": 0.5
-   },
+   "originality": 0.68,
    "message": {
     "then": 0.72,
     "now": 0.45
@@ -3855,10 +3570,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Painting a prince's dream was imaginative.",
-    "now": "The concept is interesting but little known."
-   },
+   "originality": "Painting a prince's dream was imaginative.",
    "message": {
     "then": "The journey moves from real to ideal land.",
     "now": "Modern viewers need the story."
@@ -3904,10 +3616,7 @@
   "license": "Public domain",
   "credit": "Sandro Botticelli",
   "scores": {
-   "originality": {
-    "then": 0.86,
-    "now": 0.8
-   },
+   "originality": 0.86,
    "message": {
     "then": 0.8,
     "now": 0.78
@@ -3936,10 +3645,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A large mythological nude was daring.",
-    "now": "The image is still singular."
-   },
+   "originality": "A large mythological nude was daring.",
    "message": {
     "then": "The arrival of love is clear.",
     "now": "The goddess on a shell is instantly understood."
@@ -3985,10 +3691,7 @@
   "license": "Public domain",
   "credit": "Sesshū Tōyō",
   "scores": {
-   "originality": {
-    "then": 0.78,
-    "now": 0.7
-   },
+   "originality": 0.78,
    "message": {
     "then": 0.62,
     "now": 0.45
@@ -4017,10 +3720,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The harsh angular brush was bold.",
-    "now": "The structure still looks sharp."
-   },
+   "originality": "The harsh angular brush was bold.",
    "message": {
     "then": "Season and solitude are conveyed.",
     "now": "Winter reads, the finer ideas do not."
@@ -4066,10 +3766,7 @@
   "license": "CC0",
   "credit": "",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.65
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.72,
     "now": 0.72
@@ -4098,10 +3795,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A captive unicorn in a flower field was enchanting.",
-    "now": "The image remains singular."
-   },
+   "originality": "A captive unicorn in a flower field was enchanting.",
    "message": {
     "then": "The fenced beast suggests love or Christ.",
     "now": "Capture is clear, the allegory is not."
@@ -4147,10 +3841,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "El Comandante",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.7
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.85,
     "now": 0.65
@@ -4179,10 +3870,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A giant cosmic disc was commanding.",
-    "now": "The radial design remains memorable."
-   },
+   "originality": "A giant cosmic disc was commanding.",
    "message": {
     "then": "It stated cosmic order to the Mexica.",
     "now": "The central face strikes, the calendar ideas are lost on many."
@@ -4228,10 +3916,7 @@
   "license": "Public domain",
   "credit": "Leonardo da Vinci",
   "scores": {
-   "originality": {
-    "then": 0.9,
-    "now": 0.82
-   },
+   "originality": 0.9,
    "message": {
     "then": 0.62,
     "now": 0.66
@@ -4260,10 +3945,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The living pose and soft light were new.",
-    "now": "Its devices are now familiar from copies."
-   },
+   "originality": "The living pose and soft light were new.",
    "message": {
     "then": "The subtle smile invites reading.",
     "now": "The ambiguity still engages."
@@ -4309,10 +3991,7 @@
   "license": "Public domain",
   "credit": "Albrecht Dürer",
   "scores": {
-   "originality": {
-    "then": 0.75,
-    "now": 0.62
-   },
+   "originality": 0.75,
    "message": {
     "then": 0.75,
     "now": 0.6
@@ -4341,10 +4020,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "An ideal nude pair in print was a showcase.",
-    "now": "The formula now feels familiar."
-   },
+   "originality": "An ideal nude pair in print was a showcase.",
    "message": {
     "then": "The Fall is clear from snake and fruit.",
     "now": "The story is known, the symbols are not."
@@ -4390,10 +4066,7 @@
   "license": "Public domain",
   "credit": "Michelangelo",
   "scores": {
-   "originality": {
-    "then": 0.94,
-    "now": 0.93
-   },
+   "originality": 0.94,
    "message": {
     "then": 0.96,
     "now": 0.96
@@ -4422,10 +4095,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "God reaching to Adam was a radical image.",
-    "now": "The gesture still feels perfectly conceived."
-   },
+   "originality": "God reaching to Adam was a radical image.",
    "message": {
     "then": "The spark of life is instantly clear.",
     "now": "Every viewer grasps the near touch."
@@ -4471,10 +4141,7 @@
   "license": "Public domain",
   "credit": "Raphael",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.65
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.9,
     "now": 0.85
@@ -4503,10 +4170,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A hall of philosophers in deep space was inventive.",
-    "now": "The plan now underlies many copies."
-   },
+   "originality": "A hall of philosophers in deep space was inventive.",
    "message": {
     "then": "Learning and debate are clearly staged.",
     "now": "The ideal of inquiry reads well."
@@ -4552,10 +4216,7 @@
   "license": "Public domain",
   "credit": "Attributed to Sultan Muhammad",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.7
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.7,
     "now": 0.45
@@ -4584,10 +4245,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The rocks alive with hidden faces were dazzling.",
-    "now": "The dense fantasy remains distinctive."
-   },
+   "originality": "The rocks alive with hidden faces were dazzling.",
    "message": {
     "then": "The first king's court is shown in harmony.",
     "now": "The story needs the Shahnama."
@@ -4633,10 +4291,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.72
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.75,
     "now": 0.62
@@ -4665,10 +4320,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Cast plaques joined into a court record.",
-    "now": "The hierarchy and pattern look distinctive."
-   },
+   "originality": "Cast plaques joined into a court record.",
    "message": {
     "then": "Dress states rank precisely.",
     "now": "The figure reads as royalty or guard."
@@ -4714,10 +4366,7 @@
   "license": "Public domain",
   "credit": "Pieter Bruegel the Elder",
   "scores": {
-   "originality": {
-    "then": 0.88,
-    "now": 0.85
-   },
+   "originality": 0.88,
    "message": {
     "then": 0.75,
     "now": 0.72
@@ -4746,10 +4395,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A winter world seen from a hill was fresh.",
-    "now": "The view still feels cinematic."
-   },
+   "originality": "A winter world seen from a hill was fresh.",
    "message": {
     "then": "Labour and season are plain.",
     "now": "Winter life reads at once."
@@ -4795,10 +4441,7 @@
   "license": "V&A terms of use",
   "credit": "Victoria and Albert Museum, London",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.52
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.8,
     "now": 0.55
@@ -4827,10 +4470,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The turbulent diagonal was energetic.",
-    "now": "The motion is lively but the genre is crowded."
-   },
+   "originality": "The turbulent diagonal was energetic.",
    "message": {
     "then": "The emperor's courage is shown.",
     "now": "The chaos reads, the event does not."
@@ -4876,10 +4516,7 @@
   "license": "CC0",
   "credit": "Gleb Simonov",
   "scores": {
-   "originality": {
-    "then": 0.94,
-    "now": 0.88
-   },
+   "originality": 0.94,
    "message": {
     "then": 0.9,
     "now": 0.85
@@ -4908,10 +4545,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A sacred call in a dim tavern was startling.",
-    "now": "The staging still feels like film."
-   },
+   "originality": "A sacred call in a dim tavern was startling.",
    "message": {
     "then": "The pointing hand and light explain it.",
     "now": "The moment of being chosen is clear."
@@ -4957,10 +4591,7 @@
   "license": "Public domain",
   "credit": "Artemisia Gentileschi",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.72
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.85,
     "now": 0.92
@@ -4989,10 +4620,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A forceful, physical Judith was unusual.",
-    "now": "A woman's view of the violence feels distinct."
-   },
+   "originality": "A forceful, physical Judith was unusual.",
    "message": {
     "then": "The act is brutally clear.",
     "now": "The struggle and resolve read at once."
@@ -5038,10 +4666,7 @@
   "license": "Public domain",
   "credit": "Rembrandt",
   "scores": {
-   "originality": {
-    "then": 0.82,
-    "now": 0.8
-   },
+   "originality": 0.82,
    "message": {
     "then": 0.65,
     "now": 0.62
@@ -5070,10 +4695,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A militia portrait became an event.",
-    "now": "The staged movement remains original."
-   },
+   "originality": "A militia portrait became an event.",
    "message": {
     "then": "The company sets out under its captain.",
     "now": "The bustle reads, the occasion does not."
@@ -5119,10 +4741,7 @@
   "license": "Public domain",
   "credit": "Diego Velázquez",
   "scores": {
-   "originality": {
-    "then": 0.95,
-    "now": 0.94
-   },
+   "originality": 0.95,
    "message": {
     "then": 0.88,
     "now": 0.82
@@ -5151,10 +4770,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The painter, the sitters and the viewer exchange places.",
-    "now": "The puzzle of viewpoint is still unmatched."
-   },
+   "originality": "The painter, the sitters and the viewer exchange places.",
    "message": {
     "then": "The court and the act of painting are present.",
     "now": "The looks draw viewers into a question."
@@ -5200,10 +4816,7 @@
   "license": "Public domain",
   "credit": "Johannes Vermeer",
   "scores": {
-   "originality": {
-    "then": 0.5,
-    "now": 0.68
-   },
+   "originality": 0.5,
    "message": {
     "then": 0.5,
     "now": 0.58
@@ -5232,10 +4845,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A study head in a turban had precedents.",
-    "now": "The simplicity now feels singular."
-   },
+   "originality": "A study head in a turban had precedents.",
    "message": {
     "then": "The glance is quiet.",
     "now": "The look invites a story."
@@ -5281,10 +4891,7 @@
   "license": "Public domain",
   "credit": "Ogata Kōrin",
   "scores": {
-   "originality": {
-    "then": 0.86,
-    "now": 0.8
-   },
+   "originality": 0.86,
    "message": {
     "then": 0.58,
     "now": 0.48
@@ -5313,10 +4920,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A stylised river splitting two trees was daring.",
-    "now": "The design still looks modern."
-   },
+   "originality": "A stylised river splitting two trees was daring.",
    "message": {
     "then": "Spring and contrast are felt.",
     "now": "The mood reads, the symbols less so."
@@ -5362,10 +4966,7 @@
   "license": "Public domain",
   "credit": "Eugene a",
   "scores": {
-   "originality": {
-    "then": 0.58,
-    "now": 0.55
-   },
+   "originality": 0.58,
    "message": {
     "then": 0.55,
     "now": 0.42
@@ -5394,10 +4995,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The stylised profile set a new ideal.",
-    "now": "The style is distinct within miniatures."
-   },
+   "originality": "The stylised profile set a new ideal.",
    "message": {
     "then": "The face stands for divine beauty.",
     "now": "Elegance reads, devotion does not."
@@ -5443,10 +5041,7 @@
   "license": "Public domain",
   "credit": "Jean-Honoré Fragonard",
   "scores": {
-   "originality": {
-    "then": 0.62,
-    "now": 0.58
-   },
+   "originality": 0.62,
    "message": {
     "then": 0.7,
     "now": 0.72
@@ -5475,10 +5070,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A flirtation staged in foliage was witty.",
-    "now": "The composition is famous but period bound."
-   },
+   "originality": "A flirtation staged in foliage was witty.",
    "message": {
     "then": "The secret game is obvious.",
     "now": "The mischief reads at once."
@@ -5524,10 +5116,7 @@
   "license": "Public domain",
   "credit": "Jacques-Louis David",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.68
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.96,
     "now": 0.9
@@ -5556,10 +5145,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A murder staged as martyrdom was potent.",
-    "now": "The stark design is still original."
-   },
+   "originality": "A murder staged as martyrdom was potent.",
    "message": {
     "then": "The political message was immediate.",
     "now": "The sacrifice reads even without the history."
@@ -5605,10 +5191,7 @@
   "license": "Public domain",
   "credit": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya derivative work: Papa Lima Whiskey 2",
   "scores": {
-   "originality": {
-    "then": 0.92,
-    "now": 0.9
-   },
+   "originality": 0.92,
    "message": {
     "then": 0.98,
     "now": 0.97
@@ -5637,10 +5220,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "An execution without glory was radical.",
-    "now": "It still feels like a modern war image."
-   },
+   "originality": "An execution without glory was radical.",
    "message": {
     "then": "The victim and the rifles say everything.",
     "now": "The horror needs no words."
@@ -5686,10 +5266,7 @@
   "license": "Public domain",
   "credit": "Caspar David Friedrich",
   "scores": {
-   "originality": {
-    "then": 0.78,
-    "now": 0.72
-   },
+   "originality": 0.78,
    "message": {
     "then": 0.72,
     "now": 0.82
@@ -5718,10 +5295,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A back turned to the viewer above fog was evocative.",
-    "now": "Copies make the idea seem familiar."
-   },
+   "originality": "A back turned to the viewer above fog was evocative.",
    "message": {
     "then": "Solitude before nature is conveyed.",
     "now": "Viewers place themselves in the figure."
@@ -5767,10 +5341,7 @@
   "license": "Public domain",
   "credit": "Théodore Géricault",
   "scores": {
-   "originality": {
-    "then": 0.78,
-    "now": 0.7
-   },
+   "originality": 0.78,
    "message": {
     "then": 0.92,
     "now": 0.86
@@ -5799,10 +5370,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A recent scandal at heroic size was bold.",
-    "now": "The pyramid of bodies is still powerful."
-   },
+   "originality": "A recent scandal at heroic size was bold.",
    "message": {
     "then": "Despair and hope are clear.",
     "now": "The survival struggle reads at once."
@@ -5848,10 +5416,7 @@
   "license": "Public domain",
   "credit": "Katsushika Hokusai",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.86
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.65,
     "now": 0.68
@@ -5880,10 +5445,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The claw of a wave framing Fuji was brilliant.",
-    "now": "The design remains unmistakable."
-   },
+   "originality": "The claw of a wave framing Fuji was brilliant.",
    "message": {
     "then": "Human smallness before the sea is plain.",
     "now": "The danger reads instantly."
@@ -5929,10 +5491,7 @@
   "license": "Public domain",
   "credit": "Louis Daguerre",
   "scores": {
-   "originality": {
-    "then": 0.99,
-    "now": 0.95
-   },
+   "originality": 0.99,
    "message": {
     "then": 0.7,
     "now": 0.45
@@ -5961,10 +5520,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A photographed city with a person was unprecedented.",
-    "now": "It remains a famous first."
-   },
+   "originality": "A photographed city with a person was unprecedented.",
    "message": {
     "then": "It showed that light could record a street.",
     "now": "Viewers need to be told what to see."
@@ -6010,10 +5566,7 @@
   "license": "Public domain",
   "credit": "Utagawa Hiroshige",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.74
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.58,
     "now": 0.55
@@ -6042,10 +5595,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Rain as fine dark lines was inventive.",
-    "now": "The rain device still pleases."
-   },
+   "originality": "Rain as fine dark lines was inventive.",
    "message": {
     "then": "The sudden shower is vivid.",
     "now": "Everyone knows the rush from rain."
@@ -6091,10 +5641,7 @@
   "license": "Public domain",
   "credit": "Jean-François Millet",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.55
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.9,
     "now": 0.82
@@ -6123,10 +5670,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Peasant women at monumental scale was pointed.",
-    "now": "The subject is no longer surprising."
-   },
+   "originality": "Peasant women at monumental scale was pointed.",
    "message": {
     "then": "Poverty and labour are clear.",
     "now": "The bent backs speak plainly."
@@ -6172,10 +5716,7 @@
   "license": "Public domain",
   "credit": "Édouard Manet",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.8
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.88,
     "now": 0.8
@@ -6204,10 +5745,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A frank modern nude who stares back was shocking.",
-    "now": "The challenge to tradition is still clear."
-   },
+   "originality": "A frank modern nude who stares back was shocking.",
    "message": {
     "then": "The viewer is placed as a client.",
     "now": "The confrontation reads, the insult to convention less so."
@@ -6253,10 +5791,7 @@
   "license": "Public domain",
   "credit": "Claude Monet",
   "scores": {
-   "originality": {
-    "then": 0.88,
-    "now": 0.82
-   },
+   "originality": 0.88,
    "message": {
     "then": 0.65,
     "now": 0.52
@@ -6285,10 +5820,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A quick sketch of light as a finished work was new.",
-    "now": "The idea started a movement."
-   },
+   "originality": "A quick sketch of light as a finished work was new.",
    "message": {
     "then": "The hazy dawn was read as unfinished.",
     "now": "The sunrise mood is clear."
@@ -6334,10 +5866,7 @@
   "license": "Public domain",
   "credit": "Georges Seurat",
   "scores": {
-   "originality": {
-    "then": 0.92,
-    "now": 0.86
-   },
+   "originality": 0.92,
    "message": {
     "then": 0.68,
     "now": 0.62
@@ -6366,10 +5895,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Dots of pure colour in a frozen crowd were novel.",
-    "now": "The method and stillness remain distinct."
-   },
+   "originality": "Dots of pure colour in a frozen crowd were novel.",
    "message": {
     "then": "Modern leisure is shown as ritual.",
     "now": "The park scene reads, the irony less so."
@@ -6415,10 +5941,7 @@
   "license": "Public domain",
   "credit": "Vincent van Gogh",
   "scores": {
-   "originality": {
-    "then": 0.9,
-    "now": 0.9
-   },
+   "originality": 0.9,
    "message": {
     "then": 0.72,
     "now": 0.72
@@ -6447,10 +5970,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The churning sky was extraordinary.",
-    "now": "It is still uniquely personal."
-   },
+   "originality": "The churning sky was extraordinary.",
    "message": {
     "then": "It conveyed turmoil to the few who saw it.",
     "now": "Wonder and unrest are widely felt."
@@ -6496,10 +6016,7 @@
   "credit": "Henri de Toulouse-Lautrec",
   "link": "https://commons.wikimedia.org/wiki/File:Lautrec_moulin_rouge,_la_goulue_(poster)_1891.jpg",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.72
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.85,
     "now": 0.66
@@ -6528,10 +6045,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Flat shapes made a poster into art.",
-    "now": "The design still looks bold."
-   },
+   "originality": "Flat shapes made a poster into art.",
    "message": {
     "then": "It sold a dance hall at a glance.",
     "now": "It still reads as a night out."
@@ -6577,10 +6091,7 @@
   "license": "Public domain",
   "credit": "Edvard Munch",
   "scores": {
-   "originality": {
-    "then": 0.94,
-    "now": 0.92
-   },
+   "originality": 0.94,
    "message": {
     "then": 0.95,
     "now": 0.96
@@ -6609,10 +6120,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Anxiety turned into landscape was radical.",
-    "now": "No image states dread so simply."
-   },
+   "originality": "Anxiety turned into landscape was radical.",
    "message": {
     "then": "Panic is unmistakable.",
     "now": "It is understood in every culture."
@@ -6658,10 +6166,7 @@
   "license": "Public domain",
   "credit": "Paul Gauguin",
   "scores": {
-   "originality": {
-    "then": 0.72,
-    "now": 0.58
-   },
+   "originality": 0.72,
    "message": {
     "then": 0.85,
     "now": 0.72
@@ -6690,10 +6195,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A wide frieze on life and death was ambitious.",
-    "now": "The colonial vision now draws critique."
-   },
+   "originality": "A wide frieze on life and death was ambitious.",
    "message": {
     "then": "The title states its great questions.",
     "now": "The questions remain clear with the title."
@@ -6739,10 +6241,7 @@
   "license": "Public domain",
   "credit": "Original uploader was Jreferee at en.wikipedia",
   "scores": {
-   "originality": {
-    "then": 0.85,
-    "now": 0.88
-   },
+   "originality": 0.85,
    "message": {
     "then": 0.9,
     "now": 0.8
@@ -6771,10 +6270,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Scripture and sky events in appliqué were original.",
-    "now": "The visual language remains fresh."
-   },
+   "originality": "Scripture and sky events in appliqué were original.",
    "message": {
     "then": "Panels told stories to her community.",
     "now": "The stories need the maker's account."
@@ -6820,10 +6316,7 @@
   "license": "Public domain",
   "credit": "Gustav Klimt",
   "scores": {
-   "originality": {
-    "then": 0.82,
-    "now": 0.76
-   },
+   "originality": 0.82,
    "message": {
     "then": 0.78,
     "now": 0.72
@@ -6852,10 +6345,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Two lovers dissolved in gold was lavish.",
-    "now": "The fusion of icon and pattern stays distinct."
-   },
+   "originality": "Two lovers dissolved in gold was lavish.",
    "message": {
     "then": "The embrace is tender and clear.",
     "now": "Love reads at once."
@@ -6901,10 +6391,7 @@
   "credit": "Hilma af Klint",
   "link": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_-_1907_-_Altarpiece_-_No_1_-_Group_X_-_Altarpieces.jpg",
   "scores": {
-   "originality": {
-    "then": 0.99,
-    "now": 0.94
-   },
+   "originality": 0.99,
    "message": {
     "then": 0.6,
     "now": 0.55
@@ -6933,10 +6420,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Large abstraction for a temple was nearly without precedent.",
-    "now": "It rewrites the start of abstract art."
-   },
+   "originality": "Large abstraction for a temple was nearly without precedent.",
    "message": {
     "then": "Its symbols were private.",
     "now": "It suggests ascent without a clear code."
@@ -6982,10 +6466,7 @@
   "license": "Public domain",
   "credit": "Kazimir Malevich",
   "scores": {
-   "originality": {
-    "then": 0.99,
-    "now": 0.97
-   },
+   "originality": 0.99,
    "message": {
     "then": 0.8,
     "now": 0.74
@@ -7014,10 +6495,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A plain square as a painting was extreme.",
-    "now": "It remains the classic radical gesture."
-   },
+   "originality": "A plain square as a painting was extreme.",
    "message": {
     "then": "It declared a new art.",
     "now": "The point needs explanation."
@@ -7063,10 +6541,7 @@
   "credit": "Wassily Kandinsky",
   "link": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg",
   "scores": {
-   "originality": {
-    "then": 0.88,
-    "now": 0.75
-   },
+   "originality": 0.88,
    "message": {
     "then": 0.45,
     "now": 0.36
@@ -7095,10 +6570,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "An ordered field of abstract forms was advanced.",
-    "now": "Its vocabulary now looks familiar."
-   },
+   "originality": "An ordered field of abstract forms was advanced.",
    "message": {
     "then": "The musical idea was obscure to many.",
     "now": "The meaning is elusive."
@@ -7144,10 +6616,7 @@
   "credit": "Piet Mondrian",
   "link": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
   "scores": {
-   "originality": {
-    "then": 0.92,
-    "now": 0.85
-   },
+   "originality": 0.92,
    "message": {
     "then": 0.55,
     "now": 0.52
@@ -7176,10 +6645,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Extreme reduction of means was bold.",
-    "now": "The idea remains clear and strong."
-   },
+   "originality": "Extreme reduction of means was bold.",
    "message": {
     "then": "It proposed universal harmony.",
     "now": "The theory is not evident to most."
@@ -7225,10 +6691,7 @@
   "license": "Public domain",
   "credit": "Grant Wood",
   "scores": {
-   "originality": {
-    "then": 0.6,
-    "now": 0.62
-   },
+   "originality": 0.6,
    "message": {
     "then": 0.75,
     "now": 0.72
@@ -7257,10 +6720,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A severe rural pair in a frontal pose was witty.",
-    "now": "The formula is now mostly met as parody."
-   },
+   "originality": "A severe rural pair in a frontal pose was witty.",
    "message": {
     "then": "Viewers argued over satire or praise.",
     "now": "The stern pair reads at once."
@@ -7306,10 +6766,7 @@
   "license": "Public domain",
   "credit": "Dorothea Lange",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.62
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.96,
     "now": 0.94
@@ -7338,10 +6795,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A close documentary face was powerful, within a new genre.",
-    "now": "The composition is now the model for many."
-   },
+   "originality": "A close documentary face was powerful, within a new genre.",
    "message": {
     "then": "Need and worry are plain.",
     "now": "The message needs no caption."
@@ -7387,10 +6841,7 @@
   "license": "Copyrighted; Wikipedia fair-use copy",
   "credit": "Pablo Picasso",
   "scores": {
-   "originality": {
-    "then": 0.9,
-    "now": 0.86
-   },
+   "originality": 0.9,
    "message": {
     "then": 0.99,
     "now": 0.99
@@ -7419,10 +6870,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Modern fragments for a war protest were inventive.",
-    "now": "No later protest mural matches its form."
-   },
+   "originality": "Modern fragments for a war protest were inventive.",
    "message": {
     "then": "The anguish was unmistakable.",
     "now": "It is the plainest cry against bombing."
@@ -7468,10 +6916,7 @@
   "license": "Copyrighted; Wikipedia fair-use copy",
   "credit": "Frida Kahlo",
   "scores": {
-   "originality": {
-    "then": 0.8,
-    "now": 0.78
-   },
+   "originality": 0.8,
    "message": {
     "then": 0.88,
     "now": 0.86
@@ -7500,10 +6945,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A doubled self with joined hearts was striking.",
-    "now": "The idea remains vivid."
-   },
+   "originality": "A doubled self with joined hearts was striking.",
    "message": {
     "then": "Divided identity is visible.",
     "now": "It speaks to many about split selves."
@@ -7549,10 +6991,7 @@
   "license": "Public domain",
   "credit": "Edward Hopper",
   "scores": {
-   "originality": {
-    "then": 0.65,
-    "now": 0.66
-   },
+   "originality": 0.65,
    "message": {
     "then": 0.82,
     "now": 0.82
@@ -7581,10 +7020,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A lit diner as urban solitude was fresh.",
-    "now": "The mood is much imitated."
-   },
+   "originality": "A lit diner as urban solitude was fresh.",
    "message": {
     "then": "Isolation in a city is clear.",
     "now": "Loneliness reads instantly."
@@ -7630,10 +7066,7 @@
   "license": "Copyrighted; Wikipedia fair-use copy",
   "credit": "Jackson Pollock",
   "scores": {
-   "originality": {
-    "then": 0.96,
-    "now": 0.86
-   },
+   "originality": 0.96,
    "message": {
     "then": 0.5,
     "now": 0.38
@@ -7662,10 +7095,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Painting by pouring was a rupture.",
-    "now": "It remains distinctive, though often imitated."
-   },
+   "originality": "Painting by pouring was a rupture.",
    "message": {
     "then": "The meaning was opaque to most.",
     "now": "It conveys energy, not a message."
@@ -7711,10 +7141,7 @@
   "license": "Public domain",
   "credit": "Brandon Fick",
   "scores": {
-   "originality": {
-    "then": 0.9,
-    "now": 0.84
-   },
+   "originality": 0.9,
    "message": {
     "then": 0.8,
     "now": 0.74
@@ -7743,10 +7170,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Repeated shop goods as art was a jolt.",
-    "now": "It remains the classic pop idea."
-   },
+   "originality": "Repeated shop goods as art was a jolt.",
    "message": {
     "then": "It asked what art could be.",
     "now": "Consumer culture is evident."
@@ -7792,10 +7216,7 @@
   "license": "Public domain",
   "credit": "National Institutes of Health",
   "scores": {
-   "originality": {
-    "then": 0.8,
-    "now": 0.82
-   },
+   "originality": 0.8,
    "message": {
     "then": 0.96,
     "now": 0.94
@@ -7824,10 +7245,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A community quilt as a mass memorial was new.",
-    "now": "The form remains a model."
-   },
+   "originality": "A community quilt as a mass memorial was new.",
    "message": {
     "then": "Each panel names a lost life.",
     "now": "The grief and number are clear."
@@ -7873,10 +7291,7 @@
   "license": "CC BY-SA 3.0 de",
   "credit": "Joachim F. Thurn",
   "scores": {
-   "originality": {
-    "then": 0.55,
-    "now": 0.52
-   },
+   "originality": 0.55,
    "message": {
     "then": 0.92,
     "now": 0.86
@@ -7905,10 +7320,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "The mural restaged a known press photograph.",
-    "now": "The source photo limits its novelty."
-   },
+   "originality": "The mural restaged a known press photograph.",
    "message": {
     "then": "Political intimacy is mocked plainly.",
     "now": "The satire is obvious, with some history."
@@ -7949,10 +7361,7 @@
   "id": "las-etnias",
   "link": "https://en.wikipedia.org/wiki/Eduardo_Kobra",
   "scores": {
-   "originality": {
-    "then": 0.3,
-    "now": 0.28
-   },
+   "originality": 0.3,
    "message": {
     "then": 0.7,
     "now": 0.62
@@ -7981,10 +7390,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "Giant portraits are common in street art.",
-    "now": "The style is recognisably his."
-   },
+   "originality": "Giant portraits are common in street art.",
    "message": {
     "then": "Unity of peoples is stated openly.",
     "now": "The wish for unity is clear."
@@ -8030,10 +7436,7 @@
   "license": "Copyrighted; Wikipedia fair-use copy",
   "credit": "Amy Sherald",
   "scores": {
-   "originality": {
-    "then": 0.5,
-    "now": 0.45
-   },
+   "originality": 0.5,
    "message": {
     "then": 0.68,
     "now": 0.58
@@ -8062,10 +7465,7 @@
    }
   },
   "why": {
-   "originality": {
-    "then": "A grisaille face and geometric dress were fresh for a state portrait.",
-    "now": "The novelty now seems moderate."
-   },
+   "originality": "A grisaille face and geometric dress were fresh for a state portrait.",
    "message": {
     "then": "Dignity and modernity are conveyed.",
     "now": "The message is calm and less obvious."

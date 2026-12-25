@@ -1,5 +1,5 @@
 @las-meninas
-The painter, the sitters and the viewer exchange places.|The puzzle of viewpoint is still unmatched.
+The painter, the sitters and the viewer exchange places.
 The court and the act of painting are present.|The looks draw viewers into a question.
 Only a royal audience saw it.|It is a famous centre of the Prado.
 Court painters revered it.|Goya, Picasso and many others answered it.
@@ -9,7 +9,7 @@ The light and air were superb.|The beauty is subtle and great.
 The free brush creates an exact illusion that painters still study.
 It served the royal household.|It asks what seeing is.
 @girl-with-a-pearl-earring
-A study head in a turban had precedents.|The simplicity now feels singular.
+A study head in a turban had precedents.
 The glance is quiet.|The look invites a story.
 It had little public notice.|A novel and a film made it a star.
 It had no evident effect then.|It recurs widely in popular culture.
@@ -19,7 +19,7 @@ The light was exquisite.|The beauty is exceptional.
 The soft modelling and economy of touch are expert.
 It was a modest private picture.|It gives simple, wide pleasure.
 @red-and-white-plum-blossoms
-A stylised river splitting two trees was daring.|The design still looks modern.
+A stylised river splitting two trees was daring.
 Spring and contrast are felt.|The mood reads, the symbols less so.
 It pleased elite patrons.|It is very well known in Japan.
 It shaped the Rinpa manner.|It influences design and graphics.
@@ -29,7 +29,7 @@ The beauty was superb.|The elegance holds.
 The stylised design and puddled ink need expert control.
 It gave courtly delight.|Its love of seasons appeals widely.
 @bani-thani
-The stylised profile set a new ideal.|The style is distinct within miniatures.
+The stylised profile set a new ideal.
 The face stands for divine beauty.|Elegance reads, devotion does not.
 It was a court image.|It is known in India, including by stamp.
 It defined the Kishangarh type.|Its influence abroad is slight.
@@ -39,7 +39,7 @@ The line was graceful.|The profile and ornament please.
 The fine jewellery and line are skilled.
 It served court devotion.|Its value is mainly regional.
 @the-swing
-A flirtation staged in foliage was witty.|The composition is famous but period bound.
+A flirtation staged in foliage was witty.
 The secret game is obvious.|The mischief reads at once.
 It was a private, risky commission.|It is often quoted in film and design.
 It had little effect beyond its genre.|It inspires fashion and animation.
@@ -49,7 +49,7 @@ The colour was delicious.|The prettiness remains strong.
 The light and rapid brushwork is dazzling.
 It served private pleasure.|Its value is light enjoyment.
 @the-death-of-marat
-A murder staged as martyrdom was potent.|The stark design is still original.
+A murder staged as martyrdom was potent.
 The political message was immediate.|The sacrifice reads even without the history.
 It was displayed to a revolutionary public.|It is a famous image of the Revolution.
 It showed how art could serve politics.|It is a model for political imagery.
@@ -59,7 +59,7 @@ The austerity was beautiful.|The cold beauty is strong.
 The smooth, controlled finish is masterly.
 It glorified one faction.|It warns how images make martyrs.
 @the-third-of-may-1808
-An execution without glory was radical.|It still feels like a modern war image.
+An execution without glory was radical.
 The victim and the rifles say everything.|The horror needs no words.
 It had little public display at first.|It is a world symbol against violence.
 Few artists could see it early.|Manet, Picasso and others followed it.
@@ -69,7 +69,7 @@ The beauty was harsh.|The beauty is secondary to the force.
 The bold free paint is expert and expressive.
 It honoured the ordinary dead.|It defends human life.
 @wanderer-above-the-sea-of-fog
-A back turned to the viewer above fog was evocative.|Copies make the idea seem familiar.
+A back turned to the viewer above fog was evocative.
 Solitude before nature is conveyed.|Viewers place themselves in the figure.
 It was barely noticed.|It is a very popular emblem of Romanticism.
 It had little early effect.|It recurs on covers and in films.
@@ -79,7 +79,7 @@ The haze was lovely.|The beauty is widely loved.
 The painting is careful and good.
 It expressed a private spirit.|Its wonder and doubt are universal.
 @the-raft-of-the-medusa
-A recent scandal at heroic size was bold.|The pyramid of bodies is still powerful.
+A recent scandal at heroic size was bold.
 Despair and hope are clear.|The survival struggle reads at once.
 It caused a political uproar.|It is a well known Louvre giant.
 It pushed French painting to Romanticism.|It is often restaged by artists.
@@ -89,7 +89,7 @@ The drama had grim beauty.|The composition remains strong.
 The huge scale and anatomy study are extraordinary.
 It exposed official failure.|Its theme of abandonment endures.
 @the-great-wave-off-kanagawa
-The claw of a wave framing Fuji was brilliant.|The design remains unmistakable.
+The claw of a wave framing Fuji was brilliant.
 Human smallness before the sea is plain.|The danger reads instantly.
 It was a popular, cheap print series.|It is one of the most copied images on earth.
 It boosted the landscape print.|It shaped Impressionism, design and emoji.
@@ -99,7 +99,7 @@ The design was superb.|The beauty is nearly universal.
 The design and block carving are expert.
 It gave art to ordinary buyers.|It speaks across cultures.
 @boulevard-du-temple
-A photographed city with a person was unprecedented.|It remains a famous first.
+A photographed city with a person was unprecedented.
 It showed that light could record a street.|Viewers need to be told what to see.
 The new process caused a sensation.|It is known through histories of photography.
 It helped announce photography.|It stands at the root of a vast medium.
@@ -109,7 +109,7 @@ It was valued for detail, not beauty.|The image has little aesthetic pull.
 Chemistry made the image, with little visible craft.
 It opened a new way to remember.|It is important evidence of a turning point.
 @sudden-shower-over-shin-ohashi-bridge
-Rain as fine dark lines was inventive.|The rain device still pleases.
+Rain as fine dark lines was inventive.
 The sudden shower is vivid.|Everyone knows the rush from rain.
 It was part of a popular series.|It is well known to print lovers.
 It was strong within ukiyo-e.|Van Gogh copied it, and designers use it.
@@ -119,7 +119,7 @@ The design was lovely.|The beauty remains high.
 The fine printed rain lines are expert work.
 It gave affordable delight.|It shares a common human moment.
 @the-gleaners
-Peasant women at monumental scale was pointed.|The subject is no longer surprising.
+Peasant women at monumental scale was pointed.
 Poverty and labour are clear.|The bent backs speak plainly.
 It stirred class anxiety at the Salon.|It is widely reproduced.
 Realists took note.|Its force now is mainly historical.
@@ -129,7 +129,7 @@ The golden light was fine.|The quiet beauty persists.
 The solid figures show sound command.
 It honoured the poorest.|Its respect for work is widely valued.
 @olympia
-A frank modern nude who stares back was shocking.|The challenge to tradition is still clear.
+A frank modern nude who stares back was shocking.
 The viewer is placed as a client.|The confrontation reads, the insult to convention less so.
 The Salon scandal was enormous.|It is a key work in debates on race and gender.
 It opened the way for modern painting.|Artists still answer it.
@@ -139,7 +139,7 @@ Critics found it ugly.|The flat style has moderate appeal.
 The bold flat handling is skilled but not showy.
 It exposed social hypocrisy.|It matters mainly to art and social history.
 @impression-sunrise
-A quick sketch of light as a finished work was new.|The idea started a movement.
+A quick sketch of light as a finished work was new.
 The hazy dawn was read as unfinished.|The sunrise mood is clear.
 Mockery made it talked about.|It is famous as the source of a name.
 It gave Impressionism its name.|Its approach became common practice.
@@ -149,7 +149,7 @@ It was not seen as beautiful.|Its mood pleases many now.
 The quick sketch shows little visible effort.
 It offered a new way of seeing.|It shares the joy of morning light.
 @a-sunday-on-la-grande-jatte
-Dots of pure colour in a frozen crowd were novel.|The method and stillness remain distinct.
+Dots of pure colour in a frozen crowd were novel.
 Modern leisure is shown as ritual.|The park scene reads, the irony less so.
 It was the talk of the 1886 exhibition.|It is very well known through parodies.
 It launched Neo-Impressionism.|It influenced theatre, film and design.
@@ -159,7 +159,7 @@ Some found it stiff.|The calm order pleases.
 The patient dots show long and ordered effort.
 It studied city life.|It gives a shared image of leisure.
 @the-starry-night
-The churning sky was extraordinary.|It is still uniquely personal.
+The churning sky was extraordinary.
 It conveyed turmoil to the few who saw it.|Wonder and unrest are widely felt.
 The painter himself doubted it.|It is one of the most loved paintings.
 Almost no one saw it.|It saturates art and popular culture.
@@ -169,7 +169,7 @@ It was strong but little judged.|Its beauty is widely adored.
 The vigorous brushwork is expert, and the drawing is loose.
 It was nearly private then.|It comforts and moves millions.
 @moulin-rouge-la-goulue
-Flat shapes made a poster into art.|The design still looks bold.
+Flat shapes made a poster into art.
 It sold a dance hall at a glance.|It still reads as a night out.
 It was pasted all over Paris.|It is a familiar decor print.
 It raised the status of the poster.|It shaped graphic design.
@@ -179,7 +179,7 @@ The design was stylish.|The style remains attractive.
 The economy of line and colour is assured.
 It was advertising for a night club.|Its value is cultural and pleasant.
 @the-scream
-Anxiety turned into landscape was radical.|No image states dread so simply.
+Anxiety turned into landscape was radical.
 Panic is unmistakable.|It is understood in every culture.
 It provoked debate in his circle.|It is a global icon and emoji.
 It fed Expressionism.|It is endlessly quoted.
@@ -189,7 +189,7 @@ Many found it ugly.|Its force matters more than beauty.
 The crude handling shows little display of skill.
 It gave shape to private fear.|It names a feeling all people know.
 @where-do-we-come-from
-A wide frieze on life and death was ambitious.|The colonial vision now draws critique.
+A wide frieze on life and death was ambitious.
 The title states its great questions.|The questions remain clear with the title.
 It had a small dealer audience.|It is known to art students.
 Its early effect was limited.|His wider legacy is now contested.
@@ -199,7 +199,7 @@ The colour was rich.|The colour is pleasing.
 The large composition took work, with simple drawing.
 It asked universal questions.|The questions concern everyone.
 @pictorial-quilt
-Scripture and sky events in appliqué were original.|The visual language remains fresh.
+Scripture and sky events in appliqué were original.
 Panels told stories to her community.|The stories need the maker's account.
 It reached a small local audience.|It gained notice in museums.
 It had little effect in its day.|It inspires quilt and textile artists.

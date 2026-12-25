@@ -10,12 +10,12 @@ A static site that browses two-dimensional and low-relief art by year.
 
 `methodology.html` explains the nine measures and draws their distributions.
 
-The index page sorts and filters by these scores and by their total (the sum of all 16), and each work shows its scores and reasons. The address keeps the settings.
+The index page sorts and filters by these scores and by their total (the sum of all 15), and each work shows its scores and reasons. The address keeps the settings.
 
-Each work has nine criteria. Seven are scored "then" (against surviving art up to its creation) and "now" (in 2026). Lasting impact and skill have one score each.
+Each work has nine criteria. Six are scored "then" (against surviving art up to its creation) and "now" (in 2026). Originality (at creation), lasting impact and skill have one score each.
 
-- `data/scores.tsv` holds the 16 scores of each work, set by hand. Edit this file to change an opinion.
-- `data/why/*.txt` holds one line of justification for each score. Each work has nine lines, in the order of the criteria, as `then|now`. The lasting impact and skill lines hold one text.
+- `data/scores.tsv` holds the 15 scores of each work, set by hand. Edit this file to change an opinion.
+- `data/why/*.txt` holds one line of justification for each score. Each work has nine lines, in the order of the criteria, as `then|now`. The originality, lasting impact and skill lines hold one text.
 - `data/criteria.json` records the range of each criterion and the distribution that all art follows for it.
 - `tools/score.py` copies the scores and lines into `data/curated.json` without a transformation.
 

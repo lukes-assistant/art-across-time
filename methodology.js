@@ -15,7 +15,7 @@ const SHAPES = {
     how: 'Most art is near 0. Good and bad effects are equally rare.' }
 };
 const MEASURES = [
-  ['Originality', 'pareto', 'How new the idea or form is.'],
+  ['Originality', 'pareto', 'How new the idea or form was at the time of creation. It has one score.'],
   ['Communication of message', 'pareto', 'How clearly the work says something to a viewer.'],
   ['Public consciousness or hype', 'pareto', 'How much people know and talk about the work.'],
   ['Impact on artists and culture', 'double', 'How much the work changes other art and thought. Below 0 means harm.'],

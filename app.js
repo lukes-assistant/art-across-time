@@ -37,13 +37,13 @@ const CRITERIA = { originality: 'Originality', message: 'Communication of messag
   impact: 'Impact on artists and culture', first_impression: 'First impression', lasting_impact: 'Lasting impact',
   aesthetic: 'Aesthetic value', skill: 'Evident skill or effort', human_value: 'General value to humanity' };
 const SIGNED = new Set(['impact', 'first_impression', 'lasting_impact']);   // range -1 to 1; the others are 0 to 1
-const SINGLE = new Set(['lasting_impact', 'skill']);   // one score, with no period
+const SINGLE = new Set(['originality', 'lasting_impact', 'skill']);   // one score, with no period
 const WHEN = { now: 'in 2026', then: 'at creation', change: 'change' };
 
-/* The total adds all 16 scores, so it ignores the period choice. Its range is -5 to 16. */
+/* The total adds all 15 scores, so it ignores the period choice. Its range is -5 to 15. */
 const total = w => Math.round(Object.entries(w.scores).reduce((t, [k, v]) => t + (SINGLE.has(k) ? v : v.then + v.now), 0) * 100) / 100;
 const noPeriod = key => key === 'total' || SINGLE.has(key);
-const FILTERS = { total: 'Total (sum of 16)', ...CRITERIA };
+const FILTERS = { total: 'Total (sum of 15)', ...CRITERIA };
 
 /* Sort and filter state. It lives in the address after "?", so a view can be shared. */
 let view = { sort: 'total', when: 'now', asc: false, min: {} };
@@ -55,7 +55,7 @@ function value(w, key, when = view.when) {
 }
 const changing = key => view.when === 'change' && !noPeriod(key);
 const floor = key => key === 'total' ? -5 : changing(key) ? (SIGNED.has(key) ? -2 : -1) : (SIGNED.has(key) ? -1 : 0);
-const ceiling = key => key === 'total' ? 16 : changing(key) && SIGNED.has(key) ? 2 : 1;
+const ceiling = key => key === 'total' ? 15 : changing(key) && SIGNED.has(key) ? 2 : 1;
 const signed = (v, key) => (changing(key) && v > 0 ? '+' : '') + v.toFixed(2);
 const passes = w => Object.entries(view.min).every(([k, m]) => value(w, k) >= m);
 
@@ -94,29 +94,28 @@ function drawControls() {
     input.nextElementSibling.textContent = on ? '≥ ' + signed(view.min[key], key) : 'off';
     input.parentElement.classList.toggle('on', on);
   }
-  showPeriod();
+  $('when').parentElement.hidden = periodHidden();
   const n = Object.keys(view.min).length;
   $('clear').hidden = !n;
-  $('filterbox').querySelector('summary').textContent = 'Filter by score' + (n ? ` (${n} on)` : '');
+  $('filterbox').querySelector('summary').textContent = 'Filter by score' + (n ? ` (${n} on)` : '')
+    // a filter on a two-score measure still uses the period, so name it while the list is hidden
+    + (periodHidden() && !Object.keys(view.min).every(noPeriod) ? `, scores ${WHEN[view.when]}` : '');
 }
 
-/* The date order, the total and the single scores have no period. Show the period list only when something on the page uses it. */
-function showPeriod() {
-  $('when').parentElement.hidden = (view.sort === 'date' || noPeriod(view.sort)) && !$('filterbox').open
-    && Object.keys(view.min).every(noPeriod);
-}
+/* The date order, the total and the single scores have no period, so the period list hides for them. */
+const periodHidden = () => view.sort === 'date' || noPeriod(view.sort);
 
-/* The 16 scores of one work, with the reason for each. */
+/* The 15 scores of one work, with the reason for each. */
 function scoreTable(w) {
   const cell = (k, when) => {
     const v = when ? w.scores[k][when] : w.scores[k], low = SIGNED.has(k) ? -1 : 0;
     const bar = el('i', { className: 'meter' }, el('i'));
     bar.firstChild.style.width = (v - low) / (1 - low) * 100 + '%';
-    return el('div', { className: 'score' }, el('small', { textContent: when ? (when === 'then' ? 'At creation' : 'In 2026') : 'One score' }),
+    return el('div', { className: 'score' }, el('small', { textContent: when === 'now' ? 'In 2026' : when || k === 'originality' ? 'At creation' : 'One score' }),
       el('b', { textContent: v.toFixed(2) }), bar, el('p', { textContent: when ? w.why[k][when] : w.why[k] }));
   };
   return el('div', { className: 'scores' },
-    el('p', { className: 'total' }, el('b', { textContent: `Total: ${total(w).toFixed(2)}` }), ' The sum of the 16 scores, from −5 to 16.'), ...Object.entries(CRITERIA).map(([k, label]) =>
+    el('p', { className: 'total' }, el('b', { textContent: `Total: ${total(w).toFixed(2)}` }), ' The sum of the 15 scores, from −5 to 15.'), ...Object.entries(CRITERIA).map(([k, label]) =>
     el('section', {}, el('h3', {}, label, el('small', { textContent: SIGNED.has(k) ? '−1 to 1' : '0 to 1' })),
       ...(SINGLE.has(k) ? [cell(k)] : [cell(k, 'then'), cell(k, 'now')]))));
 }
@@ -172,7 +171,7 @@ function drawIndex() {
   } else if (list.length) {
     const label = FILTERS[view.sort];
     list.sort((x, y) => dir * (value(x, view.sort) - value(y, view.sort)) || x.year - y.year);
-    out.push(el('h2', {}, label, el('small', { textContent: view.sort === 'total' ? 'both periods' : SINGLE.has(view.sort) ? 'one score' : WHEN[view.when] })),
+    out.push(el('h2', {}, label, el('small', { textContent: view.sort === 'total' ? 'both periods' : view.sort === 'originality' ? WHEN.then : SINGLE.has(view.sort) ? 'one score' : WHEN[view.when] })),
       el('div', { className: 'grid' }, ...list.map(w => card(w, signed(value(w, view.sort), view.sort)))));
   }
   if (!list.length) out.push(el('p', { className: 'status', textContent: 'No work matches these filters.' }));
@@ -270,7 +269,6 @@ $('when').onchange = e => {
   view.when = e.target.value; refresh();
 };
 $('dir').onclick = () => { view.asc = !view.asc; refresh(); };
-$('filterbox').ontoggle = showPeriod;
 $('clear').onclick = () => { view.min = {}; refresh(); };
 $('filters').append(...Object.entries(FILTERS).map(([key, label]) => {
   const input = el('input', { id: 'min-' + key, type: 'range', step: 0.05 });
@@ -284,5 +282,5 @@ $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
-fetch('data/curated.json?v=5').then(r => r.json()).then(j => { works = j; render(); })
+fetch('data/curated.json?v=6').then(r => r.json()).then(j => { works = j; render(); })
   .catch(() => { $('index').textContent = 'The index did not load.'; });

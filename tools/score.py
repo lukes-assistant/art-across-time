@@ -2,7 +2,7 @@
 import csv, glob, json
 KEYS = ['originality', 'message', 'hype', 'impact', 'first_impression', 'lasting_impact', 'aesthetic', 'skill', 'human_value']
 SIGNED = {'impact', 'first_impression', 'lasting_impact'}
-SINGLE = {'lasting_impact', 'skill'}   # one score; the others have 'then' and 'now'
+SINGLE = {'originality', 'lasting_impact', 'skill'}   # one score; the others have 'then' and 'now'
 
 def main():
     works = json.load(open('data/curated.json'))
