@@ -20,9 +20,9 @@ const MEASURES = [
   ['Public consciousness or hype', 'pareto', 'How much people know and talk about the work.'],
   ['Impact on artists and culture', 'double', 'How much the work changes other art and thought. Below 0 means harm.'],
   ['First impression', 'centred', 'The reaction at first sight. Below 0 means that the work repels.'],
-  ['Lasting impact', 'gaussian', 'How far the effect continues over time. Works from 2016 onward score 0.'],
+  ['Lasting impact', 'gaussian', 'How far the effect has continued from creation to 2026. It has one score. Works from 2016 onward score 0.'],
   ['Aesthetic value', 'pareto', 'How beautiful the work is. It also reflects how often people copy it.'],
-  ['Evident skill or effort', 'pareto', 'How much visible skill or labour inspires awe.'],
+  ['Evident skill or effort', 'pareto', 'How much visible skill or labour inspires awe, given the tools of the time. It has one score, against all surviving art.'],
   ['General value to humanity', 'pareto', 'Value to all people, beyond one culture, faith or specialist group.']
 ];
 

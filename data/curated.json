@@ -36,18 +36,12 @@
     "then": 1.0,
     "now": 0.1
    },
-   "lasting_impact": {
-    "then": 1.0,
-    "now": 0.5
-   },
+   "lasting_impact": 0.6,
    "aesthetic": {
     "then": 1.0,
     "now": 0.3
    },
-   "skill": {
-    "then": 1.0,
-    "now": 0.15
-   },
+   "skill": 0.3,
    "human_value": {
     "then": 1.0,
     "now": 0.97
@@ -74,18 +68,12 @@
     "then": "No viewer had a surviving older image to rival it.",
     "now": "It is faint, and many viewers need the tracing."
    },
-   "lasting_impact": {
-    "then": "It begins the surviving record of images.",
-    "now": "The stencil motif recurs across later millennia."
-   },
+   "lasting_impact": "The stencil habit continued for millennia and now marks the start of images.",
    "aesthetic": {
     "then": "It is the whole aesthetic standard of its moment.",
     "now": "The faded pigment gives a quiet, limited beauty."
    },
-   "skill": {
-    "then": "It is the most skilled surviving work of its time.",
-    "now": "The method is simple: paint blown around a hand."
-   },
+   "skill": "The method is simple, but it shows a planned and deliberate act.",
    "human_value": {
     "then": "It is all the surviving visual culture of its moment.",
     "now": "It is direct evidence of early symbolic thought."
@@ -129,18 +117,12 @@
     "then": 1.0,
     "now": 0.24
    },
-   "lasting_impact": {
-    "then": 1.0,
-    "now": 0.74
-   },
+   "lasting_impact": 0.6,
    "aesthetic": {
     "then": 1.0,
     "now": 0.45
    },
-   "skill": {
-    "then": 1.0,
-    "now": 0.35
-   },
+   "skill": 0.45,
    "human_value": {
     "then": 1.0,
     "now": 0.97
@@ -167,18 +149,12 @@
     "then": "A story on a wall had no surviving precedent.",
     "now": "Damage makes the first look hard to read."
    },
-   "lasting_impact": {
-    "then": "It stands first among surviving narrative images.",
-    "now": "It now anchors accounts of the origin of narrative."
-   },
+   "lasting_impact": "It changed accounts of early storytelling, but only since its recent study.",
    "aesthetic": {
     "then": "It is the finest surviving scene of its moment.",
     "now": "The large red pig has charm, but it is badly worn."
    },
-   "skill": {
-    "then": "No surviving work of its time shows more craft.",
-    "now": "Modern eyes see simple drawing with flat fill."
-   },
+   "skill": "The drawing is simple, but it is a very early composed scene.",
    "human_value": {
     "then": "It is the richest surviving record of a mind then.",
     "now": "It shows that people told stories very long ago."
@@ -222,18 +198,12 @@
     "then": 1.0,
     "now": 0.86
    },
-   "lasting_impact": {
-    "then": 0.92,
-    "now": 0.9
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.99,
     "now": 0.91
    },
-   "skill": {
-    "then": 1.0,
-    "now": 0.9
-   },
+   "skill": 0.9,
    "human_value": {
     "then": 0.98,
     "now": 0.96
@@ -260,18 +230,12 @@
     "then": "The animals would have seemed alive by firelight.",
     "now": "Viewers are shocked that it is so old."
    },
-   "lasting_impact": {
-    "then": "Its standard holds for many thousands of years.",
-    "now": "It now shapes every account of Ice Age art."
-   },
+   "lasting_impact": "It now shapes every account of Ice Age art.",
    "aesthetic": {
     "then": "The line and shading were supreme for the time.",
     "now": "The charcoal modelling is still beautiful."
    },
-   "skill": {
-    "then": "The artists used the rock and shading with mastery.",
-    "now": "Trained artists still admire the confident line."
-   },
+   "skill": "The shading, movement and use of the rock show mastery.",
    "human_value": {
     "then": "It is a peak of early human imagination.",
     "now": "It is a shared treasure of humanity."
@@ -315,18 +279,12 @@
     "then": 0.84,
     "now": 0.24
    },
-   "lasting_impact": {
-    "then": 0.6,
-    "now": 0.3
-   },
+   "lasting_impact": 0.35,
    "aesthetic": {
     "then": 0.9,
     "now": 0.55
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.48
-   },
+   "skill": 0.5,
    "human_value": {
     "then": 0.92,
     "now": 0.8
@@ -353,18 +311,12 @@
     "then": "A body emerging from stone commands attention.",
     "now": "The small worn block impresses modestly."
    },
-   "lasting_impact": {
-    "then": "It belongs to a long tradition of female images.",
-    "now": "It is a standard example in art history surveys."
-   },
+   "lasting_impact": "It is a standard example of an early female image.",
    "aesthetic": {
     "then": "The full forms are carefully balanced.",
     "now": "The warm stone and rounded forms appeal mildly."
    },
-   "skill": {
-    "then": "Carving limestone with stone tools took real effort.",
-    "now": "The carving now looks basic."
-   },
+   "skill": "The carving took real effort with stone tools, and the form is basic.",
    "human_value": {
     "then": "It likely held strong meaning for its makers.",
     "now": "It is important evidence of early belief."
@@ -408,18 +360,12 @@
     "then": 0.98,
     "now": 0.9
    },
-   "lasting_impact": {
-    "then": 0.88,
-    "now": 0.94
-   },
+   "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.99,
     "now": 0.93
    },
-   "skill": {
-    "then": 0.99,
-    "now": 0.88
-   },
+   "skill": 0.9,
    "human_value": {
     "then": 0.98,
     "now": 0.98
@@ -446,18 +392,12 @@
     "then": "Entering the hall by lamplight would overwhelm.",
     "now": "The bulls still astonish visitors to the replicas."
    },
-   "lasting_impact": {
-    "then": "Its quality stands above almost all prior work.",
-    "now": "It is a lasting symbol of the dawn of art."
-   },
+   "lasting_impact": "It is a lasting symbol of the start of art.",
    "aesthetic": {
     "then": "Colour and contour reach a very high level.",
     "now": "The palette and line are widely loved."
    },
-   "skill": {
-    "then": "The large figures required planning and scaffolds.",
-    "now": "The scale without modern tools inspires awe."
-   },
+   "skill": "Large figures high on the walls took planning, teamwork and control.",
    "human_value": {
     "then": "It was a great collective cultural work.",
     "now": "It is a treasure that people of every culture value."
@@ -501,18 +441,12 @@
     "then": 0.96,
     "now": 0.8
    },
-   "lasting_impact": {
-    "then": 0.76,
-    "now": 0.85
-   },
+   "lasting_impact": 0.8,
    "aesthetic": {
     "then": 0.97,
     "now": 0.89
    },
-   "skill": {
-    "then": 0.98,
-    "now": 0.86
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.95,
     "now": 0.95
@@ -539,18 +473,12 @@
     "then": "The bison seem to swell from the ceiling.",
     "now": "The rich red colour strikes at once."
    },
-   "lasting_impact": {
-    "then": "Few earlier works had equal presence.",
-    "now": "Its disputed discovery changed views of early people."
-   },
+   "lasting_impact": "It changed views of early people and still inspires artists.",
    "aesthetic": {
     "then": "The polychrome modelling was exceptional.",
     "now": "The colour is still sumptuous."
    },
-   "skill": {
-    "then": "Painting overhead in low light took great skill.",
-    "now": "The control of tone is still impressive."
-   },
+   "skill": "The painters controlled tone and volume on an awkward low ceiling.",
    "human_value": {
     "then": "It was a major achievement of its people.",
     "now": "It helped to prove that early people made great art."
@@ -594,18 +522,12 @@
     "then": 0.8,
     "now": 0.36
    },
-   "lasting_impact": {
-    "then": 0.52,
-    "now": 0.2
-   },
+   "lasting_impact": 0.2,
    "aesthetic": {
     "then": 0.92,
     "now": 0.7
    },
-   "skill": {
-    "then": 0.88,
-    "now": 0.58
-   },
+   "skill": 0.65,
    "human_value": {
     "then": 0.8,
     "now": 0.72
@@ -632,18 +554,12 @@
     "then": "Elegant figures with tassels would draw the eye.",
     "now": "The grace of the figures pleases many viewers."
    },
-   "lasting_impact": {
-    "then": "The style mattered locally for a long period.",
-    "now": "Debate about age and origin keeps interest alive."
-   },
+   "lasting_impact": "It matters in Australia and in rock art study, with limited wider effect.",
    "aesthetic": {
     "then": "The flowing lines are refined.",
     "now": "The rhythm and ochre are attractive."
    },
-   "skill": {
-    "then": "Fine brush detail was rare in rock painting.",
-    "now": "The delicate detail earns respect."
-   },
+   "skill": "The fine brush detail is rare in rock painting.",
    "human_value": {
     "then": "It expressed identity and belief.",
     "now": "It matters deeply to Aboriginal custodians and to history."
@@ -687,18 +603,12 @@
     "then": 0.84,
     "now": 0.76
    },
-   "lasting_impact": {
-    "then": 0.4,
-    "now": 0.55
-   },
+   "lasting_impact": 0.35,
    "aesthetic": {
     "then": 0.82,
     "now": 0.78
    },
-   "skill": {
-    "then": 0.45,
-    "now": 0.25
-   },
+   "skill": 0.3,
    "human_value": {
     "then": 0.85,
     "now": 0.9
@@ -725,18 +635,12 @@
     "then": "The crowd of hands rewards a visit.",
     "now": "Most viewers feel a strong jolt of connection."
    },
-   "lasting_impact": {
-    "then": "Its practice added to a long site tradition.",
-    "now": "It is now a major emblem of human presence."
-   },
+   "lasting_impact": "It is a well known sign of human presence.",
    "aesthetic": {
     "then": "The layered colours were lively for the time.",
     "now": "The colour field looks almost modern."
    },
-   "skill": {
-    "then": "The technique was easy to learn.",
-    "now": "Little skill is evident, but the effect is large."
-   },
+   "skill": "The stencil method is easy, although the whole wall is striking.",
    "human_value": {
     "then": "It bound generations to one place.",
     "now": "Almost anyone can feel its human value."
@@ -780,18 +684,12 @@
     "then": 0.8,
     "now": 0.1
    },
-   "lasting_impact": {
-    "then": 0.95,
-    "now": 0.65
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.9,
     "now": 0.65
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.68
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.85,
     "now": 0.8
@@ -818,18 +716,12 @@
     "then": "The crisp hierarchy would impress courtiers.",
     "now": "A small grey slab gives a restrained first look."
    },
-   "lasting_impact": {
-    "then": "The formula lasted about three thousand years.",
-    "now": "It marks the start of a great tradition."
-   },
+   "lasting_impact": "Its royal formula continued for about three thousand years.",
    "aesthetic": {
     "then": "The carving is elegant and ordered.",
     "now": "The low relief is clean and refined."
    },
-   "skill": {
-    "then": "Fine work in hard siltstone took mastery.",
-    "now": "The precision in hard stone still impresses."
-   },
+   "skill": "The crisp relief in hard siltstone shows expert work.",
    "human_value": {
     "then": "It served state memory and ideology.",
     "now": "It documents the birth of an early state."
@@ -873,18 +765,12 @@
     "then": 0.8,
     "now": 0.44
    },
-   "lasting_impact": {
-    "then": 0.25,
-    "now": 0.5
-   },
+   "lasting_impact": 0.35,
    "aesthetic": {
     "then": 0.9,
     "now": 0.72
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.7
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.8,
     "now": 0.74
@@ -911,18 +797,12 @@
     "then": "Shell and lapis would dazzle.",
     "now": "The blue and white inlay pleases."
    },
-   "lasting_impact": {
-    "then": "Its later reach was limited by burial.",
-    "now": "It is a standard reference since Woolley found it."
-   },
+   "lasting_impact": "It is a standard reference for early Sumer.",
    "aesthetic": {
     "then": "The materials and order were splendid.",
     "now": "The colour survives attractively."
    },
-   "skill": {
-    "then": "The many tiny pieces show patient craft.",
-    "now": "The fine inlay earns admiration."
-   },
+   "skill": "The many small inlaid pieces show patient craft.",
    "human_value": {
     "then": "It recorded the ideals of a city.",
     "now": "It is a key witness to Sumerian life."
@@ -966,18 +846,12 @@
     "then": 0.3,
     "now": 0.0
    },
-   "lasting_impact": {
-    "then": 0.44,
-    "now": 0.2
-   },
+   "lasting_impact": 0.15,
    "aesthetic": {
     "then": 0.7,
     "now": 0.45
    },
-   "skill": {
-    "then": 0.8,
-    "now": 0.5
-   },
+   "skill": 0.55,
    "human_value": {
     "then": 0.6,
     "now": 0.55
@@ -1004,18 +878,12 @@
     "then": "A tiny seal makes a slight first effect.",
     "now": "A very small worn object is easy to pass by."
    },
-   "lasting_impact": {
-    "then": "Its motif had uncertain later effect.",
-    "now": "Its link to later religion is debated."
-   },
+   "lasting_impact": "Its link to later religion is debated, and its wider effect is small.",
    "aesthetic": {
     "then": "The compact design is well balanced.",
     "now": "It has modest graphic charm."
    },
-   "skill": {
-    "then": "Miniature carving required fine control.",
-    "now": "The tiny detail is respectable."
-   },
+   "skill": "The tiny carving shows fine control.",
    "human_value": {
     "then": "It served trade and identity.",
     "now": "It matters as evidence of the Indus world."
@@ -1059,18 +927,12 @@
     "then": 0.84,
     "now": 0.56
    },
-   "lasting_impact": {
-    "then": 0.05,
-    "now": 0.35
-   },
+   "lasting_impact": 0.25,
    "aesthetic": {
     "then": 0.92,
     "now": 0.8
    },
-   "skill": {
-    "then": 0.82,
-    "now": 0.55
-   },
+   "skill": 0.55,
    "human_value": {
     "then": 0.8,
     "now": 0.68
@@ -1097,18 +959,12 @@
     "then": "The bright room would delight.",
     "now": "The fresh colour and birds charm viewers."
    },
-   "lasting_impact": {
-    "then": "The eruption buried it and ended its reach.",
-    "now": "Its rediscovery added a new chapter to Aegean art."
-   },
+   "lasting_impact": "Burial ended its effect, and its recovery added to Aegean art history.",
    "aesthetic": {
     "then": "The rhythm of lilies is lovely.",
     "now": "The design still looks light and elegant."
    },
-   "skill": {
-    "then": "Fresco on three walls showed assured skill.",
-    "now": "The brushwork is lively but simple."
-   },
+   "skill": "The fresco is assured and lively, with simple modelling.",
    "human_value": {
     "then": "It gave daily delight to a household.",
     "now": "It offers universal joy in nature."
@@ -1152,18 +1008,12 @@
     "then": 0.7,
     "now": 0.56
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.55
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.9,
     "now": 0.8
    },
-   "skill": {
-    "then": 0.88,
-    "now": 0.7
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.75,
     "now": 0.75
@@ -1190,18 +1040,12 @@
     "then": "The colour and wildlife would thrill mourners.",
     "now": "The cat and birds engage viewers quickly."
    },
-   "lasting_impact": {
-    "then": "Sealed from view, it had no later effect then.",
-    "now": "It shapes the popular picture of Egypt."
-   },
+   "lasting_impact": "It shapes the popular picture of life in Egypt.",
    "aesthetic": {
     "then": "The painting is rich and delicate.",
     "now": "The colour and detail are still delightful."
    },
-   "skill": {
-    "then": "The birds and fish show expert brushwork.",
-    "now": "The observed wildlife earns respect."
-   },
+   "skill": "The birds, fish and cat show expert brushwork.",
    "human_value": {
     "then": "It secured hope for one family.",
     "now": "It gives a warm view of ancient life."
@@ -1245,18 +1089,12 @@
     "then": 0.6,
     "now": 0.44
    },
-   "lasting_impact": {
-    "then": 0.25,
-    "now": 0.65
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.82,
     "now": 0.74
    },
-   "skill": {
-    "then": 0.85,
-    "now": 0.68
-   },
+   "skill": 0.65,
    "human_value": {
     "then": 0.65,
     "now": 0.72
@@ -1283,18 +1121,12 @@
     "then": "The vivid sheet would reassure its owner.",
     "now": "The crowded strip rewards a second look."
    },
-   "lasting_impact": {
-    "then": "Its burial limited its direct legacy.",
-    "now": "It is central to how people picture Egyptian belief."
-   },
+   "lasting_impact": "It strongly shapes how people picture Egyptian beliefs on death.",
    "aesthetic": {
     "then": "The order and colour are fine.",
     "now": "The clear colour and line appeal."
    },
-   "skill": {
-    "then": "A skilled workshop produced it.",
-    "now": "The fine drawing is good workshop craft."
-   },
+   "skill": "It is very good work from a skilled scroll workshop.",
    "human_value": {
     "then": "Its value was private and religious.",
     "now": "It carries an idea of justice that many share."
@@ -1338,18 +1170,12 @@
     "then": 0.92,
     "now": 0.84
    },
-   "lasting_impact": {
-    "then": 0.35,
-    "now": 0.75
-   },
+   "lasting_impact": 0.6,
    "aesthetic": {
     "then": 0.93,
     "now": 0.88
    },
-   "skill": {
-    "then": 0.97,
-    "now": 0.94
-   },
+   "skill": 0.95,
    "human_value": {
     "then": 0.75,
     "now": 0.85
@@ -1376,18 +1202,12 @@
     "then": "The violent scene would awe visitors.",
     "now": "Viewers feel pity and shock at once."
    },
-   "lasting_impact": {
-    "then": "The palace fell and buried it soon after.",
-    "now": "It is a high point of ancient relief."
-   },
+   "lasting_impact": "It is a high point of relief, known widely only since its excavation.",
    "aesthetic": {
     "then": "The anatomy and movement were superb.",
     "now": "The line and energy are beautiful."
    },
-   "skill": {
-    "then": "The shallow carving is extraordinarily exact.",
-    "now": "The observation in stone is astonishing."
-   },
+   "skill": "The shallow carving of animals in pain is extraordinarily exact.",
    "human_value": {
     "then": "It served royal power above all.",
     "now": "Its compassion now speaks widely."
@@ -1431,18 +1251,12 @@
     "then": 0.94,
     "now": 0.76
    },
-   "lasting_impact": {
-    "then": 0.55,
-    "now": 0.65
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.92,
     "now": 0.82
    },
-   "skill": {
-    "then": 0.9,
-    "now": 0.76
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.7,
     "now": 0.78
@@ -1469,18 +1283,12 @@
     "then": "The blue walls would stun arrivals.",
     "now": "The saturated blue still impresses strongly."
    },
-   "lasting_impact": {
-    "then": "Persian builders later used the technique.",
-    "now": "It is a lasting symbol of Babylon."
-   },
+   "lasting_impact": "It remains a symbol of Babylon.",
    "aesthetic": {
     "then": "The colour and repetition were magnificent.",
     "now": "The glaze remains very attractive."
    },
-   "skill": {
-    "then": "The firing and assembly were a huge feat.",
-    "now": "The engineering of the bricks earns awe."
-   },
+   "skill": "The moulded and glazed bricks were a large technical feat.",
    "human_value": {
     "then": "It glorified one city and its gods.",
     "now": "It is a shared landmark of urban history."
@@ -1524,18 +1332,12 @@
     "then": 0.7,
     "now": 0.44
    },
-   "lasting_impact": {
-    "then": 0.55,
-    "now": 0.45
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.88,
     "now": 0.78
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.82
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.8,
     "now": 0.68
@@ -1562,18 +1364,12 @@
     "then": "The fine incision would impress users.",
     "now": "The black figures look handsome but small."
    },
-   "lasting_impact": {
-    "then": "It became a model for later vase painters.",
-    "now": "It remains a textbook example of black-figure work."
-   },
+   "lasting_impact": "It is a textbook example that influenced later vase painters.",
    "aesthetic": {
     "then": "The symmetry and line are superb.",
     "now": "The design is elegant."
    },
-   "skill": {
-    "then": "The incised cloak detail is extraordinary.",
-    "now": "The minute incision is still admired."
-   },
+   "skill": "The minute incised patterns still amaze.",
    "human_value": {
     "then": "It drew on stories that all Greeks knew.",
     "now": "The idea of rest within war is universal."
@@ -1617,18 +1413,12 @@
     "then": 0.84,
     "now": 0.12
    },
-   "lasting_impact": {
-    "then": 0.4,
-    "now": 0.5
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.88,
     "now": 0.72
    },
-   "skill": {
-    "then": 0.93,
-    "now": 0.8
-   },
+   "skill": 0.8,
    "human_value": {
     "then": 0.65,
     "now": 0.65
@@ -1655,18 +1445,12 @@
     "then": "The long ranks would impress delegates.",
     "now": "The repeated figures tire some viewers quickly."
    },
-   "lasting_impact": {
-    "then": "The city burned within two centuries.",
-    "now": "It remains an enduring Iranian emblem."
-   },
+   "lasting_impact": "It remains an emblem of Iranian identity.",
    "aesthetic": {
     "then": "The crisp carving is refined.",
     "now": "The rhythm and detail are pleasing."
    },
-   "skill": {
-    "then": "Long consistent carving required great organisation.",
-    "now": "The precision is impressive."
-   },
+   "skill": "Long, consistent carving shows great skill and organisation.",
    "human_value": {
     "then": "It served one dynasty's image.",
     "now": "It has strong national and historical value."
@@ -1710,18 +1494,12 @@
     "then": 0.6,
     "now": 0.6
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.35
-   },
+   "lasting_impact": 0.2,
    "aesthetic": {
     "then": 0.75,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.55,
-    "now": 0.3
-   },
+   "skill": 0.35,
    "human_value": {
     "then": 0.7,
     "now": 0.7
@@ -1748,18 +1526,12 @@
     "then": "Mourners would find it quiet and apt.",
     "now": "The spare composition pleases at once."
    },
-   "lasting_impact": {
-    "then": "It had no later effect while buried.",
-    "now": "It is a rare witness to Greek painting."
-   },
+   "lasting_impact": "It is a rare witness to Greek painting with little effect on later art.",
    "aesthetic": {
     "then": "The sparse design is graceful.",
     "now": "The minimal design suits modern taste."
    },
-   "skill": {
-    "then": "The drawing is competent but plain.",
-    "now": "Little technical display is evident."
-   },
+   "skill": "The drawing is able but plain.",
    "human_value": {
     "then": "It consoled one family.",
     "now": "The leap into the unknown is a shared theme."
@@ -1803,18 +1575,12 @@
     "then": 0.84,
     "now": 0.7
    },
-   "lasting_impact": {
-    "then": 0.95,
-    "now": 0.95
-   },
+   "lasting_impact": 0.95,
    "aesthetic": {
     "then": 0.97,
     "now": 0.92
    },
-   "skill": {
-    "then": 0.98,
-    "now": 0.95
-   },
+   "skill": 0.95,
    "human_value": {
     "then": 0.8,
     "now": 0.9
@@ -1841,18 +1607,12 @@
     "then": "The sculptured riders would inspire pride.",
     "now": "The horses still impress strongly."
    },
-   "lasting_impact": {
-    "then": "It became a measure for later art.",
-    "now": "It underlies the Western classical tradition."
-   },
+   "lasting_impact": "It became a measure for Western art for centuries.",
    "aesthetic": {
     "then": "The harmony was unmatched.",
     "now": "The rhythm and drapery are still exquisite."
    },
-   "skill": {
-    "then": "Depth in very shallow stone was masterly.",
-    "now": "The carving remains a marvel."
-   },
+   "skill": "The depth and movement in very shallow stone remain a marvel.",
    "human_value": {
     "then": "It expressed civic and sacred ideals.",
     "now": "It is widely treasured as world heritage."
@@ -1896,18 +1656,12 @@
     "then": 0.7,
     "now": 0.36
    },
-   "lasting_impact": {
-    "then": 0.05,
-    "now": 0.4
-   },
+   "lasting_impact": 0.3,
    "aesthetic": {
     "then": 0.85,
     "now": 0.7
    },
-   "skill": {
-    "then": 0.9,
-    "now": 0.8
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.55,
     "now": 0.58
@@ -1934,18 +1688,12 @@
     "then": "Mourners would see a rich, solemn banner.",
     "now": "The dense dark design intrigues."
    },
-   "lasting_impact": {
-    "then": "It was sealed underground.",
-    "now": "Its 1972 recovery enriched Chinese art history."
-   },
+   "lasting_impact": "It enriched Chinese art history after its recovery in 1972.",
    "aesthetic": {
     "then": "The colour and line were splendid.",
     "now": "The design remains handsome."
    },
-   "skill": {
-    "then": "Fine painting on silk took great skill.",
-    "now": "The survival and detail inspire respect."
-   },
+   "skill": "The dense painting on silk is very fine.",
    "human_value": {
     "then": "It served one noble woman's passage.",
     "now": "It has strong cultural value, mainly in China."
@@ -1989,18 +1737,12 @@
     "then": 0.7,
     "now": 0.24
    },
-   "lasting_impact": {
-    "then": 0.1,
-    "now": 0.4
-   },
+   "lasting_impact": 0.25,
    "aesthetic": {
     "then": 0.86,
     "now": 0.7
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.82
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.5,
     "now": 0.48
@@ -2027,18 +1769,12 @@
     "then": "The vivid wool would dazzle.",
     "now": "Viewers notice colour, then lose the detail."
    },
-   "lasting_impact": {
-    "then": "It was buried with the dead.",
-    "now": "It proves the depth of Andean textile art."
-   },
+   "lasting_impact": "It shows the depth of Andean textile art to later viewers.",
    "aesthetic": {
     "then": "The colour and pattern were superb.",
     "now": "The colour is still strong."
    },
-   "skill": {
-    "then": "Thousands of hours of fine work are evident.",
-    "now": "The embroidery remains astonishing."
-   },
+   "skill": "The fine embroidery took an immense amount of work.",
    "human_value": {
     "then": "It honoured the dead of one culture.",
     "now": "It matters as evidence of Andean achievement."
@@ -2082,18 +1818,12 @@
     "then": 0.9,
     "now": 0.8
    },
-   "lasting_impact": {
-    "then": 0.3,
-    "now": 0.65
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.94,
     "now": 0.86
    },
-   "skill": {
-    "then": 0.97,
-    "now": 0.93
-   },
+   "skill": 0.95,
    "human_value": {
     "then": 0.75,
     "now": 0.8
@@ -2120,18 +1850,12 @@
     "then": "Guests would be amazed by the floor.",
     "now": "The scale and drama impress strongly."
    },
-   "lasting_impact": {
-    "then": "The eruption buried it after about two centuries.",
-    "now": "It is a key link to lost Greek painting."
-   },
+   "lasting_impact": "It is a key link to lost Greek painting.",
    "aesthetic": {
     "then": "The tonal effects were extraordinary.",
     "now": "The image is still superb."
    },
-   "skill": {
-    "then": "Over a million tiles were placed with care.",
-    "now": "The mosaic labour remains awe inspiring."
-   },
+   "skill": "A very large number of tiny tiles creates a painted effect.",
    "human_value": {
     "then": "It displayed wealth and learning.",
     "now": "It preserves a memory that many value."
@@ -2175,18 +1899,12 @@
     "then": 0.76,
     "now": 0.7
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.55
-   },
+   "lasting_impact": 0.5,
    "aesthetic": {
     "then": 0.85,
     "now": 0.82
    },
-   "skill": {
-    "then": 0.85,
-    "now": 0.76
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.55,
     "now": 0.68
@@ -2213,18 +1931,12 @@
     "then": "Figures at life size would surround guests.",
     "now": "The red ground is immediately powerful."
    },
-   "lasting_impact": {
-    "then": "Burial soon fixed its limited reach.",
-    "now": "It is a central example of Roman painting."
-   },
+   "lasting_impact": "It is a central example of Roman painting.",
    "aesthetic": {
     "then": "The colour and poses were fine.",
     "now": "The colour is still sumptuous."
    },
-   "skill": {
-    "then": "A capable workshop handled a large scheme.",
-    "now": "The figures show solid skill."
-   },
+   "skill": "The large figures and coherent scheme show solid skill.",
    "human_value": {
     "then": "It served private belief and taste.",
     "now": "It has broad appeal as a window on Rome."
@@ -2268,18 +1980,12 @@
     "then": 0.8,
     "now": 0.84
    },
-   "lasting_impact": {
-    "then": 0.3,
-    "now": 0.6
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.8,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.86,
-    "now": 0.74
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.7,
     "now": 0.82
@@ -2306,18 +2012,12 @@
     "then": "Mourners would see the person alive.",
     "now": "The gaze arrests viewers at once."
    },
-   "lasting_impact": {
-    "then": "The practice ended within a few centuries.",
-    "now": "It is a major source for ancient portraiture."
-   },
+   "lasting_impact": "It is a major source for ancient portraiture.",
    "aesthetic": {
     "then": "The modelling was attractive.",
     "now": "The warm wax surface is beautiful."
    },
-   "skill": {
-    "then": "Hot wax painting required practised skill.",
-    "now": "The fresh brushwork earns respect."
-   },
+   "skill": "The hot wax brushwork gives a convincing living face.",
    "human_value": {
     "then": "It kept a loved face present.",
     "now": "Anyone can respond to a human face."
@@ -2361,18 +2061,12 @@
     "then": 0.7,
     "now": 0.5
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.7
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.9,
     "now": 0.82
    },
-   "skill": {
-    "then": 0.88,
-    "now": 0.76
-   },
+   "skill": 0.8,
    "human_value": {
     "then": 0.65,
     "now": 0.7
@@ -2399,18 +2093,12 @@
     "then": "Pilgrims would be moved in the dim cave.",
     "now": "The quiet grace takes a moment to register."
    },
-   "lasting_impact": {
-    "then": "Its style echoed across Asia.",
-    "now": "The caves are a cornerstone of Asian art."
-   },
+   "lasting_impact": "Its style echoed across Asia, and the caves remain central.",
    "aesthetic": {
     "then": "The line and shading were lovely.",
     "now": "The grace remains greatly admired."
    },
-   "skill": {
-    "then": "Painting inside rock-cut halls took mastery.",
-    "now": "The assured line is impressive."
-   },
+   "skill": "The assured line and soft modelling show mastery.",
    "human_value": {
     "then": "It served Buddhist devotion.",
     "now": "Its compassion has wide appeal."
@@ -2454,18 +2142,12 @@
     "then": 0.8,
     "now": 0.6
    },
-   "lasting_impact": {
-    "then": 0.7,
-    "now": 0.75
-   },
+   "lasting_impact": 0.7,
    "aesthetic": {
     "then": 0.84,
     "now": 0.78
    },
-   "skill": {
-    "then": 0.85,
-    "now": 0.76
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.45,
     "now": 0.58
@@ -2492,18 +2174,12 @@
     "then": "The gold would glow above worshippers.",
     "now": "The glitter attracts at once."
    },
-   "lasting_impact": {
-    "then": "The imperial image type endured.",
-    "now": "It is the standard face of Byzantium."
-   },
+   "lasting_impact": "It is the standard image of Byzantine rule.",
    "aesthetic": {
     "then": "The colour and light were rich.",
     "now": "The mosaic remains splendid."
    },
-   "skill": {
-    "then": "The setting of tesserae was expert.",
-    "now": "The craft is clearly high."
-   },
+   "skill": "The expert setting of glass and stone makes a rich whole.",
    "human_value": {
     "then": "It chiefly served imperial and church power.",
     "now": "Its value is historical more than universal."
@@ -2547,18 +2223,12 @@
     "then": 0.7,
     "now": 0.56
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.7
-   },
+   "lasting_impact": 0.7,
    "aesthetic": {
     "then": 0.78,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.8,
-    "now": 0.66
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.4,
     "now": 0.52
@@ -2585,18 +2255,12 @@
     "then": "Worshippers would feel watched and blessed.",
     "now": "The steady gaze is memorable."
    },
-   "lasting_impact": {
-    "then": "It anchored a long-lived image of Christ.",
-    "now": "It is a key survivor from before iconoclasm."
-   },
+   "lasting_impact": "It carries a model of the face of Christ that lasted.",
    "aesthetic": {
     "then": "The wax modelling was fine.",
     "now": "The face remains handsome."
    },
-   "skill": {
-    "then": "It required a trained painter.",
-    "now": "The naturalism is respectable."
-   },
+   "skill": "The painter used naturalism with real control.",
    "human_value": {
     "then": "Its value was devotional within one faith.",
     "now": "Outside the faith its value is mostly artistic."
@@ -2640,18 +2304,12 @@
     "then": 0.4,
     "now": -0.1
    },
-   "lasting_impact": {
-    "then": 0.4,
-    "now": 0.25
-   },
+   "lasting_impact": 0.35,
    "aesthetic": {
     "then": 0.74,
     "now": 0.52
    },
-   "skill": {
-    "then": 0.82,
-    "now": 0.68
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.45,
     "now": 0.4
@@ -2678,18 +2336,12 @@
     "then": "Courtiers would note the dignity.",
     "now": "The long faded scroll reads as monotonous at first."
    },
-   "lasting_impact": {
-    "then": "It influenced later court figure painting.",
-    "now": "It remains a source for early Tang style."
-   },
+   "lasting_impact": "It remains a source for early Tang figure style.",
    "aesthetic": {
     "then": "The line was stately.",
     "now": "The line is calm and fine."
    },
-   "skill": {
-    "then": "A leading workshop made it.",
-    "now": "The control is evident on close view."
-   },
+   "skill": "The controlled line and colour show a leading workshop.",
    "human_value": {
     "then": "It taught political morals to a court.",
     "now": "Its wider value is limited."
@@ -2733,18 +2385,12 @@
     "then": 0.8,
     "now": 0.52
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.45
-   },
+   "lasting_impact": 0.35,
    "aesthetic": {
     "then": 0.85,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.86
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.3,
     "now": 0.45
@@ -2771,18 +2417,12 @@
     "then": "The vivid scene would command awe.",
     "now": "The dense detail and subject intrigue."
    },
-   "lasting_impact": {
-    "then": "The city was abandoned within about a century.",
-    "now": "It is a masterpiece of Maya sculpture."
-   },
+   "lasting_impact": "It is a major work of Maya art with modest effect outside that field.",
    "aesthetic": {
     "then": "The layered relief was superb.",
     "now": "The patterns remain very fine."
    },
-   "skill": {
-    "then": "Carving such texture in limestone was exceptional.",
-    "now": "The detail is still astonishing."
-   },
+   "skill": "The deep carving shows cloth and skin with exceptional detail.",
    "human_value": {
     "then": "It served one dynasty's ritual claims.",
     "now": "Its value is chiefly cultural and historical."
@@ -2826,18 +2466,12 @@
     "then": 0.84,
     "now": 0.48
    },
-   "lasting_impact": {
-    "then": 0.35,
-    "now": 0.55
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.9,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.96,
-    "now": 0.9
-   },
+   "skill": 0.95,
    "human_value": {
     "then": 0.4,
     "now": 0.45
@@ -2864,18 +2498,12 @@
     "then": "Readers would find it glorious.",
     "now": "The intricacy rewards close looking."
    },
-   "lasting_impact": {
-    "then": "Its style spread for a while.",
-    "now": "It is a landmark of insular art."
-   },
+   "lasting_impact": "It is a landmark of insular design.",
    "aesthetic": {
     "then": "The colour and pattern were magnificent.",
     "now": "The ornament remains lovely."
    },
-   "skill": {
-    "then": "One artist achieved extreme precision.",
-    "now": "The precision still amazes."
-   },
+   "skill": "The interlace has extreme precision.",
    "human_value": {
     "then": "It served monastic devotion.",
     "now": "Its religious form limits general reach."
@@ -2919,18 +2547,12 @@
     "then": 0.6,
     "now": 0.32
    },
-   "lasting_impact": {
-    "then": 0.65,
-    "now": 0.65
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.8,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.85,
-    "now": 0.7
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.7,
     "now": 0.68
@@ -2957,18 +2579,12 @@
     "then": "The animal's eye and mane would startle.",
     "now": "The seals clutter it for some viewers."
    },
-   "lasting_impact": {
-    "then": "Collectors kept it in view for centuries.",
-    "now": "It is a classic of Chinese painting."
-   },
+   "lasting_impact": "Collectors and painters have valued it for many centuries.",
    "aesthetic": {
     "then": "The line was spirited.",
     "now": "The drawing is elegant."
    },
-   "skill": {
-    "then": "Economy of line showed mastery.",
-    "now": "The sure line is admired."
-   },
+   "skill": "A few sure lines give the horse great force.",
    "human_value": {
     "then": "It honoured an emperor's horse.",
     "now": "The wish for freedom is widely shared."
@@ -3012,18 +2628,12 @@
     "then": 0.94,
     "now": 0.8
    },
-   "lasting_impact": {
-    "then": 0.55,
-    "now": 0.85
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.95,
     "now": 0.9
    },
-   "skill": {
-    "then": 0.99,
-    "now": 0.98
-   },
+   "skill": 0.98,
    "human_value": {
     "then": 0.45,
     "now": 0.7
@@ -3050,18 +2660,12 @@
     "then": "The page would seem almost miraculous.",
     "now": "The density astonishes at once."
    },
-   "lasting_impact": {
-    "then": "It was preserved and revered.",
-    "now": "It defines the image of insular art."
-   },
+   "lasting_impact": "It defines the popular image of insular art.",
    "aesthetic": {
     "then": "The ornament was supreme.",
     "now": "The beauty remains outstanding."
    },
-   "skill": {
-    "then": "The microscopic precision seemed superhuman.",
-    "now": "The skill still seems almost impossible."
-   },
+   "skill": "The very small detail still seems almost impossible.",
    "human_value": {
     "then": "It served one faith's worship.",
     "now": "Its beauty now reaches beyond that faith."
@@ -3105,18 +2709,12 @@
     "then": 0.84,
     "now": 0.52
    },
-   "lasting_impact": {
-    "then": 0.3,
-    "now": 0.7
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.85,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.95,
-    "now": 0.92
-   },
+   "skill": 0.95,
    "human_value": {
     "then": 0.55,
     "now": 0.72
@@ -3143,18 +2741,12 @@
     "then": "The mountain of carving would overwhelm.",
     "now": "The setting and detail impress."
    },
-   "lasting_impact": {
-    "then": "The site later fell from use.",
-    "now": "It is an enduring national and Buddhist symbol."
-   },
+   "lasting_impact": "It is an enduring Buddhist and national monument.",
    "aesthetic": {
     "then": "The soft rounded figures were fine.",
     "now": "The figures remain graceful."
    },
-   "skill": {
-    "then": "Thousands of panels took immense labour.",
-    "now": "The labour inspires great awe."
-   },
+   "skill": "The thousands of carved panels took immense labour.",
    "human_value": {
     "then": "It served Buddhist practice.",
     "now": "It is valued as world heritage."
@@ -3198,18 +2790,12 @@
     "then": 0.76,
     "now": 0.3
    },
-   "lasting_impact": {
-    "then": 0.85,
-    "now": 0.75
-   },
+   "lasting_impact": 0.8,
    "aesthetic": {
     "then": 0.92,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.94,
-    "now": 0.85
-   },
+   "skill": 0.9,
    "human_value": {
     "then": 0.85,
     "now": 0.7
@@ -3236,18 +2822,12 @@
     "then": "The towering peak would awe.",
     "now": "The dark silk rewards patience."
    },
-   "lasting_impact": {
-    "then": "Later masters copied it for centuries.",
-    "now": "It is a summit of landscape art."
-   },
+   "lasting_impact": "Painters copied and studied it for centuries.",
    "aesthetic": {
     "then": "The harmony was sublime.",
     "now": "The majesty remains."
    },
-   "skill": {
-    "then": "The dense brush texture was masterly.",
-    "now": "The brushwork is highly respected."
-   },
+   "skill": "The dense brush texture and vast scale are masterly.",
    "human_value": {
     "then": "It expressed a philosophy of nature.",
     "now": "Its view of nature speaks to many."
@@ -3291,18 +2871,12 @@
     "then": 0.64,
     "now": 0.52
    },
-   "lasting_impact": {
-    "then": 0.35,
-    "now": 0.7
-   },
+   "lasting_impact": 0.7,
    "aesthetic": {
     "then": 0.62,
     "now": 0.62
    },
-   "skill": {
-    "then": 0.75,
-    "now": 0.7
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.6,
     "now": 0.78
@@ -3329,18 +2903,12 @@
     "then": "The long display would draw crowds.",
     "now": "The lively figures are charming."
    },
-   "lasting_impact": {
-    "then": "It was kept mainly as a local hanging.",
-    "now": "It is a primary image of 1066."
-   },
+   "lasting_impact": "It is a primary public image of 1066.",
    "aesthetic": {
     "then": "The colour and rhythm were pleasing.",
     "now": "The naive charm appeals."
    },
-   "skill": {
-    "then": "Seventy metres of needlework took teams.",
-    "now": "The effort is impressive."
-   },
+   "skill": "About seventy metres of embroidery show great effort.",
    "human_value": {
     "then": "It justified one side's conquest.",
     "now": "It is valuable history for many."
@@ -3384,18 +2952,12 @@
     "then": 0.65,
     "now": 0.15
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.6
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.82,
     "now": 0.66
    },
-   "skill": {
-    "then": 0.8,
-    "now": 0.62
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.55,
     "now": 0.52
@@ -3422,18 +2984,12 @@
     "then": "Courtiers would savour the colour.",
     "now": "The faded surface gives a muted start."
    },
-   "lasting_impact": {
-    "then": "It set a long tradition of Genji pictures.",
-    "now": "It is a national treasure of Japan."
-   },
+   "lasting_impact": "It set a long tradition of Genji pictures.",
    "aesthetic": {
     "then": "The colour was refined.",
     "now": "The subtle beauty persists."
    },
-   "skill": {
-    "then": "The layered pigments were careful.",
-    "now": "The craft is visible with study."
-   },
+   "skill": "The layered pigments and fine detail are careful work.",
    "human_value": {
     "then": "It served a courtly literary culture.",
     "now": "Its value is strongest within Japan."
@@ -3477,18 +3033,12 @@
     "then": 0.76,
     "now": 0.44
    },
-   "lasting_impact": {
-    "then": 0.3,
-    "now": 0.35
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.82,
     "now": 0.72
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.86
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.5,
     "now": 0.55
@@ -3515,18 +3065,12 @@
     "then": "The many figures would enchant pilgrims.",
     "now": "The carved smile and jewels attract."
    },
-   "lasting_impact": {
-    "then": "The court moved away in later centuries.",
-    "now": "It remains part of Cambodian identity."
-   },
+   "lasting_impact": "It remains part of Cambodian identity.",
    "aesthetic": {
     "then": "The ornament was lovely.",
     "now": "The carving is still graceful."
    },
-   "skill": {
-    "then": "The repeated detail showed great craft.",
-    "now": "The fine work in sandstone impresses."
-   },
+   "skill": "The repeated fine carving in sandstone shows great labour.",
    "human_value": {
     "then": "It served a sacred kingship.",
     "now": "It has high national and heritage value."
@@ -3570,18 +3114,12 @@
     "then": 0.6,
     "now": 0.56
    },
-   "lasting_impact": {
-    "then": 0.45,
-    "now": 0.65
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.7,
     "now": 0.65
    },
-   "skill": {
-    "then": 0.75,
-    "now": 0.58
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.75,
     "now": 0.76
@@ -3608,18 +3146,12 @@
     "then": "The leaping frogs would amuse.",
     "now": "The humour charms quickly."
    },
-   "lasting_impact": {
-    "then": "Copies kept the idea alive.",
-    "now": "It is a beloved national treasure."
-   },
+   "lasting_impact": "It is a treasure often linked to the roots of manga.",
    "aesthetic": {
     "then": "The line was lively.",
     "now": "The free line remains attractive."
    },
-   "skill": {
-    "then": "Effortless drawing showed skill.",
-    "now": "The ease hides real mastery."
-   },
+   "skill": "The free, sure line hides real mastery.",
    "human_value": {
     "then": "Laughter at human folly had value.",
     "now": "Comedy about people is universal."
@@ -3663,18 +3195,12 @@
     "then": 0.2,
     "now": 0.0
    },
-   "lasting_impact": {
-    "then": 0.1,
-    "now": 0.55
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.55,
     "now": 0.4
    },
-   "skill": {
-    "then": 0.7,
-    "now": 0.62
-   },
+   "skill": 0.6,
    "human_value": {
     "then": 0.2,
     "now": 0.42
@@ -3701,18 +3227,12 @@
     "then": "Its users saw a working tool.",
     "now": "The page looks like dense tables."
    },
-   "lasting_impact": {
-    "then": "Conquest broke the tradition.",
-    "now": "It was key to deciphering Maya writing."
-   },
+   "lasting_impact": "It was vital to the reading of Maya writing.",
    "aesthetic": {
     "then": "The layout was neat.",
     "now": "The figures and glyphs have graphic charm."
    },
-   "skill": {
-    "then": "Scribal precision was high.",
-    "now": "The exact work earns respect."
-   },
+   "skill": "The exact columns of glyphs and figures show scribal training.",
    "human_value": {
     "then": "It guided ritual timing.",
     "now": "It is a rare surviving record of Maya science."
@@ -3756,18 +3276,12 @@
     "then": 0.44,
     "now": 0.16
    },
-   "lasting_impact": {
-    "then": 0.25,
-    "now": 0.4
-   },
+   "lasting_impact": 0.25,
    "aesthetic": {
     "then": 0.68,
     "now": 0.55
    },
-   "skill": {
-    "then": 0.72,
-    "now": 0.5
-   },
+   "skill": 0.55,
    "human_value": {
     "then": 0.6,
     "now": 0.55
@@ -3794,18 +3308,12 @@
     "then": "Readers would enjoy the lively figures.",
     "now": "The bright scene is mildly appealing."
    },
-   "lasting_impact": {
-    "then": "The Baghdad school soon declined.",
-    "now": "It is a key image of medieval Arab painting."
-   },
+   "lasting_impact": "It informs views of medieval Arab life, mostly among specialists.",
    "aesthetic": {
     "then": "The colour was cheerful.",
     "now": "The pattern and colour please."
    },
-   "skill": {
-    "then": "It showed able draughtsmanship.",
-    "now": "The skill is modest by modern standards."
-   },
+   "skill": "The drawing is able and lively.",
    "human_value": {
     "then": "It recorded and entertained.",
     "now": "It offers a valued view of daily life."
@@ -3849,18 +3357,12 @@
     "then": 0.92,
     "now": 0.64
    },
-   "lasting_impact": {
-    "then": 0.97,
-    "now": 0.95
-   },
+   "lasting_impact": 0.95,
    "aesthetic": {
     "then": 0.9,
     "now": 0.84
    },
-   "skill": {
-    "then": 0.9,
-    "now": 0.8
-   },
+   "skill": 0.8,
    "human_value": {
     "then": 0.75,
     "now": 0.78
@@ -3887,18 +3389,12 @@
     "then": "Viewers saw real sorrow in paint.",
     "now": "The emotion reaches viewers quickly."
    },
-   "lasting_impact": {
-    "then": "It laid ground for the Renaissance.",
-    "now": "It remains a foundation of Western art."
-   },
+   "lasting_impact": "It is a foundation of Western painting.",
    "aesthetic": {
     "then": "The blue and balance were beautiful.",
     "now": "The composition is deeply satisfying."
    },
-   "skill": {
-    "then": "Its naturalism astonished contemporaries.",
-    "now": "The skill is high for its time."
-   },
+   "skill": "The weight and feeling of the figures show a new command.",
    "human_value": {
     "then": "It served devotion with human truth.",
     "now": "The grief transcends its faith."
@@ -3942,18 +3438,12 @@
     "then": 0.88,
     "now": 0.36
    },
-   "lasting_impact": {
-    "then": 0.7,
-    "now": 0.5
-   },
+   "lasting_impact": 0.5,
    "aesthetic": {
     "then": 0.92,
     "now": 0.7
    },
-   "skill": {
-    "then": 0.93,
-    "now": 0.82
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.4,
     "now": 0.42
@@ -3980,18 +3470,12 @@
     "then": "Gold and size would thrill the city.",
     "now": "The gold impresses, then repeats."
    },
-   "lasting_impact": {
-    "then": "It guided Sienese art for decades.",
-    "now": "It is a landmark, later cut apart."
-   },
+   "lasting_impact": "It guided Sienese art and remains a landmark.",
    "aesthetic": {
     "then": "The colour and gold were sumptuous.",
     "now": "The colour remains rich."
    },
-   "skill": {
-    "then": "The delicate work was superb.",
-    "now": "The craft is admirable."
-   },
+   "skill": "The huge panel has rich and delicate work.",
    "human_value": {
     "then": "It served civic and religious devotion.",
     "now": "Its value is closely tied to faith."
@@ -4035,18 +3519,12 @@
     "then": 0.15,
     "now": -0.15
    },
-   "lasting_impact": {
-    "then": 0.55,
-    "now": 0.3
-   },
+   "lasting_impact": 0.35,
    "aesthetic": {
     "then": 0.65,
     "now": 0.4
    },
-   "skill": {
-    "then": 0.68,
-    "now": 0.4
-   },
+   "skill": 0.45,
    "human_value": {
     "then": 0.45,
     "now": 0.35
@@ -4073,18 +3551,12 @@
     "then": "Its austerity would please only some.",
     "now": "Many viewers see a plain sketch of trees."
    },
-   "lasting_impact": {
-    "then": "Later painters emulated Ni Zan.",
-    "now": "It matters within the literati tradition."
-   },
+   "lasting_impact": "It matters within the literati tradition.",
    "aesthetic": {
     "then": "The restraint had refined beauty.",
     "now": "The calm space has modest appeal."
    },
-   "skill": {
-    "then": "Dry brush control was admired.",
-    "now": "The skill is hidden from casual viewers."
-   },
+   "skill": "The dry brush control is real but hard to see.",
    "human_value": {
     "then": "It spoke to a learned group.",
     "now": "Its value is mostly cultural."
@@ -4128,18 +3600,12 @@
     "then": 0.64,
     "now": 0.44
    },
-   "lasting_impact": {
-    "then": 0.8,
-    "now": 0.7
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.85,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.8,
-    "now": 0.66
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.5,
     "now": 0.58
@@ -4166,18 +3632,12 @@
     "then": "The serenity would move monks.",
     "now": "The gentle colour draws the eye."
    },
-   "lasting_impact": {
-    "then": "A church council held it up as a model.",
-    "now": "It is a symbol of Russian spiritual art."
-   },
+   "lasting_impact": "It became a model for Russian icons.",
    "aesthetic": {
     "then": "The colour was exquisite.",
     "now": "The soft colour is still lovely."
    },
-   "skill": {
-    "then": "The graceful line showed mastery.",
-    "now": "The restraint hides much of the skill."
-   },
+   "skill": "The graceful line and soft colour show mastery.",
    "human_value": {
     "then": "It served Orthodox devotion.",
     "now": "Its peace appeals beyond that faith."
@@ -4221,18 +3681,12 @@
     "then": 0.84,
     "now": 0.64
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.7
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.93,
     "now": 0.84
    },
-   "skill": {
-    "then": 0.94,
-    "now": 0.88
-   },
+   "skill": 0.9,
    "human_value": {
     "then": 0.7,
     "now": 0.72
@@ -4259,18 +3713,12 @@
     "then": "The detail and blue would delight.",
     "now": "The snowy detail pleases at once."
    },
-   "lasting_impact": {
-    "then": "It passed unseen for centuries.",
-    "now": "It is a key step in landscape painting."
-   },
+   "lasting_impact": "It shapes the image of the Middle Ages and early landscape.",
    "aesthetic": {
     "then": "The beauty was exceptional.",
     "now": "The colour is still superb."
    },
-   "skill": {
-    "then": "Miniature precision was extraordinary.",
-    "now": "The tiny detail amazes."
-   },
+   "skill": "The tiny detail is extraordinary.",
    "human_value": {
     "then": "It served a rich patron.",
     "now": "Its picture of the seasons speaks to many."
@@ -4314,18 +3762,12 @@
     "then": 0.92,
     "now": 0.76
    },
-   "lasting_impact": {
-    "then": 0.85,
-    "now": 0.9
-   },
+   "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.9,
     "now": 0.82
    },
-   "skill": {
-    "then": 0.98,
-    "now": 0.96
-   },
+   "skill": 0.97,
    "human_value": {
     "then": 0.75,
     "now": 0.8
@@ -4352,18 +3794,12 @@
     "then": "The illusion would astonish.",
     "now": "The detail holds viewers quickly."
    },
-   "lasting_impact": {
-    "then": "Its method spread across Europe.",
-    "now": "It is a cornerstone of oil painting."
-   },
+   "lasting_impact": "It is a cornerstone of oil painting.",
    "aesthetic": {
     "then": "The light and texture were superb.",
     "now": "The surface remains beautiful."
    },
-   "skill": {
-    "then": "The finish seemed beyond human hands.",
-    "now": "The precision is still astounding."
-   },
+   "skill": "The light, texture and mirror detail are still astounding.",
    "human_value": {
     "then": "It recorded two people for their circle.",
     "now": "It gives all viewers an intimate past world."
@@ -4407,18 +3843,12 @@
     "then": 0.6,
     "now": 0.05
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.2
-   },
+   "lasting_impact": 0.2,
    "aesthetic": {
     "then": 0.8,
     "now": 0.58
    },
-   "skill": {
-    "then": 0.86,
-    "now": 0.7
-   },
+   "skill": 0.8,
    "human_value": {
     "then": 0.55,
     "now": 0.42
@@ -4445,18 +3875,12 @@
     "then": "The prince's circle would marvel.",
     "now": "The long dim scroll is slow to engage."
    },
-   "lasting_impact": {
-    "then": "Political purges narrowed its reach.",
-    "now": "It is a rare early Joseon masterwork."
-   },
+   "lasting_impact": "It is a rare early Joseon work with limited wider effect.",
    "aesthetic": {
     "then": "The mountains were elegant.",
     "now": "The landscape is refined."
    },
-   "skill": {
-    "then": "The painter worked with remarkable control.",
-    "now": "The detail is good on close view."
-   },
+   "skill": "The long landscape shows remarkable brush control.",
    "human_value": {
     "then": "It served courtly ideals.",
     "now": "The wish for a paradise is widely shared."
@@ -4500,18 +3924,12 @@
     "then": 0.84,
     "now": 0.86
    },
-   "lasting_impact": {
-    "then": 0.45,
-    "now": 0.9
-   },
+   "lasting_impact": 0.8,
    "aesthetic": {
     "then": 0.94,
     "now": 0.97
    },
-   "skill": {
-    "then": 0.85,
-    "now": 0.82
-   },
+   "skill": 0.8,
    "human_value": {
     "then": 0.85,
     "now": 0.92
@@ -4538,18 +3956,12 @@
     "then": "The grace would enchant.",
     "now": "The figure and movement captivate."
    },
-   "lasting_impact": {
-    "then": "It faded from fame for some time.",
-    "now": "It now defines the Renaissance for many."
-   },
+   "lasting_impact": "It now defines the Renaissance for many people.",
    "aesthetic": {
     "then": "The line and elegance were exquisite.",
     "now": "The beauty remains a benchmark."
    },
-   "skill": {
-    "then": "It showed high skill, with odd anatomy.",
-    "now": "The finish is admired."
-   },
+   "skill": "The line and finish are very accomplished.",
    "human_value": {
     "then": "It served elite learning and pleasure.",
     "now": "It gives wide delight."
@@ -4593,18 +4005,12 @@
     "then": 0.36,
     "now": 0.04
    },
-   "lasting_impact": {
-    "then": 0.65,
-    "now": 0.55
-   },
+   "lasting_impact": 0.5,
    "aesthetic": {
     "then": 0.72,
     "now": 0.62
    },
-   "skill": {
-    "then": 0.8,
-    "now": 0.68
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.6,
     "now": 0.5
@@ -4631,18 +4037,12 @@
     "then": "The vigour would impress.",
     "now": "The small monochrome is restrained."
    },
-   "lasting_impact": {
-    "then": "His school carried the manner on.",
-    "now": "It remains a national treasure."
-   },
+   "lasting_impact": "It remains a national treasure that guided ink painters.",
    "aesthetic": {
     "then": "The composition was strong.",
     "now": "The austere beauty appeals to some."
    },
-   "skill": {
-    "then": "The brush control was masterly.",
-    "now": "The skill earns respect."
-   },
+   "skill": "The forceful brush shows mastery.",
    "human_value": {
     "then": "It refined a contemplative culture.",
     "now": "Its value is strongest for East Asian art."
@@ -4686,18 +4086,12 @@
     "then": 0.8,
     "now": 0.72
    },
-   "lasting_impact": {
-    "then": 0.2,
-    "now": 0.5
-   },
+   "lasting_impact": 0.4,
    "aesthetic": {
     "then": 0.92,
     "now": 0.86
    },
-   "skill": {
-    "then": 0.95,
-    "now": 0.9
-   },
+   "skill": 0.92,
    "human_value": {
     "then": 0.7,
     "now": 0.72
@@ -4724,18 +4118,12 @@
     "then": "The woven field would dazzle.",
     "now": "The white unicorn charms at once."
    },
-   "lasting_impact": {
-    "then": "Its fame lapsed for long periods.",
-    "now": "It is a lasting fantasy emblem."
-   },
+   "lasting_impact": "It is a lasting image in fantasy art.",
    "aesthetic": {
     "then": "The colour and flora were superb.",
     "now": "The design remains beautiful."
    },
-   "skill": {
-    "then": "The weaving was immensely costly and fine.",
-    "now": "The labour amazes."
-   },
+   "skill": "The weaving was costly, fine and slow.",
    "human_value": {
     "then": "It served aristocratic display.",
     "now": "Its wonder appeals to children and adults."
@@ -4779,18 +4167,12 @@
     "then": 0.84,
     "now": 0.7
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.65
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.82,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.88,
-    "now": 0.8
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.45,
     "now": 0.65
@@ -4817,18 +4199,12 @@
     "then": "The stone would inspire fear and awe.",
     "now": "The scale and pattern impress."
    },
-   "lasting_impact": {
-    "then": "It was hidden for over two centuries.",
-    "now": "It is a lasting symbol of identity."
-   },
+   "lasting_impact": "It is a lasting symbol of Mexican identity.",
    "aesthetic": {
     "then": "The order and ornament were fine.",
     "now": "The geometry is handsome."
    },
-   "skill": {
-    "then": "Carving the basalt disc was a great feat.",
-    "now": "The precision in hard stone earns awe."
-   },
+   "skill": "Its makers carved exact geometry into a huge basalt disc.",
    "human_value": {
     "then": "It served state religion.",
     "now": "It has strong value for Mexican heritage."
@@ -4872,18 +4248,12 @@
     "then": 0.84,
     "now": 0.64
    },
-   "lasting_impact": {
-    "then": 0.95,
-    "now": 0.99
-   },
+   "lasting_impact": 0.99,
    "aesthetic": {
     "then": 0.95,
     "now": 0.93
    },
-   "skill": {
-    "then": 0.96,
-    "now": 0.92
-   },
+   "skill": 0.9,
    "human_value": {
     "then": 0.85,
     "now": 0.97
@@ -4910,18 +4280,12 @@
     "then": "The lifelike face would astonish.",
     "now": "Crowds and size temper the first look."
    },
-   "lasting_impact": {
-    "then": "It changed portrait painting.",
-    "now": "No portrait has a stronger legacy."
-   },
+   "lasting_impact": "No portrait has a stronger legacy.",
    "aesthetic": {
     "then": "The softness was sublime.",
     "now": "The beauty remains, under dulled varnish."
    },
-   "skill": {
-    "then": "The blending seemed miraculous.",
-    "now": "The technique is still revered."
-   },
+   "skill": "The soft blending is still revered.",
    "human_value": {
     "then": "It was a private portrait of high art.",
     "now": "It is a shared cultural reference."
@@ -4965,18 +4329,12 @@
     "then": 0.8,
     "now": 0.2
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.6
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.9,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.98,
-    "now": 0.92
-   },
+   "skill": 0.95,
    "human_value": {
     "then": 0.75,
     "now": 0.6
@@ -5003,18 +4361,12 @@
     "then": "The finish amazed buyers.",
     "now": "A small print asks for close study."
    },
-   "lasting_impact": {
-    "then": "It raised the status of printmaking.",
-    "now": "It is a classic of engraving."
-   },
+   "lasting_impact": "It raised the status of printmaking and remains a classic.",
    "aesthetic": {
     "then": "The line and proportion were superb.",
     "now": "The beauty is cool and formal."
    },
-   "skill": {
-    "then": "No engraver had shown more control.",
-    "now": "The burin work is still astonishing."
-   },
+   "skill": "The engraved line and tone show outstanding control.",
    "human_value": {
     "then": "It offered art to many buyers.",
     "now": "It serves art history more than daily life."
@@ -5058,18 +4410,12 @@
     "then": 0.98,
     "now": 0.9
    },
-   "lasting_impact": {
-    "then": 0.97,
-    "now": 0.97
-   },
+   "lasting_impact": 0.97,
    "aesthetic": {
     "then": 0.96,
     "now": 0.96
    },
-   "skill": {
-    "then": 0.98,
-    "now": 0.97
-   },
+   "skill": 0.98,
    "human_value": {
     "then": 0.92,
     "now": 0.97
@@ -5096,18 +4442,12 @@
     "then": "The nude power overhead astonished.",
     "now": "The fingers catch the eye at once."
    },
-   "lasting_impact": {
-    "then": "It set a standard for generations.",
-    "now": "It is a permanent human symbol."
-   },
+   "lasting_impact": "It is a permanent human symbol.",
    "aesthetic": {
     "then": "The bodies were magnificent.",
     "now": "The beauty is undiminished."
    },
-   "skill": {
-    "then": "Painting a vast ceiling was heroic.",
-    "now": "The feat still inspires awe."
-   },
+   "skill": "The vast ceiling work still inspires awe.",
    "human_value": {
     "then": "It served the church with universal force.",
     "now": "It speaks to believers and others."
@@ -5151,18 +4491,12 @@
     "then": 0.9,
     "now": 0.76
    },
-   "lasting_impact": {
-    "then": 0.92,
-    "now": 0.88
-   },
+   "lasting_impact": 0.9,
    "aesthetic": {
     "then": 0.95,
     "now": 0.92
    },
-   "skill": {
-    "then": 0.97,
-    "now": 0.95
-   },
+   "skill": 0.95,
    "human_value": {
     "then": 0.82,
     "now": 0.88
@@ -5189,18 +4523,12 @@
     "then": "The space would amaze.",
     "now": "The order impresses immediately."
    },
-   "lasting_impact": {
-    "then": "Academies followed it for centuries.",
-    "now": "It is a pillar of the classical tradition."
-   },
+   "lasting_impact": "It is a pillar of the classical tradition.",
    "aesthetic": {
     "then": "The harmony was superb.",
     "now": "The balance remains beautiful."
    },
-   "skill": {
-    "then": "The perspective and figures were masterly.",
-    "now": "The command is still admired."
-   },
+   "skill": "The perspective and many figures show great command.",
    "human_value": {
     "then": "It honoured learning.",
     "now": "It celebrates reason for everyone."
@@ -5244,18 +4572,12 @@
     "then": 0.8,
     "now": 0.6
    },
-   "lasting_impact": {
-    "then": 0.2,
-    "now": 0.75
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.94,
     "now": 0.86
    },
-   "skill": {
-    "then": 0.98,
-    "now": 0.96
-   },
+   "skill": 0.98,
    "human_value": {
     "then": 0.5,
     "now": 0.5
@@ -5282,18 +4604,12 @@
     "then": "The colour would astonish the Shah.",
     "now": "The detail rewards, but overwhelms at first."
    },
-   "lasting_impact": {
-    "then": "It guided few artists beyond the court.",
-    "now": "It remains a summit of Persian painting."
-   },
+   "lasting_impact": "It is a summit of Persian painting with limited reach beyond it.",
    "aesthetic": {
     "then": "The beauty was extraordinary.",
     "now": "The colour is still superb."
    },
-   "skill": {
-    "then": "The brushwork seemed beyond belief.",
-    "now": "The fineness is astounding."
-   },
+   "skill": "The fineness of the brushwork is astounding.",
    "human_value": {
     "then": "It served royal legitimacy.",
     "now": "Its value is high within Persian culture."
@@ -5337,18 +4653,12 @@
     "then": 0.64,
     "now": 0.5
    },
-   "lasting_impact": {
-    "then": 0.45,
-    "now": 0.55
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.75,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.9,
-    "now": 0.84
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.35,
     "now": 0.58
@@ -5375,18 +4685,12 @@
     "then": "The gleaming brass would impress.",
     "now": "The bold figure strikes viewers."
    },
-   "lasting_impact": {
-    "then": "It served the court for generations.",
-    "now": "It is a symbol of African achievement."
-   },
+   "lasting_impact": "It is a symbol of African achievement and of restitution debate.",
    "aesthetic": {
     "then": "The casting and texture were fine.",
     "now": "The relief is handsome."
    },
-   "skill": {
-    "then": "Lost-wax casting demanded great expertise.",
-    "now": "The metalwork remains impressive."
-   },
+   "skill": "The lost-wax casting shows great expertise.",
    "human_value": {
     "then": "It chiefly recorded one court.",
     "now": "It carries great value for Nigeria and beyond."
@@ -5430,18 +4734,12 @@
     "then": 0.76,
     "now": 0.84
    },
-   "lasting_impact": {
-    "then": 0.7,
-    "now": 0.75
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.9,
     "now": 0.9
    },
-   "skill": {
-    "then": 0.9,
-    "now": 0.86
-   },
+   "skill": 0.88,
    "human_value": {
     "then": 0.85,
     "now": 0.88
@@ -5468,18 +4766,12 @@
     "then": "The cold would seem real.",
     "now": "The depth and snow draw viewers in."
    },
-   "lasting_impact": {
-    "then": "It shaped the winter genre.",
-    "now": "It is a defining image of winter."
-   },
+   "lasting_impact": "It shaped and still defines the winter scene.",
    "aesthetic": {
     "then": "The design was superb.",
     "now": "The beauty holds."
    },
-   "skill": {
-    "then": "The vast detail showed mastery.",
-    "now": "The control is admired."
-   },
+   "skill": "The vast and ordered detail shows mastery.",
    "human_value": {
     "then": "It honoured common life.",
     "now": "Anyone can feel the season."
@@ -5523,18 +4815,12 @@
     "then": 0.64,
     "now": 0.24
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.3
-   },
+   "lasting_impact": 0.2,
    "aesthetic": {
     "then": 0.8,
     "now": 0.62
    },
-   "skill": {
-    "then": 0.88,
-    "now": 0.78
-   },
+   "skill": 0.8,
    "human_value": {
     "then": 0.45,
     "now": 0.4
@@ -5561,18 +4847,12 @@
     "then": "The action would thrill the court.",
     "now": "The bright turmoil interests for a moment."
    },
-   "lasting_impact": {
-    "then": "Its reach stayed within the court.",
-    "now": "It documents Mughal painting and history."
-   },
+   "lasting_impact": "It serves mainly as a record of Mughal painting.",
    "aesthetic": {
     "then": "The colour was vivid.",
     "now": "The colour remains attractive."
    },
-   "skill": {
-    "then": "Two masters combined fine skill.",
-    "now": "The detail is very fine."
-   },
+   "skill": "The very fine detail shows two skilled painters.",
    "human_value": {
     "then": "It served royal biography.",
     "now": "Its value is mainly historical."
@@ -5616,18 +4896,12 @@
     "then": 0.92,
     "now": 0.72
    },
-   "lasting_impact": {
-    "then": 0.9,
-    "now": 0.85
-   },
+   "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.86,
     "now": 0.82
    },
-   "skill": {
-    "then": 0.92,
-    "now": 0.88
-   },
+   "skill": 0.9,
    "human_value": {
     "then": 0.65,
     "now": 0.7
@@ -5654,18 +4928,12 @@
     "then": "The realism and shadow shocked.",
     "now": "The light beam grabs attention."
    },
-   "lasting_impact": {
-    "then": "It launched a movement.",
-    "now": "It remains a model of dramatic painting."
-   },
+   "lasting_impact": "It launched a way of dramatic painting that still works.",
    "aesthetic": {
     "then": "The contrast was thrilling.",
     "now": "The beauty is stark and strong."
    },
-   "skill": {
-    "then": "The realism showed great command.",
-    "now": "The handling is highly admired."
-   },
+   "skill": "The realism and light show great command.",
    "human_value": {
     "then": "It brought faith into daily life.",
     "now": "Its theme of change reaches many."
@@ -5709,18 +4977,12 @@
     "then": 0.84,
     "now": 0.88
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.65
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.75,
     "now": 0.7
    },
-   "skill": {
-    "then": 0.9,
-    "now": 0.88
-   },
+   "skill": 0.88,
    "human_value": {
     "then": 0.6,
     "now": 0.68
@@ -5747,18 +5009,12 @@
     "then": "The blood and force would shock.",
     "now": "The violence hits immediately."
    },
-   "lasting_impact": {
-    "then": "Her fame faded after her death.",
-    "now": "It is central to the reassessment of women artists."
-   },
+   "lasting_impact": "It is central to the new view of women artists.",
    "aesthetic": {
     "then": "The colour and light were rich.",
     "now": "The beauty is grim."
    },
-   "skill": {
-    "then": "The anatomy and weight were strong.",
-    "now": "The skill is plainly high."
-   },
+   "skill": "The anatomy, weight and light are strong.",
    "human_value": {
     "then": "It retold a sacred story with force.",
     "now": "Its theme of resistance matters to many."
@@ -5802,18 +5058,12 @@
     "then": 0.76,
     "now": 0.7
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.88
-   },
+   "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.85,
     "now": 0.86
    },
-   "skill": {
-    "then": 0.94,
-    "now": 0.93
-   },
+   "skill": 0.93,
    "human_value": {
     "then": 0.7,
     "now": 0.85
@@ -5840,18 +5090,12 @@
     "then": "Its size and light would impress.",
     "now": "The scale is overwhelming."
    },
-   "lasting_impact": {
-    "then": "Its reputation grew steadily.",
-    "now": "It is a pillar of Dutch art."
-   },
+   "lasting_impact": "It is a pillar of Dutch art and national culture.",
    "aesthetic": {
     "then": "The light was splendid.",
     "now": "The glow remains compelling."
    },
-   "skill": {
-    "then": "The complex group showed mastery.",
-    "now": "The handling inspires awe."
-   },
+   "skill": "The large moving group is handled with mastery.",
    "human_value": {
     "then": "It honoured one civic company.",
     "now": "It is a shared cultural treasure."
@@ -5895,18 +5139,12 @@
     "then": 0.76,
     "now": 0.6
    },
-   "lasting_impact": {
-    "then": 0.9,
-    "now": 0.95
-   },
+   "lasting_impact": 0.92,
    "aesthetic": {
     "then": 0.9,
     "now": 0.88
    },
-   "skill": {
-    "then": 0.96,
-    "now": 0.95
-   },
+   "skill": 0.97,
    "human_value": {
     "then": 0.8,
     "now": 0.85
@@ -5933,18 +5171,12 @@
     "then": "The illusion would amaze the king.",
     "now": "The effect is strong, then deepens."
    },
-   "lasting_impact": {
-    "then": "It shaped later thought on painting.",
-    "now": "It is a permanent reference for artists."
-   },
+   "lasting_impact": "It is a permanent reference for artists and thinkers.",
    "aesthetic": {
     "then": "The light and air were superb.",
     "now": "The beauty is subtle and great."
    },
-   "skill": {
-    "then": "The free brush created exact illusion.",
-    "now": "Painters still marvel at it."
-   },
+   "skill": "The free brush creates an exact illusion that painters still study.",
    "human_value": {
     "then": "It served the royal household.",
     "now": "It asks what seeing is."
@@ -5988,18 +5220,12 @@
     "then": 0.4,
     "now": 0.84
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.75
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.88,
     "now": 0.96
    },
-   "skill": {
-    "then": 0.88,
-    "now": 0.87
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.8,
     "now": 0.94
@@ -6026,18 +5252,12 @@
     "then": "The glance would charm a buyer.",
     "now": "The eyes and pearl captivate."
    },
-   "lasting_impact": {
-    "then": "It was later sold for almost nothing.",
-    "now": "It is now a lasting icon."
-   },
+   "lasting_impact": "It is now a popular icon after long neglect.",
    "aesthetic": {
     "then": "The light was exquisite.",
     "now": "The beauty is exceptional."
    },
-   "skill": {
-    "then": "The soft modelling was expert.",
-    "now": "The economy of touch is admired."
-   },
+   "skill": "The soft modelling and economy of touch are expert.",
    "human_value": {
     "then": "It was a modest private picture.",
     "now": "It gives simple, wide pleasure."
@@ -6081,18 +5301,12 @@
     "then": 0.7,
     "now": 0.56
    },
-   "lasting_impact": {
-    "then": 0.6,
-    "now": 0.65
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.92,
     "now": 0.86
    },
-   "skill": {
-    "then": 0.82,
-    "now": 0.68
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.75,
     "now": 0.7
@@ -6119,18 +5333,12 @@
     "then": "The gold and river would dazzle.",
     "now": "The bold shapes attract quickly."
    },
-   "lasting_impact": {
-    "then": "The Rinpa school revived it.",
-    "now": "It is a national treasure and design source."
-   },
+   "lasting_impact": "It is a treasure and a design source in Japan.",
    "aesthetic": {
     "then": "The beauty was superb.",
     "now": "The elegance holds."
    },
-   "skill": {
-    "then": "The puddled ink technique was expert.",
-    "now": "The craft is refined but understated."
-   },
+   "skill": "The stylised design and puddled ink need expert control.",
    "human_value": {
     "then": "It gave courtly delight.",
     "now": "Its love of seasons appeals widely."
@@ -6174,18 +5382,12 @@
     "then": 0.44,
     "now": 0.2
    },
-   "lasting_impact": {
-    "then": 0.2,
-    "now": 0.35
-   },
+   "lasting_impact": 0.3,
    "aesthetic": {
     "then": 0.76,
     "now": 0.66
    },
-   "skill": {
-    "then": 0.72,
-    "now": 0.55
-   },
+   "skill": 0.6,
    "human_value": {
     "then": 0.4,
     "now": 0.4
@@ -6212,18 +5414,12 @@
     "then": "The elongated eye would enchant.",
     "now": "The profile is striking to some."
    },
-   "lasting_impact": {
-    "then": "Its school was brief.",
-    "now": "It is an emblem of Rajput painting."
-   },
+   "lasting_impact": "It is an emblem of Rajput painting.",
    "aesthetic": {
     "then": "The line was graceful.",
     "now": "The profile and ornament please."
    },
-   "skill": {
-    "then": "The fine jewellery detail was skilled.",
-    "now": "The delicacy is respectable."
-   },
+   "skill": "The fine jewellery and line are skilled.",
    "human_value": {
     "then": "It served court devotion.",
     "now": "Its value is mainly regional."
@@ -6267,18 +5463,12 @@
     "then": 0.64,
     "now": 0.6
    },
-   "lasting_impact": {
-    "then": 0.15,
-    "now": 0.45
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.85,
     "now": 0.82
    },
-   "skill": {
-    "then": 0.85,
-    "now": 0.82
-   },
+   "skill": 0.82,
    "human_value": {
     "then": 0.5,
     "now": 0.55
@@ -6305,18 +5495,12 @@
     "then": "The flying shoe would delight.",
     "now": "The pink and motion charm."
    },
-   "lasting_impact": {
-    "then": "The Revolution turned taste away from it.",
-    "now": "It is the emblem of Rococo."
-   },
+   "lasting_impact": "It is the emblem of Rococo taste.",
    "aesthetic": {
     "then": "The colour was delicious.",
     "now": "The prettiness remains strong."
    },
-   "skill": {
-    "then": "The brush was dazzling.",
-    "now": "The handling is admired."
-   },
+   "skill": "The light and rapid brushwork is dazzling.",
    "human_value": {
     "then": "It served private pleasure.",
     "now": "Its value is light enjoyment."
@@ -6360,18 +5544,12 @@
     "then": 0.86,
     "now": 0.7
    },
-   "lasting_impact": {
-    "then": 0.7,
-    "now": 0.75
-   },
+   "lasting_impact": 0.7,
    "aesthetic": {
     "then": 0.78,
     "now": 0.74
    },
-   "skill": {
-    "then": 0.86,
-    "now": 0.84
-   },
+   "skill": 0.82,
    "human_value": {
     "then": 0.7,
     "now": 0.68
@@ -6398,18 +5576,12 @@
     "then": "The bare body would move crowds.",
     "now": "The empty wall and body arrest."
    },
-   "lasting_impact": {
-    "then": "It was hidden after the fall of its cause.",
-    "now": "It remains central to art and politics."
-   },
+   "lasting_impact": "It remains central to art and politics.",
    "aesthetic": {
     "then": "The austerity was beautiful.",
     "now": "The cold beauty is strong."
    },
-   "skill": {
-    "then": "The finish was masterly.",
-    "now": "The control is admired."
-   },
+   "skill": "The smooth, controlled finish is masterly.",
    "human_value": {
     "then": "It glorified one faction.",
     "now": "It warns how images make martyrs."
@@ -6453,18 +5625,12 @@
     "then": 0.88,
     "now": 0.84
    },
-   "lasting_impact": {
-    "then": 0.85,
-    "now": 0.93
-   },
+   "lasting_impact": 0.9,
    "aesthetic": {
     "then": 0.72,
     "now": 0.7
    },
-   "skill": {
-    "then": 0.82,
-    "now": 0.76
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.92,
     "now": 0.93
@@ -6491,18 +5657,12 @@
     "then": "The raw terror would shock.",
     "now": "The white shirt and raised arms seize viewers."
    },
-   "lasting_impact": {
-    "then": "Its force spread once it was shown.",
-    "now": "It redefined war art."
-   },
+   "lasting_impact": "It redefined how art shows war.",
    "aesthetic": {
     "then": "The beauty was harsh.",
     "now": "The beauty is secondary to the force."
    },
-   "skill": {
-    "then": "The free paint was bold.",
-    "now": "The expressive handling is admired."
-   },
+   "skill": "The bold free paint is expert and expressive.",
    "human_value": {
     "then": "It honoured the ordinary dead.",
     "now": "It defends human life."
@@ -6546,18 +5706,12 @@
     "then": 0.5,
     "now": 0.72
    },
-   "lasting_impact": {
-    "then": 0.1,
-    "now": 0.75
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.78,
     "now": 0.86
    },
-   "skill": {
-    "then": 0.68,
-    "now": 0.7
-   },
+   "skill": 0.65,
    "human_value": {
     "then": 0.82,
     "now": 0.87
@@ -6584,18 +5738,12 @@
     "then": "A few would feel its mood.",
     "now": "The vista draws people in quickly."
    },
-   "lasting_impact": {
-    "then": "It was obscure for long.",
-    "now": "It now defines the Romantic self."
-   },
+   "lasting_impact": "It became a main image of Romanticism.",
    "aesthetic": {
     "then": "The haze was lovely.",
     "now": "The beauty is widely loved."
    },
-   "skill": {
-    "then": "The painting was careful.",
-    "now": "The skill is good, not dazzling."
-   },
+   "skill": "The painting is careful and good.",
    "human_value": {
     "then": "It expressed a private spirit.",
     "now": "Its wonder and doubt are universal."
@@ -6639,18 +5787,12 @@
     "then": 0.92,
     "now": 0.76
    },
-   "lasting_impact": {
-    "then": 0.8,
-    "now": 0.7
-   },
+   "lasting_impact": 0.7,
    "aesthetic": {
     "then": 0.82,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.94,
-    "now": 0.9
-   },
+   "skill": 0.92,
    "human_value": {
     "then": 0.75,
     "now": 0.75
@@ -6677,18 +5819,12 @@
     "then": "The corpses and size would stun.",
     "now": "The scale overwhelms."
    },
-   "lasting_impact": {
-    "then": "It shaped Delacroix and others.",
-    "now": "It is a landmark of the century."
-   },
+   "lasting_impact": "It is a landmark that shaped later French painting.",
    "aesthetic": {
     "then": "The drama had grim beauty.",
     "now": "The composition remains strong."
    },
-   "skill": {
-    "then": "The huge anatomy study was extraordinary.",
-    "now": "The ambition inspires awe."
-   },
+   "skill": "The huge scale and anatomy study are extraordinary.",
    "human_value": {
     "then": "It exposed official failure.",
     "now": "Its theme of abandonment endures."
@@ -6732,18 +5868,12 @@
     "then": 0.84,
     "now": 0.92
    },
-   "lasting_impact": {
-    "then": 0.85,
-    "now": 0.95
-   },
+   "lasting_impact": 0.95,
    "aesthetic": {
     "then": 0.92,
     "now": 0.96
    },
-   "skill": {
-    "then": 0.8,
-    "now": 0.74
-   },
+   "skill": 0.75,
    "human_value": {
     "then": 0.9,
     "now": 0.97
@@ -6770,18 +5900,12 @@
     "then": "The blue and curl would excite buyers.",
     "now": "It seizes the eye at once."
    },
-   "lasting_impact": {
-    "then": "Its fame spread to Europe within decades.",
-    "now": "It is a global symbol of Japan and the sea."
-   },
+   "lasting_impact": "It is a global symbol that still shapes design.",
    "aesthetic": {
     "then": "The design was superb.",
     "now": "The beauty is nearly universal."
    },
-   "skill": {
-    "then": "The design and carving were expert.",
-    "now": "The elegant craft is admired."
-   },
+   "skill": "The design and block carving are expert.",
    "human_value": {
     "then": "It gave art to ordinary buyers.",
     "now": "It speaks across cultures."
@@ -6825,18 +5949,12 @@
     "then": 0.8,
     "now": -0.2
    },
-   "lasting_impact": {
-    "then": 0.95,
-    "now": 0.9
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.3,
     "now": 0.18
    },
-   "skill": {
-    "then": 0.2,
-    "now": 0.1
-   },
+   "skill": 0.1,
    "human_value": {
     "then": 0.8,
     "now": 0.68
@@ -6863,18 +5981,12 @@
     "then": "The exact detail amazed Paris.",
     "now": "A grey rooftop view looks dull."
    },
-   "lasting_impact": {
-    "then": "Photography changed all visual art.",
-    "now": "It is a key historic image."
-   },
+   "lasting_impact": "It is a key early record of a medium that changed the world.",
    "aesthetic": {
     "then": "It was valued for detail, not beauty.",
     "now": "The image has little aesthetic pull."
    },
-   "skill": {
-    "then": "The wonder lay in chemistry more than hand.",
-    "now": "It shows little artistic skill."
-   },
+   "skill": "Chemistry made the image, with little visible craft.",
    "human_value": {
     "then": "It opened a new way to remember.",
     "now": "It is important evidence of a turning point."
@@ -6918,18 +6030,12 @@
     "then": 0.64,
     "now": 0.6
    },
-   "lasting_impact": {
-    "then": 0.65,
-    "now": 0.65
-   },
+   "lasting_impact": 0.6,
    "aesthetic": {
     "then": 0.86,
     "now": 0.84
    },
-   "skill": {
-    "then": 0.72,
-    "now": 0.65
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.75,
     "now": 0.74
@@ -6956,18 +6062,12 @@
     "then": "Buyers would enjoy the drama.",
     "now": "The slant of rain catches the eye."
    },
-   "lasting_impact": {
-    "then": "Europe soon took up its devices.",
-    "now": "It is a classic of the woodblock print."
-   },
+   "lasting_impact": "Van Gogh and later designers used it.",
    "aesthetic": {
     "then": "The design was lovely.",
     "now": "The beauty remains high."
    },
-   "skill": {
-    "then": "The fine printed lines were expert.",
-    "now": "The craft is respected."
-   },
+   "skill": "The fine printed rain lines are expert work.",
    "human_value": {
     "then": "It gave affordable delight.",
     "now": "It shares a common human moment."
@@ -7011,18 +6111,12 @@
     "then": 0.36,
     "now": 0.3
    },
-   "lasting_impact": {
-    "then": 0.6,
-    "now": 0.45
-   },
+   "lasting_impact": 0.5,
    "aesthetic": {
     "then": 0.72,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.8,
-    "now": 0.72
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.85,
     "now": 0.8
@@ -7049,18 +6143,12 @@
     "then": "Some saw dignity, others threat.",
     "now": "The muted tones give a calm start."
    },
-   "lasting_impact": {
-    "then": "It helped make labour a great subject.",
-    "now": "It is a standard image of rural toil."
-   },
+   "lasting_impact": "It helped make rural labour a great subject.",
    "aesthetic": {
     "then": "The golden light was fine.",
     "now": "The quiet beauty persists."
    },
-   "skill": {
-    "then": "The solid figures showed command.",
-    "now": "The skill is sound and sober."
-   },
+   "skill": "The solid figures show sound command.",
    "human_value": {
     "then": "It honoured the poorest.",
     "now": "Its respect for work is widely valued."
@@ -7104,18 +6192,12 @@
     "then": -0.5,
     "now": 0.4
    },
-   "lasting_impact": {
-    "then": 0.92,
-    "now": 0.88
-   },
+   "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.55,
     "now": 0.52
    },
-   "skill": {
-    "then": 0.6,
-    "now": 0.58
-   },
+   "skill": 0.6,
    "human_value": {
     "then": 0.6,
     "now": 0.58
@@ -7142,18 +6224,12 @@
     "then": "Crowds mocked it and were offended.",
     "now": "The direct gaze holds attention."
    },
-   "lasting_impact": {
-    "then": "It helped start modernism.",
-    "now": "It is a turning point in art."
-   },
+   "lasting_impact": "It was a turning point toward modern art.",
    "aesthetic": {
     "then": "Critics found it ugly.",
     "now": "The flat style has moderate appeal."
    },
-   "skill": {
-    "then": "Many thought the handling crude.",
-    "now": "The skill is less obvious than the nerve."
-   },
+   "skill": "The bold flat handling is skilled but not showy.",
    "human_value": {
     "then": "It exposed social hypocrisy.",
     "now": "It matters mainly to art and social history."
@@ -7197,18 +6273,12 @@
     "then": -0.3,
     "now": 0.2
    },
-   "lasting_impact": {
-    "then": 0.93,
-    "now": 0.9
-   },
+   "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.5,
     "now": 0.62
    },
-   "skill": {
-    "then": 0.35,
-    "now": 0.3
-   },
+   "skill": 0.3,
    "human_value": {
     "then": 0.65,
     "now": 0.72
@@ -7235,18 +6305,12 @@
     "then": "Many saw a careless daub.",
     "now": "The orange sun gives a gentle pull."
    },
-   "lasting_impact": {
-    "then": "The movement changed painting.",
-    "now": "It is a lasting marker of modern art."
-   },
+   "lasting_impact": "It named a movement that changed painting.",
    "aesthetic": {
     "then": "It was not seen as beautiful.",
     "now": "Its mood pleases many now."
    },
-   "skill": {
-    "then": "Critics saw little skill.",
-    "now": "The skill looks slight to many."
-   },
+   "skill": "The quick sketch shows little visible effort.",
    "human_value": {
     "then": "It offered a new way of seeing.",
     "now": "It shares the joy of morning light."
@@ -7290,18 +6354,12 @@
     "then": 0.76,
     "now": 0.6
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.72
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.78,
     "now": 0.8
    },
-   "skill": {
-    "then": 0.85,
-    "now": 0.86
-   },
+   "skill": 0.85,
    "human_value": {
     "then": 0.65,
     "now": 0.76
@@ -7328,18 +6386,12 @@
     "then": "The method puzzled and intrigued.",
     "now": "The size and dots attract."
    },
-   "lasting_impact": {
-    "then": "It fed later colour theory.",
-    "now": "It is a modern classic."
-   },
+   "lasting_impact": "It is a modern classic that fed later colour theory.",
    "aesthetic": {
     "then": "Some found it stiff.",
     "now": "The calm order pleases."
    },
-   "skill": {
-    "then": "The laborious system impressed.",
-    "now": "The patient dotting inspires awe."
-   },
+   "skill": "The patient dots show long and ordered effort.",
    "human_value": {
     "then": "It studied city life.",
     "now": "It gives a shared image of leisure."
@@ -7383,18 +6435,12 @@
     "then": 0.5,
     "now": 0.94
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.92
-   },
+   "lasting_impact": 0.9,
    "aesthetic": {
     "then": 0.82,
     "now": 0.98
    },
-   "skill": {
-    "then": 0.62,
-    "now": 0.7
-   },
+   "skill": 0.65,
    "human_value": {
     "then": 0.8,
     "now": 0.98
@@ -7421,18 +6467,12 @@
     "then": "Its few viewers were unsure.",
     "now": "The swirls captivate immediately."
    },
-   "lasting_impact": {
-    "then": "Its legacy came after his death.",
-    "now": "It is a lasting symbol of artistic vision."
-   },
+   "lasting_impact": "It is a lasting symbol of artistic vision.",
    "aesthetic": {
     "then": "It was strong but little judged.",
     "now": "Its beauty is widely adored."
    },
-   "skill": {
-    "then": "The handling looked crude to many.",
-    "now": "The brushwork is admired more than the draughtsmanship."
-   },
+   "skill": "The vigorous brushwork is expert, and the drawing is loose.",
    "human_value": {
     "then": "It was nearly private then.",
     "now": "It comforts and moves millions."
@@ -7476,18 +6516,12 @@
     "then": 0.8,
     "now": 0.44
    },
-   "lasting_impact": {
-    "then": 0.65,
-    "now": 0.55
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.75,
     "now": 0.7
    },
-   "skill": {
-    "then": 0.62,
-    "now": 0.45
-   },
+   "skill": 0.5,
    "human_value": {
     "then": 0.55,
     "now": 0.52
@@ -7514,18 +6548,12 @@
     "then": "Passers-by would stop.",
     "now": "The colour and lettering catch the eye."
    },
-   "lasting_impact": {
-    "then": "Poster art grew from it.",
-    "now": "It is a symbol of its era."
-   },
+   "lasting_impact": "It helped make the poster an art form.",
    "aesthetic": {
     "then": "The design was stylish.",
     "now": "The style remains attractive."
    },
-   "skill": {
-    "then": "The economy of drawing was clever.",
-    "now": "The craft is modest but assured."
-   },
+   "skill": "The economy of line and colour is assured.",
    "human_value": {
     "then": "It was advertising for a night club.",
     "now": "Its value is cultural and pleasant."
@@ -7569,18 +6597,12 @@
     "then": 0.84,
     "now": 0.88
    },
-   "lasting_impact": {
-    "then": 0.85,
-    "now": 0.9
-   },
+   "lasting_impact": 0.88,
    "aesthetic": {
     "then": 0.45,
     "now": 0.6
    },
-   "skill": {
-    "then": 0.4,
-    "now": 0.35
-   },
+   "skill": 0.35,
    "human_value": {
     "then": 0.85,
     "now": 0.95
@@ -7607,18 +6629,12 @@
     "then": "The raw image would disturb.",
     "now": "The face strikes at once."
    },
-   "lasting_impact": {
-    "then": "It opened inner life to painting.",
-    "now": "It is a permanent symbol of modern anxiety."
-   },
+   "lasting_impact": "It is a permanent symbol of modern anxiety.",
    "aesthetic": {
     "then": "Many found it ugly.",
     "now": "Its force matters more than beauty."
    },
-   "skill": {
-    "then": "The crude paint seemed unskilled.",
-    "now": "The skill looks simple."
-   },
+   "skill": "The crude handling shows little display of skill.",
    "human_value": {
     "then": "It gave shape to private fear.",
     "now": "It names a feeling all people know."
@@ -7662,18 +6678,12 @@
     "then": 0.5,
     "now": 0.36
    },
-   "lasting_impact": {
-    "then": 0.55,
-    "now": 0.55
-   },
+   "lasting_impact": 0.45,
    "aesthetic": {
     "then": 0.68,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.65,
-    "now": 0.55
-   },
+   "skill": 0.55,
    "human_value": {
     "then": 0.7,
     "now": 0.66
@@ -7700,18 +6710,12 @@
     "then": "The scale and strangeness intrigued.",
     "now": "The long composition takes time."
    },
-   "lasting_impact": {
-    "then": "It joined the sources of modernism.",
-    "now": "It remains a major statement."
-   },
+   "lasting_impact": "It remains a major but debated statement.",
    "aesthetic": {
     "then": "The colour was rich.",
     "now": "The colour is pleasing."
    },
-   "skill": {
-    "then": "The simplified drawing was deliberate.",
-    "now": "The skill is fair and unshowy."
-   },
+   "skill": "The large composition took work, with simple drawing.",
    "human_value": {
     "then": "It asked universal questions.",
     "now": "The questions concern everyone."
@@ -7755,18 +6759,12 @@
     "then": 0.36,
     "now": 0.32
    },
-   "lasting_impact": {
-    "then": 0.1,
-    "now": 0.45
-   },
+   "lasting_impact": 0.35,
    "aesthetic": {
     "then": 0.58,
     "now": 0.55
    },
-   "skill": {
-    "then": 0.75,
-    "now": 0.68
-   },
+   "skill": 0.65,
    "human_value": {
     "then": 0.55,
     "now": 0.6
@@ -7793,18 +6791,12 @@
     "then": "Viewers found it curious and vivid.",
     "now": "The bold shapes engage."
    },
-   "lasting_impact": {
-    "then": "It was preserved but little seen.",
-    "now": "It is a key work of African American art."
-   },
+   "lasting_impact": "It is a key work of African American art.",
    "aesthetic": {
     "then": "The colour and shapes were lively.",
     "now": "The folk design is attractive."
    },
-   "skill": {
-    "then": "The sewing and planning took skill.",
-    "now": "The handwork earns respect."
-   },
+   "skill": "The planned appliqué and sewing show real skill.",
    "human_value": {
     "then": "It held one woman's faith and memory.",
     "now": "It gives voice to a person born into slavery."
@@ -7848,18 +6840,12 @@
     "then": 0.8,
     "now": 0.84
    },
-   "lasting_impact": {
-    "then": 0.55,
-    "now": 0.65
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.95,
     "now": 0.94
    },
-   "skill": {
-    "then": 0.88,
-    "now": 0.8
-   },
+   "skill": 0.82,
    "human_value": {
     "then": 0.75,
     "now": 0.84
@@ -7886,18 +6872,12 @@
     "then": "The gold would dazzle.",
     "now": "The shimmer captivates."
    },
-   "lasting_impact": {
-    "then": "Its style soon fell from fashion.",
-    "now": "It is a lasting image of intimacy."
-   },
+   "lasting_impact": "It is a lasting image of intimacy.",
    "aesthetic": {
     "then": "The beauty was superb.",
     "now": "It is widely found beautiful."
    },
-   "skill": {
-    "then": "The gold work showed great craft.",
-    "now": "The craft is admired."
-   },
+   "skill": "The gold and pattern work show great craft.",
    "human_value": {
     "then": "It celebrated love.",
     "now": "It speaks to almost everyone."
@@ -7941,18 +6921,12 @@
     "then": 0.6,
     "now": 0.68
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.5
-   },
+   "lasting_impact": 0.4,
    "aesthetic": {
     "then": 0.78,
     "now": 0.8
    },
-   "skill": {
-    "then": 0.6,
-    "now": 0.48
-   },
+   "skill": 0.45,
    "human_value": {
     "then": 0.45,
     "now": 0.6
@@ -7979,18 +6953,12 @@
     "then": "The few viewers would be puzzled.",
     "now": "The radiant form attracts."
    },
-   "lasting_impact": {
-    "then": "It stayed hidden for decades by her wish.",
-    "now": "It now changes the history of abstraction."
-   },
+   "lasting_impact": "It is changing the history of abstract art.",
    "aesthetic": {
     "then": "The design was luminous.",
     "now": "The colour and symmetry are beautiful."
    },
-   "skill": {
-    "then": "The work was careful but simple.",
-    "now": "The skill is modest."
-   },
+   "skill": "The large design is careful and simple.",
    "human_value": {
     "then": "It was a private spiritual quest.",
     "now": "It inspires, chiefly those interested in art."
@@ -8034,18 +7002,12 @@
     "then": -0.2,
     "now": -0.2
    },
-   "lasting_impact": {
-    "then": 0.9,
-    "now": 0.88
-   },
+   "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.08,
     "now": 0.08
    },
-   "skill": {
-    "then": 0.05,
-    "now": 0.04
-   },
+   "skill": 0.04,
    "human_value": {
     "then": 0.4,
     "now": 0.4
@@ -8072,18 +7034,12 @@
     "then": "Many saw nothing or an insult.",
     "now": "Cracked black paint disappoints many."
    },
-   "lasting_impact": {
-    "then": "It changed what a painting could be.",
-    "now": "It is a landmark of modern art."
-   },
+   "lasting_impact": "It changed what a painting can be.",
    "aesthetic": {
     "then": "It refused conventional beauty.",
     "now": "It offers very little beauty."
    },
-   "skill": {
-    "then": "No special skill appears.",
-    "now": "Viewers feel they could paint it."
-   },
+   "skill": "A plain square shows almost no skill.",
    "human_value": {
     "then": "It mattered to a small circle.",
     "now": "Its value lies mainly in art theory."
@@ -8127,18 +7083,12 @@
     "then": 0.36,
     "now": 0.24
    },
-   "lasting_impact": {
-    "then": 0.55,
-    "now": 0.45
-   },
+   "lasting_impact": 0.4,
    "aesthetic": {
     "then": 0.68,
     "now": 0.68
    },
-   "skill": {
-    "then": 0.55,
-    "now": 0.45
-   },
+   "skill": 0.5,
    "human_value": {
     "then": 0.45,
     "now": 0.5
@@ -8165,18 +7115,12 @@
     "then": "It intrigued modern-minded viewers.",
     "now": "The lively shapes give mild pleasure."
    },
-   "lasting_impact": {
-    "then": "It joined the growth of abstraction.",
-    "now": "It is a standard abstract work."
-   },
+   "lasting_impact": "It is a standard work of abstraction.",
    "aesthetic": {
     "then": "The balance was elegant.",
     "now": "The colour and rhythm please."
    },
-   "skill": {
-    "then": "The composition was skilled.",
-    "now": "The skill is seen in design, not rendering."
-   },
+   "skill": "The composition is skilled, with little rendering.",
    "human_value": {
     "then": "It served an artistic theory.",
     "now": "Its general value is moderate."
@@ -8220,18 +7164,12 @@
     "then": 0.0,
     "now": 0.2
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.78
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.55,
     "now": 0.6
    },
-   "skill": {
-    "then": 0.25,
-    "now": 0.15
-   },
+   "skill": 0.25,
    "human_value": {
     "then": 0.45,
     "now": 0.52
@@ -8258,18 +7196,12 @@
     "then": "Many thought it too plain.",
     "now": "It reads as crisp, and simple to some."
    },
-   "lasting_impact": {
-    "then": "It fed modern design.",
-    "now": "It is a permanent design reference."
-   },
+   "lasting_impact": "It remains a reference for modern design.",
    "aesthetic": {
     "then": "The balance was refined.",
     "now": "The clean colour pleases many."
    },
-   "skill": {
-    "then": "Little manual skill showed.",
-    "now": "The precision is underrated."
-   },
+   "skill": "The exact balance is careful, with little manual display.",
    "human_value": {
     "then": "It offered order to a few.",
     "now": "Its value is mostly in design."
@@ -8313,18 +7245,12 @@
     "then": 0.44,
     "now": 0.5
    },
-   "lasting_impact": {
-    "then": 0.35,
-    "now": 0.6
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.45,
     "now": 0.45
    },
-   "skill": {
-    "then": 0.75,
-    "now": 0.7
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.75,
     "now": 0.72
@@ -8351,18 +7277,12 @@
     "then": "The faces provoked interest.",
     "now": "Familiarity dulls the first look."
    },
-   "lasting_impact": {
-    "then": "Regionalism soon faded.",
-    "now": "It is a fixed American symbol."
-   },
+   "lasting_impact": "It is a fixed American symbol, often parodied.",
    "aesthetic": {
     "then": "The finish was neat.",
     "now": "The beauty is plain."
    },
-   "skill": {
-    "then": "The careful detail was good.",
-    "now": "The skill is solid."
-   },
+   "skill": "The careful detail is solid work.",
    "human_value": {
     "then": "It reflected a national self-image.",
     "now": "It prompts talk of identity."
@@ -8406,18 +7326,12 @@
     "then": 0.88,
     "now": 0.8
    },
-   "lasting_impact": {
-    "then": 0.75,
-    "now": 0.8
-   },
+   "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.68,
     "now": 0.66
    },
-   "skill": {
-    "then": 0.5,
-    "now": 0.4
-   },
+   "skill": 0.4,
    "human_value": {
     "then": 0.92,
     "now": 0.9
@@ -8444,18 +7358,12 @@
     "then": "The face moved the public.",
     "now": "The eyes and hand still grip viewers."
    },
-   "lasting_impact": {
-    "then": "It defined a public memory.",
-    "now": "It stands for hardship everywhere."
-   },
+   "lasting_impact": "It stands for the Depression and guides photojournalism.",
    "aesthetic": {
     "then": "The image was strong.",
     "now": "The composition is beautiful in a grave way."
    },
-   "skill": {
-    "then": "The timing and framing showed skill.",
-    "now": "Photography's ease lowers the sense of effort."
-   },
+   "skill": "The framing and timing show a trained eye.",
    "human_value": {
     "then": "It helped people in need.",
     "now": "It builds empathy."
@@ -8499,18 +7407,12 @@
     "then": 0.9,
     "now": 0.84
    },
-   "lasting_impact": {
-    "then": 0.9,
-    "now": 0.92
-   },
+   "lasting_impact": 0.92,
    "aesthetic": {
     "then": 0.55,
     "now": 0.58
    },
-   "skill": {
-    "then": 0.75,
-    "now": 0.7
-   },
+   "skill": 0.72,
    "human_value": {
     "then": 0.96,
     "now": 0.96
@@ -8537,18 +7439,12 @@
     "then": "The scale and distortion shocked.",
     "now": "The size and screams hit hard."
    },
-   "lasting_impact": {
-    "then": "It became a model of engaged art.",
-    "now": "It is a central work of the century."
-   },
+   "lasting_impact": "It remains a central work against war.",
    "aesthetic": {
     "then": "The harsh form was not pretty.",
     "now": "The stark beauty moves some."
    },
-   "skill": {
-    "then": "The huge design came quickly and surely.",
-    "now": "Some still doubt the drawing."
-   },
+   "skill": "The huge design was made quickly and surely.",
    "human_value": {
     "then": "It defended civilians.",
     "now": "It warns all people about war."
@@ -8592,18 +7488,12 @@
     "then": 0.6,
     "now": 0.64
    },
-   "lasting_impact": {
-    "then": 0.2,
-    "now": 0.55
-   },
+   "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.65,
     "now": 0.66
    },
-   "skill": {
-    "then": 0.65,
-    "now": 0.6
-   },
+   "skill": 0.6,
    "human_value": {
     "then": 0.7,
     "now": 0.76
@@ -8630,18 +7520,12 @@
     "then": "The open hearts would unsettle.",
     "now": "The image holds attention."
    },
-   "lasting_impact": {
-    "then": "Her reputation grew after death.",
-    "now": "It is a key work on selfhood."
-   },
+   "lasting_impact": "It is a key work on identity.",
    "aesthetic": {
     "then": "The colour and symmetry were good.",
     "now": "The beauty is strange and appealing."
    },
-   "skill": {
-    "then": "The direct style was competent.",
-    "now": "The skill is moderate."
-   },
+   "skill": "The large direct painting is competent and controlled.",
    "human_value": {
     "then": "It worked through private pain.",
     "now": "It helps viewers name their own."
@@ -8685,18 +7569,12 @@
     "then": 0.64,
     "now": 0.64
    },
-   "lasting_impact": {
-    "then": 0.5,
-    "now": 0.65
-   },
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.72,
     "now": 0.76
    },
-   "skill": {
-    "then": 0.72,
-    "now": 0.68
-   },
+   "skill": 0.7,
    "human_value": {
     "then": 0.82,
     "now": 0.84
@@ -8723,18 +7601,12 @@
     "then": "The glow in darkness drew viewers.",
     "now": "The light and stillness attract."
    },
-   "lasting_impact": {
-    "then": "Abstraction soon overshadowed it.",
-    "now": "It is the image of city solitude."
-   },
+   "lasting_impact": "It is the standard image of city solitude.",
    "aesthetic": {
     "then": "The light was fine.",
     "now": "The atmosphere is beautiful."
    },
-   "skill": {
-    "then": "The controlled design was skilled.",
-    "now": "The craft is sound."
-   },
+   "skill": "The controlled light and design are skilled.",
    "human_value": {
     "then": "It reflected wartime unease.",
     "now": "Its feeling is widely shared."
@@ -8778,18 +7650,12 @@
     "then": 0.4,
     "now": -0.2
    },
-   "lasting_impact": {
-    "then": 0.8,
-    "now": 0.7
-   },
+   "lasting_impact": 0.7,
    "aesthetic": {
     "then": 0.45,
     "now": 0.42
    },
-   "skill": {
-    "then": 0.35,
-    "now": 0.2
-   },
+   "skill": 0.3,
    "human_value": {
     "then": 0.4,
     "now": 0.38
@@ -8816,18 +7682,12 @@
     "then": "Many reacted with puzzlement or scorn.",
     "now": "Many still see random drips."
    },
-   "lasting_impact": {
-    "then": "It opened action painting.",
-    "now": "It is a landmark of abstraction."
-   },
+   "lasting_impact": "It is a landmark of abstraction.",
    "aesthetic": {
     "then": "Its rhythm pleased few at first.",
     "now": "The rhythm pleases some."
    },
-   "skill": {
-    "then": "It looked like no skill was needed.",
-    "now": "Control is hard to see."
-   },
+   "skill": "The control of poured paint is real but hard to see.",
    "human_value": {
     "then": "It mattered to the art world.",
     "now": "Its value outside art is limited."
@@ -8871,18 +7731,12 @@
     "then": 0.2,
     "now": 0.0
    },
-   "lasting_impact": {
-    "then": 0.85,
-    "now": 0.8
-   },
+   "lasting_impact": 0.8,
    "aesthetic": {
     "then": 0.25,
     "now": 0.28
    },
-   "skill": {
-    "then": 0.15,
-    "now": 0.12
-   },
+   "skill": 0.15,
    "human_value": {
     "then": 0.55,
     "now": 0.55
@@ -8909,18 +7763,12 @@
     "then": "Many saw an empty joke.",
     "now": "Familiar labels stir little feeling."
    },
-   "lasting_impact": {
-    "then": "It changed art and its market.",
-    "now": "It is a permanent cultural marker."
-   },
+   "lasting_impact": "It changed art and its market.",
    "aesthetic": {
     "then": "It was plain commercial design.",
     "now": "The beauty is that of packaging."
    },
-   "skill": {
-    "then": "The effort seemed trivial.",
-    "now": "The skill looks minimal."
-   },
+   "skill": "The repeated commercial images show little effort by hand.",
    "human_value": {
     "then": "It commented on mass life.",
     "now": "Its value is mostly cultural commentary."
@@ -8964,18 +7812,12 @@
     "then": 0.9,
     "now": 0.8
    },
-   "lasting_impact": {
-    "then": 0.3,
-    "now": 0.55
-   },
+   "lasting_impact": 0.6,
    "aesthetic": {
     "then": 0.45,
     "now": 0.45
    },
-   "skill": {
-    "then": 0.6,
-    "now": 0.55
-   },
+   "skill": 0.6,
    "human_value": {
     "then": 0.9,
     "now": 0.88
@@ -9002,18 +7844,12 @@
     "then": "The field of panels moved visitors deeply.",
     "now": "The names still move people."
    },
-   "lasting_impact": {
-    "then": "It was too early to judge its legacy.",
-    "now": "It stands as a key memorial of the epidemic."
-   },
+   "lasting_impact": "It remains a key memorial and a model for others.",
    "aesthetic": {
     "then": "Beauty was not the aim.",
     "now": "Its beauty lies in variety and care."
    },
-   "skill": {
-    "then": "Many amateurs sewed with love.",
-    "now": "The collective effort impresses."
-   },
+   "skill": "Thousands of people gave great collective labour.",
    "human_value": {
     "then": "It fought stigma and mourned the dead.",
     "now": "It dignifies loss for everyone."
@@ -9057,18 +7893,12 @@
     "then": 0.7,
     "now": 0.52
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.25
-   },
+   "lasting_impact": 0.25,
    "aesthetic": {
     "then": 0.4,
     "now": 0.4
    },
-   "skill": {
-    "then": 0.55,
-    "now": 0.45
-   },
+   "skill": 0.45,
    "human_value": {
     "then": 0.65,
     "now": 0.62
@@ -9095,18 +7925,12 @@
     "then": "The giant kiss amused and startled.",
     "now": "The kiss gets a quick reaction."
    },
-   "lasting_impact": {
-    "then": "It was too early to judge.",
-    "now": "It marks the end of a divided Europe."
-   },
+   "lasting_impact": "It is a popular sign of the end of a divided Europe.",
    "aesthetic": {
     "then": "It was bold poster-like painting.",
     "now": "The aesthetic value is modest."
    },
-   "skill": {
-    "then": "The enlargement was competent.",
-    "now": "The skill is ordinary for a mural."
-   },
+   "skill": "The large enlargement of a photograph is competent.",
    "human_value": {
     "then": "It laughed at fading power.",
     "now": "It holds memory of the Cold War."
@@ -9145,18 +7969,12 @@
     "then": 0.6,
     "now": 0.4
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.0
-   },
+   "lasting_impact": 0.0,
    "aesthetic": {
     "then": 0.62,
     "now": 0.6
    },
-   "skill": {
-    "then": 0.72,
-    "now": 0.68
-   },
+   "skill": 0.65,
    "human_value": {
     "then": 0.6,
     "now": 0.5
@@ -9183,18 +8001,12 @@
     "then": "The colour and size impressed crowds.",
     "now": "The bright faces attract briefly."
    },
-   "lasting_impact": {
-    "then": "Its lasting impact is not yet known.",
-    "now": "Its lasting impact is not yet known."
-   },
+   "lasting_impact": "It is from 2016, so its lasting impact is not yet known.",
    "aesthetic": {
     "then": "The colour was vivid.",
     "now": "The colour remains appealing."
    },
-   "skill": {
-    "then": "The huge scale took great effort.",
-    "now": "The size earns respect."
-   },
+   "skill": "The very large scale took great effort.",
    "human_value": {
     "then": "It offered a public gift and message.",
     "now": "Its value is pleasant but local."
@@ -9238,18 +8050,12 @@
     "then": 0.3,
     "now": 0.1
    },
-   "lasting_impact": {
-    "then": 0.0,
-    "now": 0.0
-   },
+   "lasting_impact": 0.0,
    "aesthetic": {
     "then": 0.55,
     "now": 0.52
    },
-   "skill": {
-    "then": 0.68,
-    "now": 0.62
-   },
+   "skill": 0.62,
    "human_value": {
     "then": 0.45,
     "now": 0.42
@@ -9276,18 +8082,12 @@
     "then": "Some praised it and others doubted the likeness.",
     "now": "The flat style divides viewers."
    },
-   "lasting_impact": {
-    "then": "Its lasting impact is not yet known.",
-    "now": "Its lasting impact is not yet known."
-   },
+   "lasting_impact": "It is from 2018, so its lasting impact is not yet known.",
    "aesthetic": {
     "then": "The design was elegant.",
     "now": "The design is pleasing."
    },
-   "skill": {
-    "then": "The painting was assured.",
-    "now": "The skill is good without display."
-   },
+   "skill": "The painting is assured without display.",
    "human_value": {
     "then": "It marked a moment in representation.",
     "now": "Its value is strongest in the United States."
