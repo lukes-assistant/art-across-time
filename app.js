@@ -49,10 +49,6 @@ const FILTERS = { total: 'Total (sum of 16)', ...CRITERIA };
 let view = { sort: 'total', when: 'now', asc: false, min: {} };
 function value(w, key, when = view.when) {
   if (key === 'total') return total(w);
-  if (key === 'overall') {   // a single score has no change, so it is not part of the mean change
-    const keys = Object.keys(CRITERIA).filter(k => when !== 'change' || !SINGLE.has(k));
-    return keys.reduce((t, k) => t + value(w, k, when), 0) / keys.length;
-  }
   const v = w.scores[key];
   if (SINGLE.has(key)) return v;
   return when === 'change' ? Math.round((v.now - v.then) * 100) / 100 : v[when];
@@ -66,7 +62,7 @@ const passes = w => Object.entries(view.min).every(([k, m]) => value(w, k) >= m)
 function readView(query) {
   const p = new URLSearchParams(query);
   view = { sort: 'total', when: WHEN[p.get('when')] ? p.get('when') : 'now', asc: true, min: {} };
-  if (FILTERS[p.get('sort')] || ['date', 'overall'].includes(p.get('sort'))) view.sort = p.get('sort');
+  if (FILTERS[p.get('sort')] || p.get('sort') === 'date') view.sort = p.get('sort');
   view.asc = p.has('dir') ? p.get('dir') === 'asc' : view.sort === 'date';
   for (const part of (p.get('min') || '').split(',')) {
     const [k, v] = part.split(':');
@@ -174,7 +170,7 @@ function drawIndex() {
       jump.push(el('button', { textContent: name, onclick: () => h.scrollIntoView({ behavior: 'smooth' }) }));
     });
   } else if (list.length) {
-    const label = view.sort === 'overall' ? 'Overall' : FILTERS[view.sort];
+    const label = FILTERS[view.sort];
     list.sort((x, y) => dir * (value(x, view.sort) - value(y, view.sort)) || x.year - y.year);
     out.push(el('h2', {}, label, el('small', { textContent: view.sort === 'total' ? 'both periods' : SINGLE.has(view.sort) ? 'one score' : WHEN[view.when] })),
       el('div', { className: 'grid' }, ...list.map(w => card(w, signed(value(w, view.sort), view.sort)))));
@@ -265,7 +261,7 @@ $('yearForm').onsubmit = e => {
   const y = parseYear($('yearInput').value);
   if (y !== null) go(y);
 };
-$('sort').append(...Object.entries({ date: 'Date', total: FILTERS.total, overall: 'Overall (mean of nine)', ...CRITERIA })
+$('sort').append(...Object.entries({ date: 'Date', total: FILTERS.total, ...CRITERIA })
   .map(([value, textContent]) => el('option', { value, textContent })));
 $('sort').onchange = e => { view.sort = e.target.value; view.asc = view.sort === 'date'; refresh(); };
 $('when').onchange = e => {
