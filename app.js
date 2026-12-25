@@ -6,7 +6,7 @@ const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.crea
 const ERAS = [
   ['Deep time', -100000, -10000], ['Early societies', -10000, -1000], ['Antiquity', -1000, 500],
   ['Medieval worlds', 500, 1400], ['Renaissance and early modern', 1400, 1700], ['Eighteenth century', 1700, 1800],
-  ['Nineteenth century', 1800, 1900], ['1900 to 1945', 1900, 1946], ['1946 to today', 1946, 3000]];
+  ['Nineteenth century', 1800, 1900], ['1900 to 1945', 1900, 1946], ['1946 to 1979', 1946, 1980], ['1980 to today', 1980, 3000]];
 const MEDIA = { all: 'All', painting: 'Painting', drawing: 'Drawing', print: 'Print', photograph: 'Photography',
   textile: 'Textile', relief: 'Relief and mosaic', manuscript: 'Manuscript' };
 
@@ -16,7 +16,7 @@ function group(m) {
   if (/manuscript/i.test(m)) return 'manuscript';
   if (/tapestry|embroid|textile|quilt/i.test(m)) return 'textile';
   if (/photo/i.test(m)) return 'photograph';
-  if (/print|engraving|lithograph/i.test(m)) return 'print';
+  if (/print|engraving|lithograph|digital/i.test(m)) return 'print';
   if (/^ink/i.test(m)) return 'drawing';
   return 'painting';
 }
@@ -124,7 +124,10 @@ let works = [], medium = 'all', year = null, page = 1, run = 0;
 
 function show(item) {
   const img = $('vimg');
-  img.hidden = !item.full; if (item.full) { img.src = item.full; img.alt = item.title; }
+  img.hidden = !item.full; if (item.full) {
+    img.onerror = () => { img.onerror = () => { img.hidden = true; }; img.src = item.thumb; };
+    img.src = item.full; img.alt = item.title;
+  }
   const t = $('vtext');
   t.replaceChildren(
     el('h2', { textContent: item.title }),
@@ -146,7 +149,16 @@ function card(item, badge) {
   const pic = item.thumb
     ? el('img', { src: item.thumb, alt: item.title, loading: 'lazy' })
     : el('span', { className: 'none', textContent: item.title });
-  if (item.thumb) pic.onerror = () => pic.closest('.card').remove();
+  // An image can be a local file or any web address. A busy host can refuse a burst of requests,
+  // so an index work tries again: large image, then both once more. After that it shows its title.
+  if (item.thumb && item.scores) {
+    const next = [[item.full || item.thumb, 1500], [item.thumb, 4000], [item.full || item.thumb, 9000]];
+    pic.onerror = () => {
+      if (!next.length) return pic.replaceWith(el('span', { className: 'none', textContent: item.title }));
+      const [src, wait] = next.shift();
+      setTimeout(() => { pic.removeAttribute('src'); pic.src = src; }, wait * (1 + Math.random()));
+    };
+  } else if (item.thumb) pic.onerror = () => pic.closest('.card').remove();
   return el('button', { className: 'card', onclick: () => show(item) },
     el('span', { className: 'pic' }, pic),
     el('span', { className: 'cap' }, el('b', { textContent: item.title }),
@@ -186,7 +198,7 @@ function drawYear() {
   const near = works.filter(w => medium === 'all' || group(w.medium) === medium)
     .sort((x, y) => Math.abs(x.year - year) - Math.abs(y.year - year)).slice(0, 6).sort((x, y) => x.year - y.year);
   const title = el('h2', {}, `${fmt(a)} to ${fmt(b)}`);
-  const blocks = [title, el('h3', { textContent: 'Nearest works in the 100' }), el('div', { className: 'grid' }, ...near.map(w => card(w)))];
+  const blocks = [title, el('h3', { textContent: 'Nearest works in the index' }), el('div', { className: 'grid' }, ...near.map(w => card(w)))];
   const loaders = SOURCES.map(src => {
     const grid = el('div', { className: 'grid' }), status = el('p', { className: 'status' });
     const more = el('button', { textContent: 'More', hidden: true });
@@ -282,5 +294,5 @@ $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
-fetch('data/curated.json?v=8').then(r => r.json()).then(j => { works = j; render(); })
+fetch('data/curated.json?v=9').then(r => r.json()).then(j => { works = j; render(); })
   .catch(() => { $('index').textContent = 'The index did not load.'; });

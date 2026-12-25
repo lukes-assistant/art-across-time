@@ -45,5 +45,805 @@
   "file_page": "https://en.wikipedia.org/wiki/File:Michelle_Obama_by_Amy_Sherald.jpg",
   "license": "Copyrighted; Wikipedia fair-use copy",
   "credit": "Amy Sherald"
+ },
+ "The Wounded Angel": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Wounded_Angel_-_Hugo_Simberg.jpg/500px-The_Wounded_Angel_-_Hugo_Simberg.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Wounded_Angel_-_Hugo_Simberg.jpg/1280px-The_Wounded_Angel_-_Hugo_Simberg.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+  "file_page": "https://en.wikipedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Hugo Simberg"
+ },
+ "Bharat Mata": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bharat_Mata_by_Abanindranath_Tagore.jpg/500px-Bharat_Mata_by_Abanindranath_Tagore.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bharat_Mata_by_Abanindranath_Tagore.jpg",
+  "link": "https://en.wikipedia.org/wiki/Bharat_Mata_(painting)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Abanindranath Tagore"
+ },
+ "Woman with a Hat": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Matisse-Woman-with-a-Hat.jpg/500px-Matisse-Woman-with-a-Hat.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Matisse-Woman-with-a-Hat.jpg/1280px-Matisse-Woman-with-a-Hat.jpg",
+  "link": "https://en.wikipedia.org/wiki/Woman_with_a_Hat",
+  "file_page": "https://en.wikipedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Henri Matisse"
+ },
+ "The Tortoise Trainer": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg/500px-Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg/1280px-Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Tortoise_Trainer",
+  "file_page": "https://en.wikipedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Osman Hamdi Bey"
+ },
+ "The Large Bathers": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg/500px-Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Bathers_(C%C3%A9zanne)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Paul Cézanne"
+ },
+ "Les Demoiselles d'Avignon": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Les_Demoiselles_d%27Avignon.jpg/500px-Les_Demoiselles_d%27Avignon.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Les_Demoiselles_d%27Avignon.jpg/1280px-Les_Demoiselles_d%27Avignon.jpg",
+  "link": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon",
+  "file_page": "https://en.wikipedia.org/wiki/File:Les_Demoiselles_d%27Avignon.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Pablo Picasso"
+ },
+ "The Steerage": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project.jpg/500px-Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project.jpg/1280px-Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Steerage",
+  "file_page": "https://en.wikipedia.org/wiki/File:Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Alfred Stieglitz"
+ },
+ "The Dream": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg/500px-Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg/1280px-Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Dream_(Rousseau)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Henri Rousseau"
+ },
+ "Dance": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg/500px-Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg/1280px-Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg",
+  "link": "https://en.wikipedia.org/wiki/Dance_(Matisse)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Henri Matisse"
+ },
+ "Violin and Candlestick": {
+  "thumb": "https://uploads4.wikiart.org/images/georges-braque/violin-and-candlestick-1910.jpg!Large.jpg",
+  "full": "https://uploads4.wikiart.org/images/georges-braque/violin-and-candlestick-1910.jpg",
+  "link": "https://www.wikiart.org/en/georges-braque",
+  "file_page": "https://www.wikiart.org/en/georges-braque",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Georges Braque"
+ },
+ "I and the Village": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Chagall_IandTheVillage.jpg/500px-Chagall_IandTheVillage.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Chagall_IandTheVillage.jpg/1280px-Chagall_IandTheVillage.jpg",
+  "link": "https://en.wikipedia.org/wiki/I_and_the_Village",
+  "file_page": "https://en.wikipedia.org/wiki/File:Chagall_IandTheVillage.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Marc Chagall"
+ },
+ "The Large Blue Horses": {
+  "thumb": "https://uploads8.wikiart.org/images/franz-marc/the-large-blue-horses-1911.jpg!Large.jpg",
+  "full": "https://uploads8.wikiart.org/images/franz-marc/the-large-blue-horses-1911.jpg",
+  "link": "https://www.wikiart.org/en/franz-marc",
+  "file_page": "https://www.wikiart.org/en/franz-marc",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Franz Marc"
+ },
+ "Nude Descending a Staircase, No. 2": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Duchamp_-_Nude_Descending_a_Staircase.jpg/500px-Duchamp_-_Nude_Descending_a_Staircase.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Duchamp_-_Nude_Descending_a_Staircase.jpg/1280px-Duchamp_-_Nude_Descending_a_Staircase.jpg",
+  "link": "https://en.wikipedia.org/wiki/Nude_Descending_a_Staircase,_No._2",
+  "file_page": "https://en.wikipedia.org/wiki/File:Duchamp_-_Nude_Descending_a_Staircase.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Marcel Duchamp"
+ },
+ "Bathing of a Red Horse": {
+  "thumb": "https://uploads8.wikiart.org/images/kuzma-petrov-vodkin/bathing-the-red-horse-1912.jpg!Large.jpg",
+  "full": "https://uploads8.wikiart.org/images/kuzma-petrov-vodkin/bathing-the-red-horse-1912.jpg",
+  "link": "https://www.wikiart.org/en/kuzma-petrov-vodkin",
+  "file_page": "https://www.wikiart.org/en/kuzma-petrov-vodkin",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Kuzma Petrov-Vodkin"
+ },
+ "Dynamism of a Dog on a Leash": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/36/Giacomo_Balla%2C_1912%2C_Dynamism_of_a_Dog_on_a_Leash%2C_oil_on_canvas%2C_89.8_x_109.8_cm%2C_Albright-Knox_Art_Gallery.jpg/500px-Giacomo_Balla%2C_1912%2C_Dynamism_of_a_Dog_on_a_Leash%2C_oil_on_canvas%2C_89.8_x_109.8_cm%2C_Albright-Knox_Art_Gallery.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/36/Giacomo_Balla%2C_1912%2C_Dynamism_of_a_Dog_on_a_Leash%2C_oil_on_canvas%2C_89.8_x_109.8_cm%2C_Albright-Knox_Art_Gallery.jpg/1280px-Giacomo_Balla%2C_1912%2C_Dynamism_of_a_Dog_on_a_Leash%2C_oil_on_canvas%2C_89.8_x_109.8_cm%2C_Albright-Knox_Art_Gallery.jpg",
+  "link": "https://en.wikipedia.org/wiki/Dynamism_of_a_Dog_on_a_Leash",
+  "file_page": "https://en.wikipedia.org/wiki/File:Giacomo_Balla%2C_1912%2C_Dynamism_of_a_Dog_on_a_Leash%2C_oil_on_canvas%2C_89.8_x_109.8_cm%2C_Albright-Knox_Art_Gallery.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Giacomo Balla"
+ },
+ "Self-Portrait with Physalis": {
+  "thumb": "https://uploads1.wikiart.org/00475/images/egon-schiele/self-portrait-with-physalis-1912.jpg!Large.jpg",
+  "full": "https://uploads1.wikiart.org/00475/images/egon-schiele/self-portrait-with-physalis-1912.jpg",
+  "link": "https://www.wikiart.org/en/egon-schiele",
+  "file_page": "https://www.wikiart.org/en/egon-schiele",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Egon Schiele"
+ },
+ "The Slavs in Their Original Homeland": {
+  "thumb": "https://uploads0.wikiart.org/images/alphonse-mucha/the-slavs-in-their-original-homeland-1912.jpg",
+  "full": "https://uploads0.wikiart.org/images/alphonse-mucha/the-slavs-in-their-original-homeland-1912.jpg",
+  "link": "https://www.wikiart.org/en/alphonse-mucha",
+  "file_page": "https://www.wikiart.org/en/alphonse-mucha",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Alphonse Mucha"
+ },
+ "Street, Berlin": {
+  "thumb": "https://uploads6.wikiart.org/images/ernst-ludwig-kirchner/street-berlin.jpg!Large.jpg",
+  "full": "https://uploads6.wikiart.org/images/ernst-ludwig-kirchner/street-berlin.jpg",
+  "link": "https://www.wikiart.org/en/ernst-ludwig-kirchner",
+  "file_page": "https://www.wikiart.org/en/ernst-ludwig-kirchner",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Ernst Ludwig Kirchner"
+ },
+ "Young Farmers": {
+  "thumb": "https://www.moma.org/media/W1siZiIsIjMyNDI4MyJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=376b3ea756bd500f",
+  "full": "https://www.moma.org/media/W1siZiIsIjMyNDI4MyJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=376b3ea756bd500f",
+  "link": "https://www.moma.org/collection/works/193647",
+  "file_page": "https://www.moma.org/collection/works/193647",
+  "license": "Image from MoMA, rights not checked",
+  "credit": "August Sander"
+ },
+ "The Song of Love": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1b/De_Chirico%27s_Love_Song.jpg/500px-De_Chirico%27s_Love_Song.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/1/1b/De_Chirico%27s_Love_Song.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Song_of_Love",
+  "file_page": "https://en.wikipedia.org/wiki/File:De_Chirico%27s_Love_Song.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Giorgio de Chirico"
+ },
+ "The Jack Pine": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/The_Jack_Pine%2C_by_Tom_Thomson.jpg/500px-The_Jack_Pine%2C_by_Tom_Thomson.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_Jack_Pine%2C_by_Tom_Thomson.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Jack_Pine",
+  "file_page": "https://en.wikipedia.org/wiki/File:The_Jack_Pine%2C_by_Tom_Thomson.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Tom Thomson"
+ },
+ "I Want You for U.S. Army": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg/500px-I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg/1280px-I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg",
+  "link": "https://en.wikipedia.org/wiki/Uncle_Sam",
+  "file_page": "https://en.wikipedia.org/wiki/File:I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "James Montgomery Flagg"
+ },
+ "Nu couché": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Modigliani_-_Nu_couch%C3%A9.jpg/500px-Modigliani_-_Nu_couch%C3%A9.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Modigliani_-_Nu_couch%C3%A9.jpg/1280px-Modigliani_-_Nu_couch%C3%A9.jpg",
+  "link": "https://en.wikipedia.org/wiki/Nu_couch%C3%A9",
+  "file_page": "https://en.wikipedia.org/wiki/File:Modigliani_-_Nu_couch%C3%A9.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Amedeo Modigliani"
+ },
+ "Enak's Tears (Terrestrial Forms)": {
+  "thumb": "https://www.moma.org/media/W1siZiIsIjIxMTk5MiJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=0c5714444ae76be3",
+  "full": "https://www.moma.org/media/W1siZiIsIjIxMTk5MiJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=0c5714444ae76be3",
+  "link": "https://www.moma.org/collection/works/81986",
+  "file_page": "https://www.moma.org/collection/works/81986",
+  "license": "Image from MoMA, rights not checked",
+  "credit": "Jean Arp"
+ },
+ "Gassed": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/John_Singer_Sargent_-_Gassed_%281919%29.jpg/500px-John_Singer_Sargent_-_Gassed_%281919%29.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/John_Singer_Sargent_-_Gassed_%281919%29.jpg/1280px-John_Singer_Sargent_-_Gassed_%281919%29.jpg",
+  "link": "https://en.wikipedia.org/wiki/Gassed_(painting)",
+  "file_page": "https://en.wikipedia.org/wiki/File:John_Singer_Sargent_-_Gassed_%281919%29.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "John Singer Sargent"
+ },
+ "Beat the Whites with the Red Wedge": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Klinom_Krasnym_Bej_Belych.JPG/500px-Klinom_Krasnym_Bej_Belych.JPG",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Klinom_Krasnym_Bej_Belych.JPG/1280px-Klinom_Krasnym_Bej_Belych.JPG",
+  "link": "https://en.wikipedia.org/wiki/Beat_the_Whites_with_the_Red_Wedge",
+  "file_page": "https://en.wikipedia.org/wiki/File:Klinom_Krasnym_Bej_Belych.JPG",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "El Lissitzky"
+ },
+ "Cut with the Kitchen Knife": {
+  "thumb": "https://uploads6.wikiart.org/images/hannah-hoch/cut-with-the-kitchen-knife-through-the-beer-belly-of-the-weimar-republic-1919.jpg",
+  "full": "https://uploads6.wikiart.org/images/hannah-hoch/cut-with-the-kitchen-knife-through-the-beer-belly-of-the-weimar-republic-1919.jpg",
+  "link": "https://www.wikiart.org/en/hannah-hoch",
+  "file_page": "https://www.wikiart.org/en/hannah-hoch",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Hannah Höch"
+ },
+ "Angelus Novus": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Paul_Klee_~_Angelus_Novus_~_1920.jpg/500px-Paul_Klee_~_Angelus_Novus_~_1920.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Paul_Klee_~_Angelus_Novus_~_1920.jpg/1280px-Paul_Klee_~_Angelus_Novus_~_1920.jpg",
+  "link": "https://en.wikipedia.org/wiki/Angelus_Novus",
+  "file_page": "https://en.wikipedia.org/wiki/File:Paul_Klee_~_Angelus_Novus_~_1920.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Paul Klee"
+ },
+ "Reflections of Clouds on the Water-Lily Pond": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg/500px-Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg/1280px-Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+  "link": "https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Claude Monet"
+ },
+ "Three Musicians": {
+  "thumb": "https://www.moma.org/media/W1siZiIsIjUzNzgyNCJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=5592e55349c6f551",
+  "full": "https://www.moma.org/media/W1siZiIsIjUzNzgyNCJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=5592e55349c6f551",
+  "link": "https://www.moma.org/collection/works/78630",
+  "file_page": "https://www.moma.org/collection/works/78630",
+  "license": "Image from MoMA, rights not checked",
+  "credit": "Pablo Picasso"
+ },
+ "Le Violon d'Ingres": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/Le_Violon_d%27Ingres.png/500px-Le_Violon_d%27Ingres.png",
+  "full": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/93/Le_Violon_d%27Ingres.png/1280px-Le_Violon_d%27Ingres.png",
+  "link": "https://en.wikipedia.org/wiki/Le_Violon_d%27Ingres",
+  "file_page": "https://en.wikipedia.org/wiki/File:Le_Violon_d%27Ingres.png",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Man Ray"
+ },
+ "Harlequin's Carnival": {
+  "thumb": "https://uploads6.wikiart.org/images/joan-miro/harlequin-s-carnival-1925.jpg!Large.jpg",
+  "full": "https://uploads6.wikiart.org/images/joan-miro/harlequin-s-carnival-1925.jpg",
+  "link": "https://www.wikiart.org/en/joan-miro",
+  "file_page": "https://www.wikiart.org/en/joan-miro",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Joan Miró"
+ },
+ "Zōjō-ji, Shiba": {
+  "thumb": "https://uploads0.wikiart.org/00127/images/hasui-kawase/kawase-hasui-woodcut-shiba-z-j-ji-from-series.jpg!Large.jpg",
+  "full": "https://uploads0.wikiart.org/00127/images/hasui-kawase/kawase-hasui-woodcut-shiba-z-j-ji-from-series.jpg",
+  "link": "https://www.wikiart.org/en/hasui-kawase",
+  "file_page": "https://www.wikiart.org/en/hasui-kawase",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Hasui Kawase"
+ },
+ "Black Iris": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Georgia_O%27Keeffe_-_Black_Iris_1926_MET.jpg/500px-Georgia_O%27Keeffe_-_Black_Iris_1926_MET.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Georgia_O%27Keeffe_-_Black_Iris_1926_MET.jpg/1280px-Georgia_O%27Keeffe_-_Black_Iris_1926_MET.jpg",
+  "link": "https://en.wikipedia.org/wiki/Black_Iris_(painting)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Georgia_O%27Keeffe_-_Black_Iris_1926_MET.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Georgia O'Keeffe"
+ },
+ "Abaporu": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Abaporu.jpg/500px-Abaporu.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Abaporu.jpg/1280px-Abaporu.jpg",
+  "link": "https://en.wikipedia.org/wiki/Abaporu",
+  "file_page": "https://en.wikipedia.org/wiki/File:Abaporu.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Tarsila do Amaral"
+ },
+ "I Saw the Figure 5 in Gold": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/NY_Met_demuth_figure_5_gold.JPG/500px-NY_Met_demuth_figure_5_gold.JPG",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/NY_Met_demuth_figure_5_gold.JPG/1280px-NY_Met_demuth_figure_5_gold.JPG",
+  "link": "https://en.wikipedia.org/wiki/I_Saw_the_Figure_5_in_Gold",
+  "file_page": "https://en.wikipedia.org/wiki/File:NY_Met_demuth_figure_5_gold.JPG",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Charles Demuth"
+ },
+ "The Treachery of Images": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
+  "file_page": "https://en.wikipedia.org/wiki/File:MagrittePipe.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "René Magritte"
+ },
+ "Tamara in a Green Bugatti": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Tamara_de_Lempicka%2C_Autoportrait_%28Tamara_in_a_Green_Bugatti%29.jpeg/500px-Tamara_de_Lempicka%2C_Autoportrait_%28Tamara_in_a_Green_Bugatti%29.jpeg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/c/c7/Tamara_de_Lempicka%2C_Autoportrait_%28Tamara_in_a_Green_Bugatti%29.jpeg",
+  "link": "https://en.wikipedia.org/wiki/Autoportrait_(Tamara_in_a_Green_Bugatti)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Tamara_de_Lempicka%2C_Autoportrait_%28Tamara_in_a_Green_Bugatti%29.jpeg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Tamara de Lempicka"
+ },
+ "The Persistence of Memory": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
+  "file_page": "https://en.wikipedia.org/wiki/File:The_Persistence_of_Memory.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Salvador Dalí"
+ },
+ "The War": {
+  "thumb": "https://uploads6.wikiart.org/images/otto-dix/war-1932.jpg!Large.jpg",
+  "full": "https://uploads6.wikiart.org/images/otto-dix/war-1932.jpg",
+  "link": "https://www.wikiart.org/en/otto-dix",
+  "file_page": "https://www.wikiart.org/en/otto-dix",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Otto Dix"
+ },
+ "Behind the Gare Saint-Lazare": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/8/85/Henri_Cartier-Bresson_-_Behind_the_Gare_Saint-Lazare%2C_1932.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/8/85/Henri_Cartier-Bresson_-_Behind_the_Gare_Saint-Lazare%2C_1932.jpg",
+  "link": "https://en.wikipedia.org/wiki/Behind_the_Gare_Saint-Lazare",
+  "file_page": "https://en.wikipedia.org/wiki/File:Henri_Cartier-Bresson_-_Behind_the_Gare_Saint-Lazare%2C_1932.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Henri Cartier-Bresson"
+ },
+ "Lunch atop a Skyscraper": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg/500px-Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg/1280px-Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg",
+  "link": "https://en.wikipedia.org/wiki/Lunch_atop_a_Skyscraper",
+  "file_page": "https://en.wikipedia.org/wiki/File:Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Attributed to Charles C. Ebbets"
+ },
+ "Detroit Industry Murals": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Detroit_Institute_of_Arts_2025b.jpg/500px-Detroit_Institute_of_Arts_2025b.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Detroit_Institute_of_Arts_2025b.jpg/1280px-Detroit_Institute_of_Arts_2025b.jpg",
+  "link": "https://en.wikipedia.org/wiki/Detroit_Industry_Murals",
+  "file_page": "https://en.wikipedia.org/wiki/File:Detroit_Institute_of_Arts_2025b.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Diego Rivera"
+ },
+ "Aspects of Negro Life: The Negro in an African Setting": {
+  "thumb": "https://uploads6.wikiart.org/00164/images/aaron-douglas/untitled-8.png",
+  "full": "https://uploads6.wikiart.org/00164/images/aaron-douglas/untitled-8.png",
+  "link": "https://www.wikiart.org/en/aaron-douglas",
+  "file_page": "https://www.wikiart.org/en/aaron-douglas",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Aaron Douglas"
+ },
+ "Manifestación": {
+  "thumb": "https://uploads6.wikiart.org/00221/images/antonio-berni/manifestacion-demonstration-1934.jpg",
+  "full": "https://uploads6.wikiart.org/00221/images/antonio-berni/manifestacion-demonstration-1934.jpg",
+  "link": "https://www.wikiart.org/en/antonio-berni",
+  "file_page": "https://www.wikiart.org/en/antonio-berni",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Antonio Berni"
+ },
+ "Three Girls": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Amrita_Sher-Gil_Group_of_Three_Girls.jpg/500px-Amrita_Sher-Gil_Group_of_Three_Girls.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Amrita_Sher-Gil_Group_of_Three_Girls.jpg/1280px-Amrita_Sher-Gil_Group_of_Three_Girls.jpg",
+  "link": "https://en.wikipedia.org/wiki/Three_Girls_(painting)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Amrita_Sher-Gil_Group_of_Three_Girls.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Amrita Sher-Gil"
+ },
+ "The Falling Soldier": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/7/7b/Capa%2C_Death_of_a_Loyalist_Soldier.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/7/7b/Capa%2C_Death_of_a_Loyalist_Soldier.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Falling_Soldier",
+  "file_page": "https://en.wikipedia.org/wiki/File:Capa%2C_Death_of_a_Loyalist_Soldier.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Robert Capa"
+ },
+ "The Migration Series, Panel 1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/0/02/Migration_Series_Panel_1.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/0/02/Migration_Series_Panel_1.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Migration_Series",
+  "file_page": "https://en.wikipedia.org/wiki/File:Migration_Series_Panel_1.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Jacob Lawrence"
+ },
+ "Moonrise, Hernandez, New Mexico": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Moonrise%2C_Hernandez%2C_New_Mexico_%28cropped%29.jpg/500px-Moonrise%2C_Hernandez%2C_New_Mexico_%28cropped%29.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Moonrise%2C_Hernandez%2C_New_Mexico_%28cropped%29.jpg/1280px-Moonrise%2C_Hernandez%2C_New_Mexico_%28cropped%29.jpg",
+  "link": "https://en.wikipedia.org/wiki/Moonrise,_Hernandez,_New_Mexico",
+  "file_page": "https://en.wikipedia.org/wiki/File:Moonrise%2C_Hernandez%2C_New_Mexico_%28cropped%29.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Ansel Adams"
+ },
+ "The Motherland Calls": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/ru/f/f7/Ussr0437.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/ru/f/f7/Ussr0437.jpg",
+  "link": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0-%D0%BC%D0%B0%D1%82%D1%8C_%D0%B7%D0%BE%D0%B2%D1%91%D1%82!",
+  "file_page": "https://ru.wikipedia.org/wiki/File:Ussr0437.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Irakli Toidze"
+ },
+ "American Gothic, Washington, D.C.": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Gordon_Parks_-_American_Gothic.jpg/500px-Gordon_Parks_-_American_Gothic.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Gordon_Parks_-_American_Gothic.jpg/1280px-Gordon_Parks_-_American_Gothic.jpg",
+  "link": "https://en.wikipedia.org/wiki/American_Gothic_(photograph)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Gordon_Parks_-_American_Gothic.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Gordon Parks"
+ },
+ "Broadway Boogie Woogie": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg/500px-Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg/1280px-Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg",
+  "link": "https://en.wikipedia.org/wiki/Broadway_Boogie_Woogie",
+  "file_page": "https://en.wikipedia.org/wiki/File:Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Piet Mondrian"
+ },
+ "The Jungle": {
+  "thumb": "https://uploads7.wikiart.org/images/wifredo-lam/the-jungle-1943.jpg!Large.jpg",
+  "full": "https://uploads7.wikiart.org/images/wifredo-lam/the-jungle-1943.jpg",
+  "link": "https://www.wikiart.org/en/wifredo-lam",
+  "file_page": "https://www.wikiart.org/en/wifredo-lam",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Wifredo Lam"
+ },
+ "América Invertida": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Joaqu%C3%ADn_Torres_Garc%C3%ADa_-_Am%C3%A9rica_Invertida.jpg/500px-Joaqu%C3%ADn_Torres_Garc%C3%ADa_-_Am%C3%A9rica_Invertida.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Joaqu%C3%ADn_Torres_Garc%C3%ADa_-_Am%C3%A9rica_Invertida.jpg",
+  "link": "https://en.wikipedia.org/wiki/Am%C3%A9rica_Invertida",
+  "file_page": "https://en.wikipedia.org/wiki/File:Joaqu%C3%ADn_Torres_Garc%C3%ADa_-_Am%C3%A9rica_Invertida.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Joaquín Torres-García"
+ },
+ "We Can Do It!": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/We_Can_Do_It%21_NARA_535413_-_Restoration_2.jpg/500px-We_Can_Do_It%21_NARA_535413_-_Restoration_2.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/We_Can_Do_It%21_NARA_535413_-_Restoration_2.jpg/1280px-We_Can_Do_It%21_NARA_535413_-_Restoration_2.jpg",
+  "link": "https://en.wikipedia.org/wiki/We_Can_Do_It!",
+  "file_page": "https://en.wikipedia.org/wiki/File:We_Can_Do_It%21_NARA_535413_-_Restoration_2.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "J. Howard Miller"
+ },
+ "Raising the Flag on Iwo Jima": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg/500px-Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg/1280px-Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg",
+  "link": "https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima",
+  "file_page": "https://en.wikipedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Joe Rosenthal"
+ },
+ "Ned Kelly": {
+  "thumb": "https://uploads7.wikiart.org/images/sidney-nolan/ned-kelly-1946.jpg",
+  "full": "https://uploads7.wikiart.org/images/sidney-nolan/ned-kelly-1946.jpg",
+  "link": "https://www.wikiart.org/en/sidney-nolan",
+  "file_page": "https://www.wikiart.org/en/sidney-nolan",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Sidney Nolan"
+ },
+ "Christina's World": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/a/a2/Christinasworld.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/a/a2/Christinasworld.jpg",
+  "link": "https://en.wikipedia.org/wiki/Christina%27s_World",
+  "file_page": "https://en.wikipedia.org/wiki/File:Christinasworld.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Andrew Wyeth"
+ },
+ "Woman I": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/2/2a/Woman_I-Willem_de_Kooning.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/2/2a/Woman_I-Willem_de_Kooning.jpg",
+  "link": "https://en.wikipedia.org/wiki/Woman_I",
+  "file_page": "https://en.wikipedia.org/wiki/File:Woman_I-Willem_de_Kooning.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Willem de Kooning"
+ },
+ "Mountains and Sea": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/8/88/Frankenthaler_Helen_Mountains_and_Sea_1952.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/8/88/Frankenthaler_Helen_Mountains_and_Sea_1952.jpg",
+  "link": "https://en.wikipedia.org/wiki/Mountains_and_Sea",
+  "file_page": "https://en.wikipedia.org/wiki/File:Frankenthaler_Helen_Mountains_and_Sea_1952.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Helen Frankenthaler"
+ },
+ "Chinese Girl": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/9/99/Chinese_girl_tretchikoff.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/9/99/Chinese_girl_tretchikoff.jpg",
+  "link": "https://en.wikipedia.org/wiki/Chinese_Girl",
+  "file_page": "https://en.wikipedia.org/wiki/File:Chinese_girl_tretchikoff.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Vladimir Tretchikoff"
+ },
+ "Relativity": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/a/a3/Escher%27s_Relativity.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/a/a3/Escher%27s_Relativity.jpg",
+  "link": "https://en.wikipedia.org/wiki/Relativity_(M._C._Escher)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Escher%27s_Relativity.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "M. C. Escher"
+ },
+ "Study after Velázquez's Portrait of Pope Innocent X": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/5/56/Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/5/56/Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
+  "link": "https://en.wikipedia.org/wiki/Study_after_Vel%C3%A1zquez%27s_Portrait_of_Pope_Innocent_X",
+  "file_page": "https://en.wikipedia.org/wiki/File:Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Francis Bacon"
+ },
+ "Flag": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/6/6b/Jasper_Johns%27s_%27Flag%27%2C_Encaustic%2C_oil_and_collage_on_fabric_mounted_on_plywood%2C1954-55.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/6/6b/Jasper_Johns%27s_%27Flag%27%2C_Encaustic%2C_oil_and_collage_on_fabric_mounted_on_plywood%2C1954-55.jpg",
+  "link": "https://en.wikipedia.org/wiki/Flag_(painting)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Jasper_Johns%27s_%27Flag%27%2C_Encaustic%2C_oil_and_collage_on_fabric_mounted_on_plywood%2C1954-55.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Jasper Johns"
+ },
+ "Just what is it that makes today's homes so different, so appealing?": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/f/ff/Hamilton-appealing2.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/f/ff/Hamilton-appealing2.jpg",
+  "link": "https://en.wikipedia.org/wiki/Just_what_is_it_that_makes_today%27s_homes_so_different,_so_appealing%3F",
+  "file_page": "https://en.wikipedia.org/wiki/File:Hamilton-appealing2.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Richard Hamilton"
+ },
+ "The Marriage of Reason and Squalor, II": {
+  "thumb": "https://www.moma.org/media/W1siZiIsIjQwMDg1NCJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=968478366aa8ea4b",
+  "full": "https://www.moma.org/media/W1siZiIsIjQwMDg1NCJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=968478366aa8ea4b",
+  "link": "https://www.moma.org/collection/works/80316",
+  "file_page": "https://www.moma.org/collection/works/80316",
+  "license": "Image from MoMA, rights not checked",
+  "credit": "Frank Stella"
+ },
+ "Counter-Relief (Object No. 7)": {
+  "thumb": "https://uploads3.wikiart.org/images/lygia-clark/contra-relevo-objeto-n-7-1959.jpg!Large.jpg",
+  "full": "https://uploads3.wikiart.org/images/lygia-clark/contra-relevo-objeto-n-7-1959.jpg",
+  "link": "https://www.wikiart.org/en/lygia-clark",
+  "file_page": "https://www.wikiart.org/en/lygia-clark",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Lygia Clark"
+ },
+ "Guerrillero Heroico": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/500px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/1280px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+  "link": "https://en.wikipedia.org/wiki/Guerrillero_Heroico",
+  "file_page": "https://en.wikipedia.org/wiki/File:Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Alberto Korda"
+ },
+ "Orange, Red, Yellow": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/9/97/Orange%2C_Red%2C_Yellow.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/9/97/Orange%2C_Red%2C_Yellow.jpg",
+  "link": "https://en.wikipedia.org/wiki/Orange,_Red,_Yellow",
+  "file_page": "https://en.wikipedia.org/wiki/File:Orange%2C_Red%2C_Yellow.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Mark Rothko"
+ },
+ "Movement in Squares": {
+  "thumb": "https://uploads0.wikiart.org/images/bridget-riley/movement-in-squares-1961.jpg",
+  "full": "https://uploads0.wikiart.org/images/bridget-riley/movement-in-squares-1961.jpg",
+  "link": "https://www.wikiart.org/en/bridget-riley",
+  "file_page": "https://www.wikiart.org/en/bridget-riley",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Bridget Riley"
+ },
+ "Marilyn Diptych": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/8/87/Marilyndiptych.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/8/87/Marilyndiptych.jpg",
+  "link": "https://en.wikipedia.org/wiki/Marilyn_Diptych",
+  "file_page": "https://en.wikipedia.org/wiki/File:Marilyndiptych.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Andy Warhol"
+ },
+ "Whaam!": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/b/b7/Roy_Lichtenstein_Whaam.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/b/b7/Roy_Lichtenstein_Whaam.jpg",
+  "link": "https://en.wikipedia.org/wiki/Whaam!",
+  "file_page": "https://en.wikipedia.org/wiki/File:Roy_Lichtenstein_Whaam.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Roy Lichtenstein"
+ },
+ "Nuit de Noël (Happy Club)": {
+  "thumb": "https://www.moma.org/media/W1siZiIsIjIxNjUwMyJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=e42a76287cbcd007",
+  "full": "https://www.moma.org/media/W1siZiIsIjIxNjUwMyJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=e42a76287cbcd007",
+  "link": "https://www.moma.org/collection/works/89140",
+  "file_page": "https://www.moma.org/collection/works/89140",
+  "license": "Image from MoMA, rights not checked",
+  "credit": "Malick Sidibé"
+ },
+ "The Problem We All Live With": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/e/ed/The-problem-we-all-live-with-norman-rockwell.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/e/ed/The-problem-we-all-live-with-norman-rockwell.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Problem_We_All_Live_With",
+  "file_page": "https://en.wikipedia.org/wiki/File:The-problem-we-all-live-with-norman-rockwell.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Norman Rockwell"
+ },
+ "Reborn Sounds of Childhood Dreams I": {
+  "thumb": "https://uploads8.wikiart.org/images/ibrahim-salahi/reborn-sounds-of-childhood-dreams-i-1965.jpg",
+  "full": "https://uploads8.wikiart.org/images/ibrahim-salahi/reborn-sounds-of-childhood-dreams-i-1965.jpg",
+  "link": "https://www.wikiart.org/en/ibrahim-el-salahi",
+  "file_page": "https://www.wikiart.org/en/ibrahim-el-salahi",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Ibrahim El-Salahi"
+ },
+ "A Bigger Splash": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/5/53/Hockney%2C_A_Bigger_Splash.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/5/53/Hockney%2C_A_Bigger_Splash.jpg",
+  "link": "https://en.wikipedia.org/wiki/A_Bigger_Splash",
+  "file_page": "https://en.wikipedia.org/wiki/File:Hockney%2C_A_Bigger_Splash.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "David Hockney"
+ },
+ "American People Series #20: Die": {
+  "thumb": "https://uploads1.wikiart.org/00333/images/faith-ringgold/american-people-series-20-die-1967.jpg!Large.jpg",
+  "full": "https://uploads1.wikiart.org/00333/images/faith-ringgold/american-people-series-20-die-1967.jpg",
+  "link": "https://www.wikiart.org/en/faith-ringgold",
+  "file_page": "https://www.wikiart.org/en/faith-ringgold",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Faith Ringgold"
+ },
+ "Identical Twins, Roselle, New Jersey": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Identical_Twins%2C_Roselle%2C_New_Jersey%2C_1967_by_Diane_Arbus.jpg/500px-Identical_Twins%2C_Roselle%2C_New_Jersey%2C_1967_by_Diane_Arbus.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Identical_Twins%2C_Roselle%2C_New_Jersey%2C_1967_by_Diane_Arbus.jpg/1280px-Identical_Twins%2C_Roselle%2C_New_Jersey%2C_1967_by_Diane_Arbus.jpg",
+  "link": "https://en.wikipedia.org/wiki/Identical_Twins,_Roselle,_New_Jersey,_1967",
+  "file_page": "https://en.wikipedia.org/wiki/File:Identical_Twins%2C_Roselle%2C_New_Jersey%2C_1967_by_Diane_Arbus.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Diane Arbus"
+ },
+ "Chairman Mao en Route to Anyuan": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/zh/a/ab/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%8E%BB%E5%AE%89%E6%BA%90.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/zh/a/ab/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%8E%BB%E5%AE%89%E6%BA%90.jpg",
+  "link": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%8E%BB%E5%AE%89%E6%BA%90",
+  "file_page": "https://zh.wikipedia.org/wiki/File:%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%8E%BB%E5%AE%89%E6%BA%90.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Liu Chunhua"
+ },
+ "Earthrise": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/500px-NASA-Apollo8-Dec24-Earthrise.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1280px-NASA-Apollo8-Dec24-Earthrise.jpg",
+  "link": "https://en.wikipedia.org/wiki/Earthrise",
+  "file_page": "https://en.wikipedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "William Anders"
+ },
+ "Warlugulong": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0d/Warlugulong_1977.JPG/500px-Warlugulong_1977.JPG",
+  "full": "https://upload.wikimedia.org/wikipedia/en/0/0d/Warlugulong_1977.JPG",
+  "link": "https://en.wikipedia.org/wiki/Warlugulong",
+  "file_page": "https://en.wikipedia.org/wiki/File:Warlugulong_1977.JPG",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Clifford Possum Tjapaltjarri"
+ },
+ "Untitled Film Still #21": {
+  "thumb": "https://www.moma.org/media/W1siZiIsIjQ1MDExOSJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=f5c20ca6438550a2",
+  "full": "https://www.moma.org/media/W1siZiIsIjQ1MDExOSJdLFsicCIsImNvbnZlcnQiLCItcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=f5c20ca6438550a2",
+  "link": "https://www.moma.org/collection/works/56618",
+  "file_page": "https://www.moma.org/collection/works/56618",
+  "license": "Image from MoMA, rights not checked",
+  "credit": "Cindy Sherman"
+ },
+ "Gee's Bend Pieced Quilt": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Pieced_Quilt%2C_c._1979_by_Lucy_Mingo%2C_Gee%27s_Bend%2C_Alabama.JPG/500px-Pieced_Quilt%2C_c._1979_by_Lucy_Mingo%2C_Gee%27s_Bend%2C_Alabama.JPG",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Pieced_Quilt%2C_c._1979_by_Lucy_Mingo%2C_Gee%27s_Bend%2C_Alabama.JPG/1280px-Pieced_Quilt%2C_c._1979_by_Lucy_Mingo%2C_Gee%27s_Bend%2C_Alabama.JPG",
+  "link": "https://en.wikipedia.org/wiki/Quilts_of_Gee%27s_Bend",
+  "file_page": "https://en.wikipedia.org/wiki/File:Pieced_Quilt%2C_c._1979_by_Lucy_Mingo%2C_Gee%27s_Bend%2C_Alabama.JPG",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Lucy Mingo"
+ },
+ "Untitled (Skull)": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/1/11/Untitled-Head-Jean-Michel_Basquiat-1981.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/1/11/Untitled-Head-Jean-Michel_Basquiat-1981.jpg",
+  "link": "https://en.wikipedia.org/wiki/Untitled_(Skull)",
+  "file_page": "https://en.wikipedia.org/wiki/File:Untitled-Head-Jean-Michel_Basquiat-1981.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Jean-Michel Basquiat"
+ },
+ "Mappa": {
+  "thumb": "https://uploads7.wikiart.org/images/alighiero-boetti/mappa-1983.jpg",
+  "full": "https://uploads7.wikiart.org/images/alighiero-boetti/mappa-1983.jpg",
+  "link": "https://www.wikiart.org/en/alighiero-boetti",
+  "file_page": "https://www.wikiart.org/en/alighiero-boetti",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Alighiero Boetti"
+ },
+ "Crack Is Wack": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Crack_Is_Wack_-_2459865421.jpg/500px-Crack_Is_Wack_-_2459865421.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Crack_Is_Wack_-_2459865421.jpg/1280px-Crack_Is_Wack_-_2459865421.jpg",
+  "link": "https://en.wikipedia.org/wiki/Crack_Is_Wack",
+  "file_page": "https://en.wikipedia.org/wiki/File:Crack_Is_Wack_-_2459865421.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Keith Haring"
+ },
+ "Woman on a Bridge #1: Tar Beach": {
+  "thumb": "https://uploads6.wikiart.org/00333/images/faith-ringgold/woman-on-a-bridge-1-of-5-tar-beach-1988.jpg!Large.jpg",
+  "full": "https://uploads6.wikiart.org/00333/images/faith-ringgold/woman-on-a-bridge-1-of-5-tar-beach-1988.jpg",
+  "link": "https://www.wikiart.org/en/faith-ringgold",
+  "file_page": "https://www.wikiart.org/en/faith-ringgold",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Faith Ringgold"
+ },
+ "Untitled (Your Body Is a Battleground)": {
+  "thumb": "https://uploads0.wikiart.org/images/barbara-kruger/untitled-your-body-is-a-battleground-1989.jpg",
+  "full": "https://uploads0.wikiart.org/images/barbara-kruger/untitled-your-body-is-a-battleground-1989.jpg",
+  "link": "https://www.wikiart.org/en/barbara-kruger",
+  "file_page": "https://www.wikiart.org/en/barbara-kruger",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Barbara Kruger"
+ },
+ "Tank Man": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/d/dd/Tank_Man_%28Tiananmen_Square_protester%29.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/d/dd/Tank_Man_%28Tiananmen_Square_protester%29.jpg",
+  "link": "https://en.wikipedia.org/wiki/Tank_Man",
+  "file_page": "https://en.wikipedia.org/wiki/File:Tank_Man_%28Tiananmen_Square_protester%29.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Jeff Widener"
+ },
+ "Earth's Creation": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/e/e4/Earth%27s_Creation_%281994_painting%29_by_Emily_Kame_Kngwarreye.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/e/e4/Earth%27s_Creation_%281994_painting%29_by_Emily_Kame_Kngwarreye.jpg",
+  "link": "https://en.wikipedia.org/wiki/Earth%27s_Creation",
+  "file_page": "https://en.wikipedia.org/wiki/File:Earth%27s_Creation_%281994_painting%29_by_Emily_Kame_Kngwarreye.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Emily Kame Kngwarreye"
+ },
+ "Bloodline: Big Family": {
+  "thumb": "https://uploads2.wikiart.org/images/zhang-xiaogang/bloodline-big-family-1995.jpg!Large.jpg",
+  "full": "https://uploads2.wikiart.org/images/zhang-xiaogang/bloodline-big-family-1995.jpg",
+  "link": "https://www.wikiart.org/en/zhang-xiaogang",
+  "file_page": "https://www.wikiart.org/en/zhang-xiaogang",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Zhang Xiaogang"
+ },
+ "Benefits Supervisor Sleeping": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/9/95/Benefits_Supervisor_Sleeping.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/9/95/Benefits_Supervisor_Sleeping.jpg",
+  "link": "https://en.wikipedia.org/wiki/Benefits_Supervisor_Sleeping",
+  "file_page": "https://en.wikipedia.org/wiki/File:Benefits_Supervisor_Sleeping.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Lucian Freud"
+ },
+ "The Holy Virgin Mary": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_17.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_17.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_17.jpg",
+  "link": "https://en.wikipedia.org/wiki/The_Holy_Virgin_Mary",
+  "file_page": "https://en.wikipedia.org/wiki/File:Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_17.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Chris Ofili"
+ },
+ "Rhein II": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/a/aa/Rhein_II.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/a/aa/Rhein_II.jpg",
+  "link": "https://en.wikipedia.org/wiki/Rhein_II",
+  "file_page": "https://en.wikipedia.org/wiki/File:Rhein_II.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Andreas Gursky"
+ },
+ "Girl with Balloon": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/7/77/Girl_with_balloon.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/7/77/Girl_with_balloon.jpg",
+  "link": "https://en.wikipedia.org/wiki/Girl_with_Balloon",
+  "file_page": "https://en.wikipedia.org/wiki/File:Girl_with_balloon.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Banksy"
+ },
+ "Stadia II": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/c/c6/Stadia_II_Mehretu.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/c/c6/Stadia_II_Mehretu.jpg",
+  "link": "https://en.wikipedia.org/wiki/Stadia_II",
+  "file_page": "https://en.wikipedia.org/wiki/File:Stadia_II_Mehretu.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Julie Mehretu"
+ },
+ "Barack Obama \"Hope\" Poster": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/en/5/55/Barack_Obama_Hope_poster.jpg",
+  "full": "https://upload.wikimedia.org/wikipedia/en/5/55/Barack_Obama_Hope_poster.jpg",
+  "link": "https://en.wikipedia.org/wiki/Barack_Obama_%22Hope%22_poster",
+  "file_page": "https://en.wikipedia.org/wiki/File:Barack_Obama_Hope_poster.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Shepard Fairey"
+ },
+ "Amemo (Mask of Humankind)": {
+  "thumb": "https://uploads6.wikiart.org/00105/images/el-anatsui/amemo-mask-of-humankind-2010.jpg!Large.jpg",
+  "full": "https://uploads6.wikiart.org/00105/images/el-anatsui/amemo-mask-of-humankind-2010.jpg",
+  "link": "https://www.wikiart.org/en/el-anatsui",
+  "file_page": "https://www.wikiart.org/en/el-anatsui",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "El Anatsui"
+ },
+ "School of Beauty, School of Culture": {
+  "thumb": "https://uploads5.wikiart.org/00099/images/kerry-james-marshal/school-of-beauty-school-of-culture-2012-acrylic-and-glitter-on-unstretched-canvas.jpg!Large.jpg",
+  "full": "https://uploads5.wikiart.org/00099/images/kerry-james-marshal/school-of-beauty-school-of-culture-2012-acrylic-and-glitter-on-unstretched-canvas.jpg",
+  "link": "https://www.wikiart.org/en/kerry-james-marshall",
+  "file_page": "https://www.wikiart.org/en/kerry-james-marshall",
+  "license": "Image from WikiArt, rights not checked",
+  "credit": "Kerry James Marshall"
+ },
+ "Théâtre D'opéra Spatial": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.jpg/500px-Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.jpg",
+  "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.jpg/1280px-Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.jpg",
+  "link": "https://en.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_D%27op%C3%A9ra_Spatial",
+  "file_page": "https://en.wikipedia.org/wiki/File:Th%C3%A9%C3%A2tre_D%E2%80%99op%C3%A9ra_Spatial.jpg",
+  "license": "Image from Wikipedia, rights not checked",
+  "credit": "Jason M. Allen"
  }
 }
