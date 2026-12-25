@@ -30,7 +30,7 @@
    },
    "impact": {
     "then": 1.0,
-    "now": 0.64
+    "now": 0.6
    },
    "first_impression": {
     "then": 1.0,
@@ -38,7 +38,7 @@
    },
    "lasting_impact": {
     "then": 1.0,
-    "now": 0.72
+    "now": 0.5
    },
    "aesthetic": {
     "then": 1.0,
@@ -123,7 +123,7 @@
    },
    "impact": {
     "then": 1.0,
-    "now": 0.68
+    "now": 0.7
    },
    "first_impression": {
     "then": 1.0,
@@ -215,16 +215,16 @@
     "now": 0.88
    },
    "impact": {
-    "then": 0.92,
-    "now": 0.76
+    "then": 0.9,
+    "now": 0.8
    },
    "first_impression": {
     "then": 1.0,
     "now": 0.86
    },
    "lasting_impact": {
-    "then": 0.9,
-    "now": 0.84
+    "then": 0.92,
+    "now": 0.9
    },
    "aesthetic": {
     "then": 0.99,
@@ -308,16 +308,16 @@
     "now": 0.55
    },
    "impact": {
-    "then": 0.76,
-    "now": 0.2
+    "then": 0.5,
+    "now": 0.15
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.24
    },
    "lasting_impact": {
-    "then": 0.64,
-    "now": 0.36
+    "then": 0.6,
+    "now": 0.3
    },
    "aesthetic": {
     "then": 0.9,
@@ -402,7 +402,7 @@
    },
    "impact": {
     "then": 0.9,
-    "now": 0.86
+    "now": 0.85
    },
    "first_impression": {
     "then": 0.98,
@@ -495,7 +495,7 @@
    },
    "impact": {
     "then": 0.8,
-    "now": 0.82
+    "now": 0.8
    },
    "first_impression": {
     "then": 0.96,
@@ -503,7 +503,7 @@
    },
    "lasting_impact": {
     "then": 0.76,
-    "now": 0.86
+    "now": 0.85
    },
    "aesthetic": {
     "then": 0.97,
@@ -584,11 +584,11 @@
    },
    "hype": {
     "then": 0.85,
-    "now": 0.25
+    "now": 0.2
    },
    "impact": {
-    "then": 0.56,
-    "now": 0.15
+    "then": 0.5,
+    "now": 0.1
    },
    "first_impression": {
     "then": 0.8,
@@ -596,7 +596,7 @@
    },
    "lasting_impact": {
     "then": 0.52,
-    "now": 0.1
+    "now": 0.2
    },
    "aesthetic": {
     "then": 0.92,
@@ -680,8 +680,8 @@
     "now": 0.74
    },
    "impact": {
-    "then": 0.44,
-    "now": 0.24
+    "then": 0.3,
+    "now": 0.25
    },
    "first_impression": {
     "then": 0.84,
@@ -689,7 +689,7 @@
    },
    "lasting_impact": {
     "then": 0.4,
-    "now": 0.44
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.82,
@@ -774,15 +774,15 @@
    },
    "impact": {
     "then": 0.94,
-    "now": 0.6
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.8,
-    "now": 0.16
+    "now": 0.1
    },
    "lasting_impact": {
-    "then": 0.92,
-    "now": 0.64
+    "then": 0.95,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.9,
@@ -866,16 +866,16 @@
     "now": 0.65
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.16
+    "then": 0.35,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.8,
     "now": 0.44
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.32
+    "then": 0.25,
+    "now": 0.5
    },
    "aesthetic": {
     "then": 0.9,
@@ -959,16 +959,16 @@
     "now": 0.4
    },
    "impact": {
-    "then": 0.36,
-    "now": 0.25
+    "then": 0.3,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.3,
-    "now": -0.2
+    "now": 0.0
    },
    "lasting_impact": {
     "then": 0.44,
-    "now": 0.1
+    "now": 0.2
    },
    "aesthetic": {
     "then": 0.7,
@@ -1052,7 +1052,7 @@
     "now": 0.48
    },
    "impact": {
-    "then": 0.24,
+    "then": 0.25,
     "now": 0.2
    },
    "first_impression": {
@@ -1060,8 +1060,8 @@
     "now": 0.56
    },
    "lasting_impact": {
-    "then": 0.1,
-    "now": 0.2
+    "then": 0.05,
+    "now": 0.35
    },
    "aesthetic": {
     "then": 0.92,
@@ -1145,8 +1145,8 @@
     "now": 0.65
    },
    "impact": {
-    "then": 0.15,
-    "now": 0.1
+    "then": 0.1,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.7,
@@ -1154,7 +1154,7 @@
    },
    "lasting_impact": {
     "then": 0.0,
-    "now": 0.2
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.9,
@@ -1238,16 +1238,16 @@
     "now": 0.76
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.36
+    "then": 0.0,
+    "now": 0.4
    },
    "first_impression": {
     "then": 0.6,
     "now": 0.44
    },
    "lasting_impact": {
-    "then": 0.36,
-    "now": 0.5
+    "then": 0.25,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.82,
@@ -1328,19 +1328,19 @@
    },
    "hype": {
     "then": 0.92,
-    "now": 0.62
+    "now": 0.68
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.28
+    "then": 0.6,
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.92,
     "now": 0.84
    },
    "lasting_impact": {
-    "then": 0.3,
-    "now": 0.4
+    "then": 0.35,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.93,
@@ -1424,16 +1424,16 @@
     "now": 0.82
    },
    "impact": {
-    "then": 0.64,
-    "now": 0.32
+    "then": 0.65,
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.94,
     "now": 0.76
    },
    "lasting_impact": {
-    "then": 0.36,
-    "now": 0.4
+    "then": 0.55,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.92,
@@ -1514,19 +1514,19 @@
    },
    "hype": {
     "then": 0.75,
-    "now": 0.55
+    "now": 0.38
    },
    "impact": {
     "then": 0.6,
-    "now": 0.24
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.7,
     "now": 0.44
    },
    "lasting_impact": {
-    "then": 0.48,
-    "now": 0.32
+    "then": 0.55,
+    "now": 0.45
    },
    "aesthetic": {
     "then": 0.88,
@@ -1603,23 +1603,23 @@
    },
    "message": {
     "then": 0.9,
-    "now": 0.65
+    "now": 0.6
    },
    "hype": {
     "then": 0.92,
     "now": 0.62
    },
    "impact": {
-    "then": 0.44,
-    "now": 0.04
+    "then": 0.55,
+    "now": 0.3
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.12
    },
    "lasting_impact": {
-    "then": 0.32,
-    "now": 0.2
+    "then": 0.4,
+    "now": 0.5
    },
    "aesthetic": {
     "then": 0.88,
@@ -1699,12 +1699,12 @@
     "now": 0.74
    },
    "hype": {
-    "then": 0.3,
+    "then": 0.05,
     "now": 0.52
    },
    "impact": {
-    "then": 0.02,
-    "now": 0.2
+    "then": 0.0,
+    "now": 0.25
    },
    "first_impression": {
     "then": 0.6,
@@ -1712,7 +1712,7 @@
    },
    "lasting_impact": {
     "then": 0.0,
-    "now": 0.08
+    "now": 0.35
    },
    "aesthetic": {
     "then": 0.75,
@@ -1796,16 +1796,16 @@
     "now": 0.85
    },
    "impact": {
-    "then": 0.84,
-    "now": 0.86
+    "then": 0.95,
+    "now": 0.85
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.7
    },
    "lasting_impact": {
-    "then": 0.92,
-    "now": 0.9
+    "then": 0.95,
+    "now": 0.95
    },
    "aesthetic": {
     "then": 0.97,
@@ -1889,16 +1889,16 @@
     "now": 0.38
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.15
+    "then": 0.05,
+    "now": 0.25
    },
    "first_impression": {
     "then": 0.7,
     "now": 0.36
    },
    "lasting_impact": {
-    "then": 0.1,
-    "now": 0.05
+    "then": 0.05,
+    "now": 0.4
    },
    "aesthetic": {
     "then": 0.85,
@@ -1979,11 +1979,11 @@
    },
    "hype": {
     "then": 0.55,
-    "now": 0.28
+    "now": 0.15
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.1
+    "then": 0.25,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.7,
@@ -1991,7 +1991,7 @@
    },
    "lasting_impact": {
     "then": 0.1,
-    "now": 0.05
+    "now": 0.4
    },
    "aesthetic": {
     "then": 0.86,
@@ -2076,7 +2076,7 @@
    },
    "impact": {
     "then": 0.3,
-    "now": 0.36
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.9,
@@ -2084,7 +2084,7 @@
    },
    "lasting_impact": {
     "then": 0.3,
-    "now": 0.55
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.94,
@@ -2168,8 +2168,8 @@
     "now": 0.65
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.16
+    "then": 0.05,
+    "now": 0.3
    },
    "first_impression": {
     "then": 0.76,
@@ -2177,7 +2177,7 @@
    },
    "lasting_impact": {
     "then": 0.15,
-    "now": 0.24
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.85,
@@ -2261,16 +2261,16 @@
     "now": 0.55
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.1
+    "then": 0.15,
+    "now": 0.3
    },
    "first_impression": {
     "then": 0.8,
     "now": 0.84
    },
    "lasting_impact": {
-    "then": 0.1,
-    "now": 0.25
+    "then": 0.3,
+    "now": 0.6
    },
    "aesthetic": {
     "then": 0.8,
@@ -2354,16 +2354,16 @@
     "now": 0.5
    },
    "impact": {
-    "then": 0.4,
-    "now": 0.36
+    "then": 0.55,
+    "now": 0.4
    },
    "first_impression": {
     "then": 0.7,
     "now": 0.5
    },
    "lasting_impact": {
-    "then": 0.5,
-    "now": 0.4
+    "then": 0.75,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.9,
@@ -2447,16 +2447,16 @@
     "now": 0.65
    },
    "impact": {
-    "then": 0.44,
-    "now": 0.36
+    "then": 0.55,
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.8,
     "now": 0.6
    },
    "lasting_impact": {
-    "then": 0.44,
-    "now": 0.44
+    "then": 0.7,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.84,
@@ -2540,16 +2540,16 @@
     "now": 0.55
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.48
+    "then": 0.65,
+    "now": 0.5
    },
    "first_impression": {
     "then": 0.7,
     "now": 0.56
    },
    "lasting_impact": {
-    "then": 0.7,
-    "now": 0.6
+    "then": 0.75,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.78,
@@ -2626,23 +2626,23 @@
    },
    "message": {
     "then": 0.82,
-    "now": 0.55
+    "now": 0.35
    },
    "hype": {
     "then": 0.65,
-    "now": 0.22
+    "now": 0.2
    },
    "impact": {
-    "then": 0.2,
+    "then": 0.45,
     "now": 0.1
    },
    "first_impression": {
     "then": 0.4,
-    "now": -0.25
+    "now": -0.1
    },
    "lasting_impact": {
-    "then": 0.2,
-    "now": 0.1
+    "then": 0.4,
+    "now": 0.25
    },
    "aesthetic": {
     "then": 0.74,
@@ -2726,8 +2726,8 @@
     "now": 0.3
    },
    "impact": {
-    "then": 0.2,
-    "now": 0.15
+    "then": 0.3,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.8,
@@ -2735,7 +2735,7 @@
    },
    "lasting_impact": {
     "then": 0.15,
-    "now": 0.2
+    "now": 0.45
    },
    "aesthetic": {
     "then": 0.85,
@@ -2819,16 +2819,16 @@
     "now": 0.48
    },
    "impact": {
-    "then": 0.2,
-    "now": 0.1
+    "then": 0.4,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.48
    },
    "lasting_impact": {
-    "then": 0.3,
-    "now": 0.24
+    "then": 0.35,
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.9,
@@ -2912,16 +2912,16 @@
     "now": 0.38
    },
    "impact": {
-    "then": 0.44,
-    "now": 0.16
+    "then": 0.55,
+    "now": 0.35
    },
    "first_impression": {
     "then": 0.6,
     "now": 0.32
    },
    "lasting_impact": {
-    "then": 0.5,
-    "now": 0.36
+    "then": 0.65,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.8,
@@ -2998,23 +2998,23 @@
    },
    "message": {
     "then": 0.62,
-    "now": 0.52
+    "now": 0.4
    },
    "hype": {
     "then": 0.6,
     "now": 0.8
    },
    "impact": {
-    "then": 0.16,
-    "now": 0.4
+    "then": 0.45,
+    "now": 0.6
    },
    "first_impression": {
     "then": 0.94,
     "now": 0.8
    },
    "lasting_impact": {
-    "then": 0.36,
-    "now": 0.52
+    "then": 0.55,
+    "now": 0.85
    },
    "aesthetic": {
     "then": 0.95,
@@ -3098,7 +3098,7 @@
     "now": 0.72
    },
    "impact": {
-    "then": 0.1,
+    "then": 0.3,
     "now": 0.1
    },
    "first_impression": {
@@ -3106,8 +3106,8 @@
     "now": 0.52
    },
    "lasting_impact": {
-    "then": 0.2,
-    "now": 0.24
+    "then": 0.3,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.85,
@@ -3187,20 +3187,20 @@
     "now": 0.72
    },
    "hype": {
-    "then": 0.65,
-    "now": 0.45
+    "then": 0.55,
+    "now": 0.55
    },
    "impact": {
-    "then": 0.84,
-    "now": 0.5
+    "then": 0.8,
+    "now": 0.65
    },
    "first_impression": {
     "then": 0.76,
     "now": 0.3
    },
    "lasting_impact": {
-    "then": 0.84,
-    "now": 0.6
+    "then": 0.85,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.92,
@@ -3285,15 +3285,15 @@
    },
    "impact": {
     "then": 0.1,
-    "now": 0.4
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.64,
     "now": 0.52
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.64
+    "then": 0.35,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.62,
@@ -3377,16 +3377,16 @@
     "now": 0.45
    },
    "impact": {
-    "then": 0.4,
-    "now": 0.3
+    "then": 0.7,
+    "now": 0.4
    },
    "first_impression": {
-    "then": 0.56,
-    "now": 0.04
+    "then": 0.65,
+    "now": 0.15
    },
    "lasting_impact": {
-    "then": 0.6,
-    "now": 0.4
+    "then": 0.75,
+    "now": 0.6
    },
    "aesthetic": {
     "then": 0.82,
@@ -3459,7 +3459,7 @@
   "scores": {
    "originality": {
     "then": 0.5,
-    "now": 0.45
+    "now": 0.3
    },
    "message": {
     "then": 0.65,
@@ -3470,16 +3470,16 @@
     "now": 0.68
    },
    "impact": {
-    "then": 0.3,
-    "now": 0.0
+    "then": 0.2,
+    "now": 0.08
    },
    "first_impression": {
     "then": 0.76,
     "now": 0.44
    },
    "lasting_impact": {
-    "then": 0.16,
-    "now": 0.1
+    "then": 0.3,
+    "now": 0.35
    },
    "aesthetic": {
     "then": 0.82,
@@ -3563,16 +3563,16 @@
     "now": 0.55
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.4
+    "then": 0.15,
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.6,
     "now": 0.56
    },
    "lasting_impact": {
-    "then": 0.36,
-    "now": 0.44
+    "then": 0.45,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.7,
@@ -3644,7 +3644,7 @@
   "credit": "Unknown authorUnknown author",
   "scores": {
    "originality": {
-    "then": 0.45,
+    "then": 0.4,
     "now": 0.72
    },
    "message": {
@@ -3661,11 +3661,11 @@
    },
    "first_impression": {
     "then": 0.2,
-    "now": -0.1
+    "now": 0.0
    },
    "lasting_impact": {
     "then": 0.1,
-    "now": 0.25
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.55,
@@ -3746,19 +3746,19 @@
    },
    "hype": {
     "then": 0.4,
-    "now": 0.22
+    "now": 0.18
    },
    "impact": {
-    "then": 0.2,
-    "now": 0.15
+    "then": 0.45,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.44,
     "now": 0.16
    },
    "lasting_impact": {
-    "then": 0.2,
-    "now": 0.15
+    "then": 0.25,
+    "now": 0.4
    },
    "aesthetic": {
     "then": 0.68,
@@ -3842,16 +3842,16 @@
     "now": 0.72
    },
    "impact": {
-    "then": 0.94,
-    "now": 0.84
+    "then": 0.97,
+    "now": 0.8
    },
    "first_impression": {
     "then": 0.92,
     "now": 0.64
    },
    "lasting_impact": {
-    "then": 0.94,
-    "now": 0.88
+    "then": 0.97,
+    "now": 0.95
    },
    "aesthetic": {
     "then": 0.9,
@@ -3935,16 +3935,16 @@
     "now": 0.45
    },
    "impact": {
-    "then": 0.64,
-    "now": 0.24
+    "then": 0.75,
+    "now": 0.2
    },
    "first_impression": {
     "then": 0.88,
     "now": 0.36
    },
    "lasting_impact": {
-    "then": 0.44,
-    "now": 0.24
+    "then": 0.7,
+    "now": 0.5
    },
    "aesthetic": {
     "then": 0.92,
@@ -4028,16 +4028,16 @@
     "now": 0.15
    },
    "impact": {
-    "then": 0.25,
-    "now": 0.05
+    "then": 0.35,
+    "now": 0.08
    },
    "first_impression": {
-    "then": -0.1,
-    "now": -0.4
+    "then": 0.15,
+    "now": -0.15
    },
    "lasting_impact": {
-    "then": 0.36,
-    "now": 0.1
+    "then": 0.55,
+    "now": 0.3
    },
    "aesthetic": {
     "then": 0.65,
@@ -4121,16 +4121,16 @@
     "now": 0.58
    },
    "impact": {
-    "then": 0.4,
-    "now": 0.32
+    "then": 0.75,
+    "now": 0.4
    },
    "first_impression": {
     "then": 0.64,
     "now": 0.44
    },
    "lasting_impact": {
-    "then": 0.6,
-    "now": 0.52
+    "then": 0.8,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.85,
@@ -4214,16 +4214,16 @@
     "now": 0.62
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.1
+    "then": 0.05,
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.64
    },
    "lasting_impact": {
-    "then": 0.24,
-    "now": 0.36
+    "then": 0.15,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.93,
@@ -4307,7 +4307,7 @@
     "now": 0.84
    },
    "impact": {
-    "then": 0.7,
+    "then": 0.75,
     "now": 0.7
    },
    "first_impression": {
@@ -4315,8 +4315,8 @@
     "now": 0.76
    },
    "lasting_impact": {
-    "then": 0.76,
-    "now": 0.8
+    "then": 0.85,
+    "now": 0.9
    },
    "aesthetic": {
     "then": 0.9,
@@ -4396,20 +4396,20 @@
     "now": 0.45
    },
    "hype": {
-    "then": 0.65,
-    "now": 0.2
+    "then": 0.55,
+    "now": 0.15
    },
    "impact": {
-    "then": 0.1,
-    "now": 0.1
+    "then": 0.2,
+    "now": 0.05
    },
    "first_impression": {
     "then": 0.6,
-    "now": -0.1
+    "now": 0.05
    },
    "lasting_impact": {
     "then": 0.15,
-    "now": 0.1
+    "now": 0.2
    },
    "aesthetic": {
     "then": 0.8,
@@ -4493,16 +4493,16 @@
     "now": 0.97
    },
    "impact": {
-    "then": 0.3,
-    "now": 0.76
+    "then": 0.5,
+    "now": 0.8
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.86
    },
    "lasting_impact": {
-    "then": 0.6,
-    "now": 0.88
+    "then": 0.45,
+    "now": 0.9
    },
    "aesthetic": {
     "then": 0.94,
@@ -4583,19 +4583,19 @@
    },
    "hype": {
     "then": 0.55,
-    "now": 0.25
+    "now": 0.2
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.1
+    "then": 0.65,
+    "now": 0.3
    },
    "first_impression": {
     "then": 0.36,
     "now": 0.04
    },
    "lasting_impact": {
-    "then": 0.44,
-    "now": 0.24
+    "then": 0.65,
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.72,
@@ -4680,7 +4680,7 @@
    },
    "impact": {
     "then": 0.1,
-    "now": 0.3
+    "now": 0.4
    },
    "first_impression": {
     "then": 0.8,
@@ -4688,7 +4688,7 @@
    },
    "lasting_impact": {
     "then": 0.2,
-    "now": 0.25
+    "now": 0.5
    },
    "aesthetic": {
     "then": 0.92,
@@ -4773,15 +4773,15 @@
    },
    "impact": {
     "then": 0.1,
-    "now": 0.36
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.7
    },
    "lasting_impact": {
-    "then": 0.2,
-    "now": 0.6
+    "then": 0.15,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.82,
@@ -4865,16 +4865,16 @@
     "now": 1.0
    },
    "impact": {
-    "then": 0.7,
-    "now": 0.96
+    "then": 0.8,
+    "now": 0.95
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.64
    },
    "lasting_impact": {
-    "then": 0.84,
-    "now": 0.98
+    "then": 0.95,
+    "now": 0.99
    },
    "aesthetic": {
     "then": 0.95,
@@ -4958,7 +4958,7 @@
     "now": 0.52
    },
    "impact": {
-    "then": 0.8,
+    "then": 0.85,
     "now": 0.4
    },
    "first_impression": {
@@ -4966,8 +4966,8 @@
     "now": 0.2
    },
    "lasting_impact": {
-    "then": 0.64,
-    "now": 0.4
+    "then": 0.75,
+    "now": 0.6
    },
    "aesthetic": {
     "then": 0.9,
@@ -5051,16 +5051,16 @@
     "now": 0.99
    },
    "impact": {
-    "then": 0.9,
-    "now": 0.96
+    "then": 0.97,
+    "now": 0.95
    },
    "first_impression": {
     "then": 0.98,
     "now": 0.9
    },
    "lasting_impact": {
-    "then": 0.94,
-    "now": 0.96
+    "then": 0.97,
+    "now": 0.97
    },
    "aesthetic": {
     "then": 0.96,
@@ -5144,16 +5144,16 @@
     "now": 0.92
    },
    "impact": {
-    "then": 0.84,
-    "now": 0.8
+    "then": 0.85,
+    "now": 0.75
    },
    "first_impression": {
     "then": 0.9,
     "now": 0.76
    },
    "lasting_impact": {
-    "then": 0.86,
-    "now": 0.84
+    "then": 0.92,
+    "now": 0.88
    },
    "aesthetic": {
     "then": 0.95,
@@ -5237,7 +5237,7 @@
     "now": 0.28
    },
    "impact": {
-    "then": 0.4,
+    "then": 0.55,
     "now": 0.2
    },
    "first_impression": {
@@ -5245,8 +5245,8 @@
     "now": 0.6
    },
    "lasting_impact": {
-    "then": 0.3,
-    "now": 0.1
+    "then": 0.2,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.94,
@@ -5283,8 +5283,8 @@
     "now": "The detail rewards, but overwhelms at first."
    },
    "lasting_impact": {
-    "then": "The manuscript stayed private.",
-    "now": "It is a summit of Persian painting."
+    "then": "It guided few artists beyond the court.",
+    "now": "It remains a summit of Persian painting."
    },
    "aesthetic": {
     "then": "The beauty was extraordinary.",
@@ -5330,16 +5330,16 @@
     "now": 0.58
    },
    "impact": {
-    "then": 0.2,
-    "now": 0.16
+    "then": 0.3,
+    "now": 0.5
    },
    "first_impression": {
     "then": 0.64,
     "now": 0.5
    },
    "lasting_impact": {
-    "then": 0.1,
-    "now": 0.3
+    "then": 0.45,
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.75,
@@ -5419,20 +5419,20 @@
     "now": 0.72
    },
    "hype": {
-    "then": 0.5,
+    "then": 0.4,
     "now": 0.78
    },
    "impact": {
     "then": 0.4,
-    "now": 0.52
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.76,
     "now": 0.84
    },
    "lasting_impact": {
-    "then": 0.64,
-    "now": 0.64
+    "then": 0.7,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.9,
@@ -5516,8 +5516,8 @@
     "now": 0.18
    },
    "impact": {
-    "then": 0.2,
-    "now": 0.1
+    "then": 0.15,
+    "now": 0.05
    },
    "first_impression": {
     "then": 0.64,
@@ -5525,7 +5525,7 @@
    },
    "lasting_impact": {
     "then": 0.15,
-    "now": 0.1
+    "now": 0.3
    },
    "aesthetic": {
     "then": 0.8,
@@ -5609,7 +5609,7 @@
     "now": 0.72
    },
    "impact": {
-    "then": 0.92,
+    "then": 0.95,
     "now": 0.8
    },
    "first_impression": {
@@ -5617,8 +5617,8 @@
     "now": 0.72
    },
    "lasting_impact": {
-    "then": 0.84,
-    "now": 0.8
+    "then": 0.9,
+    "now": 0.85
    },
    "aesthetic": {
     "then": 0.86,
@@ -5703,15 +5703,15 @@
    },
    "impact": {
     "then": 0.15,
-    "now": 0.32
+    "now": 0.5
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.88
    },
    "lasting_impact": {
-    "then": 0.36,
-    "now": 0.48
+    "then": 0.15,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.75,
@@ -5795,16 +5795,16 @@
     "now": 0.94
    },
    "impact": {
-    "then": 0.2,
-    "now": 0.64
+    "then": 0.15,
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.76,
     "now": 0.7
    },
    "lasting_impact": {
-    "then": 0.7,
-    "now": 0.82
+    "then": 0.75,
+    "now": 0.88
    },
    "aesthetic": {
     "then": 0.85,
@@ -5888,16 +5888,16 @@
     "now": 0.86
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.84
+    "then": 0.6,
+    "now": 0.9
    },
    "first_impression": {
     "then": 0.76,
     "now": 0.6
    },
    "lasting_impact": {
-    "then": 0.86,
-    "now": 0.88
+    "then": 0.9,
+    "now": 0.95
    },
    "aesthetic": {
     "then": 0.9,
@@ -5969,7 +5969,7 @@
   "credit": "Johannes Vermeer",
   "scores": {
    "originality": {
-    "then": 0.6,
+    "then": 0.5,
     "now": 0.68
    },
    "message": {
@@ -5982,15 +5982,15 @@
    },
    "impact": {
     "then": 0.0,
-    "now": 0.44
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.4,
     "now": 0.84
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.72
+    "then": 0.0,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.88,
@@ -6071,19 +6071,19 @@
    },
    "hype": {
     "then": 0.5,
-    "now": 0.45
+    "now": 0.4
    },
    "impact": {
-    "then": 0.24,
-    "now": 0.1
+    "then": 0.55,
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.7,
     "now": 0.56
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.28
+    "then": 0.6,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.92,
@@ -6167,8 +6167,8 @@
     "now": 0.28
    },
    "impact": {
-    "then": 0.2,
-    "now": 0.2
+    "then": 0.3,
+    "now": 0.1
    },
    "first_impression": {
     "then": 0.44,
@@ -6176,7 +6176,7 @@
    },
    "lasting_impact": {
     "then": 0.2,
-    "now": 0.2
+    "now": 0.35
    },
    "aesthetic": {
     "then": 0.76,
@@ -6260,16 +6260,16 @@
     "now": 0.75
    },
    "impact": {
-    "then": 0.05,
-    "now": 0.1
+    "then": 0.1,
+    "now": 0.25
    },
    "first_impression": {
     "then": 0.64,
     "now": 0.6
    },
    "lasting_impact": {
-    "then": 0.1,
-    "now": 0.24
+    "then": 0.15,
+    "now": 0.45
    },
    "aesthetic": {
     "then": 0.85,
@@ -6353,16 +6353,16 @@
     "now": 0.72
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.44
+    "then": 0.7,
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.86,
     "now": 0.7
    },
    "lasting_impact": {
-    "then": 0.6,
-    "now": 0.52
+    "then": 0.7,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.78,
@@ -6442,20 +6442,20 @@
     "now": 0.97
    },
    "hype": {
-    "then": 0.45,
+    "then": 0.3,
     "now": 0.78
    },
    "impact": {
-    "then": 0.3,
-    "now": 0.76
+    "then": 0.2,
+    "now": 0.9
    },
    "first_impression": {
     "then": 0.88,
     "now": 0.84
    },
    "lasting_impact": {
-    "then": 0.8,
-    "now": 0.8
+    "then": 0.85,
+    "now": 0.93
    },
    "aesthetic": {
     "then": 0.72,
@@ -6540,22 +6540,22 @@
    },
    "impact": {
     "then": 0.05,
-    "now": 0.5
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.5,
     "now": 0.72
    },
    "lasting_impact": {
-    "then": 0.3,
-    "now": 0.64
+    "then": 0.1,
+    "now": 0.75
    },
    "aesthetic": {
     "then": 0.78,
     "now": 0.86
    },
    "skill": {
-    "then": 0.75,
+    "then": 0.68,
     "now": 0.7
    },
    "human_value": {
@@ -6632,16 +6632,16 @@
     "now": 0.76
    },
    "impact": {
-    "then": 0.56,
-    "now": 0.48
+    "then": 0.8,
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.92,
     "now": 0.76
    },
    "lasting_impact": {
-    "then": 0.6,
-    "now": 0.54
+    "then": 0.8,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.82,
@@ -6725,16 +6725,16 @@
     "now": 0.99
    },
    "impact": {
-    "then": 0.6,
-    "now": 0.86
+    "then": 0.7,
+    "now": 0.95
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.92
    },
    "lasting_impact": {
-    "then": 0.8,
-    "now": 0.9
+    "then": 0.85,
+    "now": 0.95
    },
    "aesthetic": {
     "then": 0.92,
@@ -6814,20 +6814,20 @@
     "now": 0.45
    },
    "hype": {
-    "then": 0.9,
+    "then": 0.92,
     "now": 0.4
    },
    "impact": {
     "then": 0.9,
-    "now": 0.6
+    "now": 0.85
    },
    "first_impression": {
     "then": 0.8,
     "now": -0.2
    },
    "lasting_impact": {
-    "then": 0.84,
-    "now": 0.64
+    "then": 0.95,
+    "now": 0.9
    },
    "aesthetic": {
     "then": 0.3,
@@ -6911,16 +6911,16 @@
     "now": 0.62
    },
    "impact": {
-    "then": 0.3,
-    "now": 0.44
+    "then": 0.4,
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.64,
     "now": 0.6
    },
    "lasting_impact": {
-    "then": 0.44,
-    "now": 0.48
+    "then": 0.65,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.86,
@@ -7004,7 +7004,7 @@
     "now": 0.68
    },
    "impact": {
-    "then": 0.24,
+    "then": 0.5,
     "now": 0.2
    },
    "first_impression": {
@@ -7012,8 +7012,8 @@
     "now": 0.3
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.32
+    "then": 0.6,
+    "now": 0.45
    },
    "aesthetic": {
     "then": 0.72,
@@ -7097,16 +7097,16 @@
     "now": 0.7
    },
    "impact": {
-    "then": 0.8,
-    "now": 0.72
+    "then": 0.9,
+    "now": 0.8
    },
    "first_impression": {
     "then": -0.5,
     "now": 0.4
    },
    "lasting_impact": {
-    "then": 0.8,
-    "now": 0.7
+    "then": 0.92,
+    "now": 0.88
    },
    "aesthetic": {
     "then": 0.55,
@@ -7190,16 +7190,16 @@
     "now": 0.82
    },
    "impact": {
-    "then": 0.76,
-    "now": 0.8
+    "then": 0.85,
+    "now": 0.85
    },
    "first_impression": {
     "then": -0.3,
     "now": 0.2
    },
    "lasting_impact": {
-    "then": 0.84,
-    "now": 0.8
+    "then": 0.93,
+    "now": 0.9
    },
    "aesthetic": {
     "then": 0.5,
@@ -7283,7 +7283,7 @@
     "now": 0.86
    },
    "impact": {
-    "then": 0.6,
+    "then": 0.75,
     "now": 0.6
    },
    "first_impression": {
@@ -7291,8 +7291,8 @@
     "now": 0.6
    },
    "lasting_impact": {
-    "then": 0.64,
-    "now": 0.64
+    "then": 0.75,
+    "now": 0.72
    },
    "aesthetic": {
     "then": 0.78,
@@ -7384,7 +7384,7 @@
     "now": 0.94
    },
    "lasting_impact": {
-    "then": 0.6,
+    "then": 0.0,
     "now": 0.92
    },
    "aesthetic": {
@@ -7469,16 +7469,16 @@
     "now": 0.62
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.36
+    "then": 0.7,
+    "now": 0.6
    },
    "first_impression": {
     "then": 0.8,
     "now": 0.44
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.32
+    "then": 0.65,
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.75,
@@ -7562,16 +7562,16 @@
     "now": 0.98
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.84
+    "then": 0.55,
+    "now": 0.85
    },
    "first_impression": {
     "then": 0.84,
     "now": 0.88
    },
    "lasting_impact": {
-    "then": 0.8,
-    "now": 0.88
+    "then": 0.85,
+    "now": 0.9
    },
    "aesthetic": {
     "then": 0.45,
@@ -7655,16 +7655,16 @@
     "now": 0.52
    },
    "impact": {
-    "then": 0.15,
-    "now": 0.08
+    "then": 0.2,
+    "now": 0.15
    },
    "first_impression": {
     "then": 0.5,
     "now": 0.36
    },
    "lasting_impact": {
-    "then": 0.24,
-    "now": 0.2
+    "then": 0.55,
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.68,
@@ -7749,7 +7749,7 @@
    },
    "impact": {
     "then": 0.0,
-    "now": 0.2
+    "now": 0.3
    },
    "first_impression": {
     "then": 0.36,
@@ -7757,7 +7757,7 @@
    },
    "lasting_impact": {
     "then": 0.1,
-    "now": 0.2
+    "now": 0.45
    },
    "aesthetic": {
     "then": 0.58,
@@ -7841,7 +7841,7 @@
     "now": 0.92
    },
    "impact": {
-    "then": 0.2,
+    "then": 0.4,
     "now": 0.4
    },
    "first_impression": {
@@ -7849,8 +7849,8 @@
     "now": 0.84
    },
    "lasting_impact": {
-    "then": 0.44,
-    "now": 0.64
+    "then": 0.55,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.95,
@@ -7935,7 +7935,7 @@
    },
    "impact": {
     "then": 0.0,
-    "now": 0.1
+    "now": 0.3
    },
    "first_impression": {
     "then": 0.6,
@@ -7943,7 +7943,7 @@
    },
    "lasting_impact": {
     "then": 0.0,
-    "now": 0.32
+    "now": 0.5
    },
    "aesthetic": {
     "then": 0.78,
@@ -8027,16 +8027,16 @@
     "now": 0.72
    },
    "impact": {
-    "then": 0.7,
-    "now": 0.8
+    "then": 0.75,
+    "now": 0.85
    },
    "first_impression": {
     "then": -0.2,
     "now": -0.2
    },
    "lasting_impact": {
-    "then": 0.84,
-    "now": 0.76
+    "then": 0.9,
+    "now": 0.88
    },
    "aesthetic": {
     "then": 0.08,
@@ -8120,16 +8120,16 @@
     "now": 0.55
    },
    "impact": {
-    "then": 0.4,
-    "now": 0.3
+    "then": 0.55,
+    "now": 0.4
    },
    "first_impression": {
     "then": 0.36,
     "now": 0.24
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.32
+    "then": 0.55,
+    "now": 0.45
    },
    "aesthetic": {
     "then": 0.68,
@@ -8213,16 +8213,16 @@
     "now": 0.74
    },
    "impact": {
-    "then": 0.5,
-    "now": 0.7
+    "then": 0.6,
+    "now": 0.75
    },
    "first_impression": {
     "then": 0.0,
-    "now": -0.1
+    "now": 0.2
    },
    "lasting_impact": {
-    "then": 0.7,
-    "now": 0.68
+    "then": 0.75,
+    "now": 0.78
    },
    "aesthetic": {
     "then": 0.55,
@@ -8306,16 +8306,16 @@
     "now": 0.9
    },
    "impact": {
-    "then": 0.35,
-    "now": 0.24
+    "then": 0.4,
+    "now": 0.3
    },
    "first_impression": {
     "then": 0.44,
     "now": 0.5
    },
    "lasting_impact": {
-    "then": 0.2,
-    "now": 0.48
+    "then": 0.35,
+    "now": 0.6
    },
    "aesthetic": {
     "then": 0.45,
@@ -8399,16 +8399,16 @@
     "now": 0.8
    },
    "impact": {
-    "then": 0.4,
-    "now": 0.44
+    "then": 0.75,
+    "now": 0.7
    },
    "first_impression": {
     "then": 0.88,
     "now": 0.8
    },
    "lasting_impact": {
-    "then": 0.64,
-    "now": 0.6
+    "then": 0.75,
+    "now": 0.8
    },
    "aesthetic": {
     "then": 0.68,
@@ -8492,16 +8492,16 @@
     "now": 0.93
    },
    "impact": {
-    "then": 0.7,
-    "now": 0.8
+    "then": 0.75,
+    "now": 0.75
    },
    "first_impression": {
     "then": 0.9,
     "now": 0.84
    },
    "lasting_impact": {
-    "then": 0.86,
-    "now": 0.86
+    "then": 0.9,
+    "now": 0.92
    },
    "aesthetic": {
     "then": 0.55,
@@ -8586,7 +8586,7 @@
    },
    "impact": {
     "then": 0.05,
-    "now": 0.32
+    "now": 0.35
    },
    "first_impression": {
     "then": 0.6,
@@ -8594,7 +8594,7 @@
    },
    "lasting_impact": {
     "then": 0.2,
-    "now": 0.4
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.65,
@@ -8678,16 +8678,16 @@
     "now": 0.88
    },
    "impact": {
-    "then": 0.3,
-    "now": 0.36
+    "then": 0.35,
+    "now": 0.45
    },
    "first_impression": {
     "then": 0.64,
     "now": 0.64
    },
    "lasting_impact": {
-    "then": 0.4,
-    "now": 0.52
+    "then": 0.5,
+    "now": 0.65
    },
    "aesthetic": {
     "then": 0.72,
@@ -8771,16 +8771,16 @@
     "now": 0.55
    },
    "impact": {
-    "then": 0.8,
-    "now": 0.64
+    "then": 0.85,
+    "now": 0.7
    },
    "first_impression": {
     "then": 0.4,
     "now": -0.2
    },
    "lasting_impact": {
-    "then": 0.7,
-    "now": 0.56
+    "then": 0.8,
+    "now": 0.7
    },
    "aesthetic": {
     "then": 0.45,
@@ -8864,16 +8864,16 @@
     "now": 0.88
    },
    "impact": {
-    "then": 0.88,
-    "now": 0.8
+    "then": 0.9,
+    "now": 0.85
    },
    "first_impression": {
     "then": 0.2,
-    "now": -0.2
+    "now": 0.0
    },
    "lasting_impact": {
-    "then": 0.8,
-    "now": 0.7
+    "then": 0.85,
+    "now": 0.8
    },
    "aesthetic": {
     "then": 0.25,
@@ -8958,7 +8958,7 @@
    },
    "impact": {
     "then": 0.3,
-    "now": 0.2
+    "now": 0.25
    },
    "first_impression": {
     "then": 0.9,
@@ -8966,7 +8966,7 @@
    },
    "lasting_impact": {
     "then": 0.3,
-    "now": 0.3
+    "now": 0.55
    },
    "aesthetic": {
     "then": 0.45,
@@ -9050,8 +9050,8 @@
     "now": 0.68
    },
    "impact": {
-    "then": 0.3,
-    "now": 0.15
+    "then": 0.2,
+    "now": 0.1
    },
    "first_impression": {
     "then": 0.7,
@@ -9059,7 +9059,7 @@
    },
    "lasting_impact": {
     "then": 0.0,
-    "now": 0.05
+    "now": 0.25
    },
    "aesthetic": {
     "then": 0.4,
@@ -9138,8 +9138,8 @@
     "now": 0.35
    },
    "impact": {
-    "then": 0.15,
-    "now": 0.1
+    "then": 0.1,
+    "now": 0.05
    },
    "first_impression": {
     "then": 0.6,
