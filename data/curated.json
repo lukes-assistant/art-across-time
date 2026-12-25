@@ -3916,7 +3916,7 @@
   "license": "Public domain",
   "credit": "Leonardo da Vinci",
   "scores": {
-   "originality": 0.9,
+   "originality": 0.8,
    "message": {
     "then": 0.62,
     "now": 0.66
@@ -3940,12 +3940,12 @@
    },
    "skill": 0.9,
    "human_value": {
-    "then": 0.85,
+    "then": 0.6,
     "now": 0.97
    }
   },
   "why": {
-   "originality": "The living pose and soft light were new.",
+   "originality": "The soft light was new, but the turned pose had earlier examples.",
    "message": {
     "then": "The subtle smile invites reading.",
     "now": "The ambiguity still engages."
@@ -3969,7 +3969,7 @@
    },
    "skill": "The soft blending is still revered.",
    "human_value": {
-    "then": "It was a private portrait of high art.",
+    "then": "It was a private portrait that few people saw.",
     "now": "It is a shared cultural reference."
    }
   }
