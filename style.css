@@ -66,3 +66,21 @@ summary{cursor:pointer;padding:8px 0}
 @media (max-width:520px){.scores section{grid-template-columns:1fr;gap:8px}}
 [hidden]{display:none!important}
 @media (max-width:600px){#ticks span:nth-child(2),#ticks span:nth-child(5){display:none}}
+.method h2{margin-top:28px}
+#charts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:16px}
+#charts section{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}
+#charts h3{margin:0}
+#charts p{margin:6px 0}
+#charts .shape{color:var(--mute);font-size:13px;flex:1}
+#charts svg{width:100%;height:auto;touch-action:pan-y}
+#charts .area{fill:var(--accent);opacity:.1}
+#charts .curve{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+#charts .axis{stroke:var(--line);stroke-width:1}
+#charts .cross{stroke:var(--mute);stroke-width:1}
+#charts .dot{fill:var(--accent);stroke:var(--card);stroke-width:2}
+#charts text{fill:var(--mute);font-size:11px}
+#charts .readout{font-size:13px;min-height:3em}
+#charts table{width:100%;border-collapse:collapse;font-size:13px}
+#charts th{text-align:left;font-weight:400}
+#charts th,#charts td{border-top:1px solid var(--line);padding:3px 0}
+#charts td{text-align:right;font-variant-numeric:tabular-nums}
