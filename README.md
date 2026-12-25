@@ -8,6 +8,8 @@ A static site that browses two-dimensional and low-relief art by year.
 
 ## Scores
 
+The index page sorts and filters by these scores, and each work shows its scores and reasons. The address keeps the settings.
+
 Each work has nine criteria, scored "then" (against surviving art up to its creation) and "now" (in 2026).
 
 - `data/scores.tsv` holds the 18 scores of each work, set by hand. Edit this file to change an opinion.

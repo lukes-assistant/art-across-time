@@ -30,6 +30,24 @@
 </nav>
 
 <main>
+  <div id="tools">
+    <div class="toolrow">
+      <label>Sort by <select id="sort"></select></label>
+      <label>Scores <select id="when">
+        <option value="now">in 2026</option>
+        <option value="then">at creation</option>
+        <option value="change">change since creation</option>
+      </select></label>
+      <button id="dir"></button>
+      <span id="count" role="status"></span>
+      <button id="clear" hidden>Clear filters</button>
+    </div>
+    <details id="filterbox">
+      <summary>Filter by score</summary>
+      <p class="status">Each slider sets the lowest score that stays. The far left is off. Scores are Claude's opinions. Live museum results have no scores.</p>
+      <div id="filters"></div>
+    </details>
+  </div>
   <div id="jump" class="chips"></div>
   <section id="index"></section>
   <section id="live" hidden></section>

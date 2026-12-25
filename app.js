@@ -33,6 +33,78 @@ const toPos = year => Math.max(0, Math.min(1000, interp(year, 1, 0)));
 const span = y => y < -10000 ? 5000 : y < -1000 ? 500 : y < 500 ? 100 : y < 1400 ? 50 : y < 1850 ? 10 : 3;
 const fmt = y => y < -10000 ? `${(-y).toLocaleString('en')} BCE` : y < 0 ? `${-y} BCE` : y < 1000 ? `${y} CE` : String(y);
 
+const CRITERIA = { originality: 'Originality', message: 'Communication of message', hype: 'Public consciousness or hype',
+  impact: 'Impact on artists and culture', first_impression: 'First impression', lasting_impact: 'Lasting impact',
+  aesthetic: 'Aesthetic value', skill: 'Evident skill or effort', human_value: 'General value to humanity' };
+const SIGNED = new Set(['impact', 'first_impression', 'lasting_impact']);   // range -1 to 1; the others are 0 to 1
+const WHEN = { now: 'in 2026', then: 'at creation', change: 'change' };
+
+/* Sort and filter state. It lives in the address after "?", so a view can be shared. */
+let view = { sort: 'date', when: 'now', asc: true, min: {} };
+function value(w, key, when = view.when) {
+  if (key === 'overall') return Object.keys(CRITERIA).reduce((t, k) => t + value(w, k, when), 0) / 9;
+  const v = w.scores[key];
+  return when === 'change' ? Math.round((v.now - v.then) * 100) / 100 : v[when];
+}
+const floor = key => view.when === 'change' ? (SIGNED.has(key) ? -2 : -1) : (SIGNED.has(key) ? -1 : 0);
+const ceiling = key => view.when === 'change' && SIGNED.has(key) ? 2 : 1;
+const signed = v => (view.when === 'change' && v > 0 ? '+' : '') + v.toFixed(2);
+const passes = w => Object.entries(view.min).every(([k, m]) => value(w, k) >= m);
+
+function readView(query) {
+  const p = new URLSearchParams(query);
+  view = { sort: 'date', when: WHEN[p.get('when')] ? p.get('when') : 'now', asc: true, min: {} };
+  if (CRITERIA[p.get('sort')] || p.get('sort') === 'overall') view.sort = p.get('sort');
+  view.asc = p.has('dir') ? p.get('dir') === 'asc' : view.sort === 'date';
+  for (const part of (p.get('min') || '').split(',')) {
+    const [k, v] = part.split(':');
+    if (CRITERIA[k] && Number.isFinite(+v)) view.min[k] = +v;
+  }
+}
+function viewQuery() {
+  const p = [];
+  if (view.sort !== 'date') p.push('sort=' + view.sort);
+  if (view.when !== 'now') p.push('when=' + view.when);
+  if (view.asc !== (view.sort === 'date')) p.push('dir=' + (view.asc ? 'asc' : 'desc'));
+  const min = Object.entries(view.min).map(([k, v]) => `${k}:${v}`).join(',');
+  if (min) p.push('min=' + min);
+  return p.length ? '?' + p.join('&') : '';
+}
+/* Redraw in place: replaceState does not scroll or add a history entry per slider move. */
+function refresh() {
+  history.replaceState(null, '', hashFor(null, medium));
+  drawControls();
+  drawIndex();
+}
+function drawControls() {
+  $('sort').value = view.sort; $('when').value = view.when;
+  $('dir').textContent = view.sort === 'date' ? (view.asc ? 'Oldest first' : 'Newest first') : (view.asc ? 'Lowest first' : 'Highest first');
+  for (const key of Object.keys(CRITERIA)) {
+    const input = $('min-' + key), on = key in view.min;
+    input.min = floor(key); input.max = ceiling(key);
+    input.value = on ? view.min[key] : floor(key);
+    input.nextElementSibling.textContent = on ? '≥ ' + signed(view.min[key]) : 'off';
+    input.parentElement.classList.toggle('on', on);
+  }
+  const n = Object.keys(view.min).length;
+  $('clear').hidden = !n;
+  $('filterbox').querySelector('summary').textContent = 'Filter by score' + (n ? ` (${n} on)` : '');
+}
+
+/* The 18 scores of one work, with the reason for each. */
+function scoreTable(w) {
+  const cell = (k, when) => {
+    const v = w.scores[k][when], low = SIGNED.has(k) ? -1 : 0;
+    const bar = el('i', { className: 'meter' }, el('i'));
+    bar.firstChild.style.width = (v - low) / (1 - low) * 100 + '%';
+    return el('div', { className: 'score' }, el('small', { textContent: when === 'then' ? 'At creation' : 'In 2026' }),
+      el('b', { textContent: v.toFixed(2) }), bar, el('p', { textContent: w.why[k][when] }));
+  };
+  return el('div', { className: 'scores' }, ...Object.entries(CRITERIA).map(([k, label]) =>
+    el('section', {}, el('h3', {}, label, el('small', { textContent: SIGNED.has(k) ? '−1 to 1' : '0 to 1' })),
+      cell(k, 'then'), cell(k, 'now'))));
+}
+
 let works = [], medium = 'all', year = null, page = 1, run = 0;
 
 function show(item) {
@@ -47,13 +119,15 @@ function show(item) {
       item.link ? el('a', { href: item.link, target: '_blank', rel: 'noopener', textContent: 'Read about this work ↗' }) : null,
       item.year !== undefined && !Number.isNaN(item.year)
         ? el('button', { textContent: `More art from around ${fmt(item.year)}`, onclick: () => { $('view').close(); go(item.year); } }) : null),
-    el('p', { className: 'rights' }, item.thumb ? 'Image: ' : 'No freely licensed image. ',
+    el('p', { className: 'rights' }, item.thumb ? 'Image: ' : 'No image. ',
       el('a', { href: item.file_page || item.link || '#', target: '_blank', rel: 'noopener',
-        textContent: [item.credit, item.license, item.rights].filter(Boolean).join(' · ') || 'source' })));
+        textContent: [item.credit, item.license, item.rights].filter(Boolean).join(' · ') || 'source' })),
+    item.scores ? scoreTable(item) : null);
   $('view').showModal();
+  $('view').scrollTop = 0;
 }
 
-function card(item) {
+function card(item, badge) {
   const pic = item.thumb
     ? el('img', { src: item.thumb, alt: item.title, loading: 'lazy' })
     : el('span', { className: 'none', textContent: item.title });
@@ -61,21 +135,34 @@ function card(item) {
   return el('button', { className: 'card', onclick: () => show(item) },
     el('span', { className: 'pic' }, pic),
     el('span', { className: 'cap' }, el('b', { textContent: item.title }),
-      el('span', { textContent: [item.maker !== 'Unknown' && item.maker, item.date].filter(Boolean).join(', ') })));
+      el('span', { textContent: [item.maker !== 'Unknown' && item.maker, item.date].filter(Boolean).join(', ') }),
+      typeof badge === 'string' ? el('em', { textContent: badge }) : null));
 }
 
 function drawIndex() {
-  const list = works.filter(w => medium === 'all' || group(w.medium) === medium);
+  const list = works.filter(w => (medium === 'all' || group(w.medium) === medium) && passes(w));
+  const dir = view.asc ? 1 : -1;
   const out = [], jump = [];
-  ERAS.forEach(([name, a, b], i) => {
-    const era = list.filter(w => w.year >= a && w.year < b);
-    if (!era.length) return;
-    const h = el('h2', { id: 'era' + i }, name, el('small', { textContent: `${era.length} works` }));
-    out.push(h, el('div', { className: 'grid' }, ...era.map(card)));
-    jump.push(el('button', { textContent: name, onclick: () => h.scrollIntoView({ behavior: 'smooth' }) }));
-  });
+  if (view.sort === 'date') {
+    const eras = ERAS.map((e, i) => [...e, i]);
+    if (!view.asc) eras.reverse();
+    eras.forEach(([name, a, b, i]) => {
+      const era = list.filter(w => w.year >= a && w.year < b).sort((x, y) => dir * (x.year - y.year));
+      if (!era.length) return;
+      const h = el('h2', { id: 'era' + i }, name, el('small', { textContent: `${era.length} works` }));
+      out.push(h, el('div', { className: 'grid' }, ...era.map(w => card(w))));
+      jump.push(el('button', { textContent: name, onclick: () => h.scrollIntoView({ behavior: 'smooth' }) }));
+    });
+  } else if (list.length) {
+    const label = view.sort === 'overall' ? 'Overall' : CRITERIA[view.sort];
+    list.sort((x, y) => dir * (value(x, view.sort) - value(y, view.sort)) || x.year - y.year);
+    out.push(el('h2', {}, label, el('small', { textContent: WHEN[view.when] })),
+      el('div', { className: 'grid' }, ...list.map((w, i) => card(w, `${i + 1}. ${signed(value(w, view.sort))}`))));
+  }
+  if (!list.length) out.push(el('p', { className: 'status', textContent: 'No work matches these filters.' }));
   $('index').replaceChildren(...out);
   $('jump').replaceChildren(...jump);
+  $('count').textContent = `${list.length} of ${works.length} works`;
 }
 
 /* One block per source; each fills in when its API answers. */
@@ -84,7 +171,7 @@ function drawYear() {
   const near = works.filter(w => medium === 'all' || group(w.medium) === medium)
     .sort((x, y) => Math.abs(x.year - year) - Math.abs(y.year - year)).slice(0, 6).sort((x, y) => x.year - y.year);
   const title = el('h2', {}, `${fmt(a)} to ${fmt(b)}`);
-  const blocks = [title, el('h3', { textContent: 'Nearest works in the 100' }), el('div', { className: 'grid' }, ...near.map(card))];
+  const blocks = [title, el('h3', { textContent: 'Nearest works in the 100' }), el('div', { className: 'grid' }, ...near.map(w => card(w)))];
   const loaders = SOURCES.map(src => {
     const grid = el('div', { className: 'grid' }), status = el('p', { className: 'status' });
     const more = el('button', { textContent: 'More', hidden: true });
@@ -97,7 +184,7 @@ function drawYear() {
         const items = await src.search(a, b, medium, p);
         if (id !== run) return;
         if (items === null) { block.remove(); return; }
-        grid.append(...items.map(card));
+        grid.append(...items.map(x => card(x)));
         status.textContent = grid.children.length ? '' : 'No results for this period.';
         more.hidden = !items.length;
         p++;
@@ -115,18 +202,20 @@ function drawYear() {
 }
 
 function render() {
-  const [, y, m] = location.hash.match(/^#\/(?:year\/(-?\d+)|all)(?:\/(\w+))?/) || [];
+  const [path, query] = location.hash.split('?');
+  readView(query);
+  const [, y, m] = path.match(/^#\/(?:year\/(-?\d+)|all)(?:\/(\w+))?/) || [];
   year = y === undefined ? null : Math.max(-68000, Math.min(NOW, Number(y)));
   medium = MEDIA[m] ? m : 'all';
-  $('index').hidden = $('jump').hidden = year !== null;
+  $('index').hidden = $('jump').hidden = $('tools').hidden = year !== null;
   $('live').hidden = year === null;
   $('yearLabel').textContent = year === null ? 'All years' : fmt(year);
   $('slider').value = year === null ? 1000 : toPos(year);
   [...$('media').children].forEach(c => c.setAttribute('aria-pressed', c.dataset.m === medium));
-  if (year === null) { run++; drawIndex(); } else drawYear();
+  if (year === null) { run++; drawControls(); drawIndex(); } else drawYear();
 }
 
-const hashFor = (y, m) => y === null ? (m === 'all' ? '#/' : `#/all/${m}`) : `#/year/${y}` + (m === 'all' ? '' : `/${m}`);
+const hashFor = (y, m) => (y === null ? (m === 'all' ? '#/' : `#/all/${m}`) : `#/year/${y}` + (m === 'all' ? '' : `/${m}`)) + viewQuery();
 function go(y, m = medium) { location.hash = hashFor(y, m); window.scrollTo({ top: 0 }); }
 
 function step(dir) {
@@ -156,6 +245,23 @@ $('yearForm').onsubmit = e => {
   const y = parseYear($('yearInput').value);
   if (y !== null) go(y);
 };
+$('sort').append(...Object.entries({ date: 'Date', overall: 'Overall (mean of nine)', ...CRITERIA })
+  .map(([value, textContent]) => el('option', { value, textContent })));
+$('sort').onchange = e => { view.sort = e.target.value; view.asc = view.sort === 'date'; refresh(); };
+$('when').onchange = e => {
+  if ((view.when === 'change') !== (e.target.value === 'change')) view.min = {};  // the scale differs
+  view.when = e.target.value; refresh();
+};
+$('dir').onclick = () => { view.asc = !view.asc; refresh(); };
+$('clear').onclick = () => { view.min = {}; refresh(); };
+$('filters').append(...Object.entries(CRITERIA).map(([key, label]) => {
+  const input = el('input', { id: 'min-' + key, type: 'range', step: 0.05 });
+  input.oninput = () => {
+    if (+input.value <= floor(key)) delete view.min[key]; else view.min[key] = +input.value;
+    refresh();
+  };
+  return el('label', {}, el('span', { textContent: label }), input, el('output'));
+}));
 $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;

@@ -45,5 +45,24 @@ dialog::backdrop{background:#000c}
 #vtext .rights{font-size:12px}
 #vtext .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 footer{font-size:13px;padding-top:32px;padding-bottom:32px}
+#tools{padding-top:8px}
+.toolrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 6px;max-width:100%}
+summary{cursor:pointer;padding:8px 0}
+#filters{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:4px 24px}
+#filters label{display:grid;grid-template-columns:1fr 7ch;align-items:center}
+#filters span{grid-column:1/-1;font-size:13px}
+#filters input{width:100%;accent-color:var(--accent)}
+#filters output{text-align:right;font-size:13px;color:var(--mute)}
+#filters .on span,#filters .on output{color:var(--accent);font-weight:600}
+.card .cap em{display:block;font-style:normal;color:var(--accent);font-variant-numeric:tabular-nums}
+.scores section{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;border-top:1px solid var(--line);padding:8px 0}
+.scores h3{grid-column:1/-1;margin:0 0 4px;font-size:16px}
+.score{display:grid;grid-template-columns:1fr auto;align-content:start;font-size:13px}
+.score small{color:var(--mute)}
+.score p{grid-column:1/-1;margin:4px 0 0}
+.meter{grid-column:1/-1;display:block;height:4px;background:var(--line);border-radius:2px}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:2px}
+@media (max-width:520px){.scores section{grid-template-columns:1fr;gap:8px}}
 [hidden]{display:none!important}
 @media (max-width:600px){#ticks span:nth-child(2),#ticks span:nth-child(5){display:none}}
