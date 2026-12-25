@@ -9,8 +9,8 @@ const SHAPES = {
     how: 'Most art scores near 0. Very little art scores near 1.' },
   double: { name: 'Double Pareto', min: -1, pdf: x => (Math.abs(x) + 0.1) ** -2.16,
     how: 'Most art is near 0. A few works have a large good or bad effect.' },
-  skewed: { name: 'Positively skewed Gaussian', min: -1, pdf: x => { const z = (x + 0.085) / 0.45; return phi(z) * (1 + erf(4 * z / Math.SQRT2)); },
-    how: 'The average is about 0.25, a mild liking. Strong delight is more common than strong dislike.' },
+  centred: { name: 'Symmetrical Gaussian around 0.25', min: -1, pdf: x => phi((x - 0.25) / 0.3),
+    how: 'Most first reactions are a mild liking. Stronger and weaker reactions are equally common.' },
   gaussian: { name: 'Symmetrical Gaussian', min: -1, pdf: x => phi(3 * x),
     how: 'Most art is near 0. Good and bad effects are equally rare.' }
 };
@@ -19,7 +19,7 @@ const MEASURES = [
   ['Communication of message', 'pareto', 'How clearly the work says something to a viewer.'],
   ['Public consciousness or hype', 'pareto', 'How much people know and talk about the work.'],
   ['Impact on artists and culture', 'double', 'How much the work changes other art and thought. Below 0 means harm.'],
-  ['First impression', 'skewed', 'The reaction at first sight. Below 0 means that the work repels.'],
+  ['First impression', 'centred', 'The reaction at first sight. Below 0 means that the work repels.'],
   ['Lasting impact', 'gaussian', 'How far the effect continues over time. Works from 2016 onward score 0.'],
   ['Aesthetic value', 'pareto', 'How beautiful the work is. It also reflects how often people copy it.'],
   ['Evident skill or effort', 'pareto', 'How much visible skill or labour inspires awe.'],
