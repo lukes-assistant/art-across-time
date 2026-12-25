@@ -8,7 +8,7 @@ A static site that browses two-dimensional and low-relief art by year.
 
 ## Scores
 
-The index page sorts and filters by these scores, and each work shows its scores and reasons. The address keeps the settings.
+The index page sorts and filters by these scores and by their total (the sum of all 18), and each work shows its scores and reasons. The address keeps the settings.
 
 Each work has nine criteria, scored "then" (against surviving art up to its creation) and "now" (in 2026).
 

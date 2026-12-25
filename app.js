@@ -39,26 +39,31 @@ const CRITERIA = { originality: 'Originality', message: 'Communication of messag
 const SIGNED = new Set(['impact', 'first_impression', 'lasting_impact']);   // range -1 to 1; the others are 0 to 1
 const WHEN = { now: 'in 2026', then: 'at creation', change: 'change' };
 
+/* The total adds all 18 scores, so it ignores the period choice. Its range is -6 to 18. */
+const total = w => Math.round(Object.values(w.scores).reduce((t, v) => t + v.then + v.now, 0) * 100) / 100;
+const FILTERS = { total: 'Total (sum of 18)', ...CRITERIA };
+
 /* Sort and filter state. It lives in the address after "?", so a view can be shared. */
 let view = { sort: 'date', when: 'now', asc: true, min: {} };
 function value(w, key, when = view.when) {
+  if (key === 'total') return total(w);
   if (key === 'overall') return Object.keys(CRITERIA).reduce((t, k) => t + value(w, k, when), 0) / 9;
   const v = w.scores[key];
   return when === 'change' ? Math.round((v.now - v.then) * 100) / 100 : v[when];
 }
-const floor = key => view.when === 'change' ? (SIGNED.has(key) ? -2 : -1) : (SIGNED.has(key) ? -1 : 0);
-const ceiling = key => view.when === 'change' && SIGNED.has(key) ? 2 : 1;
-const signed = v => (view.when === 'change' && v > 0 ? '+' : '') + v.toFixed(2);
+const floor = key => key === 'total' ? -6 : view.when === 'change' ? (SIGNED.has(key) ? -2 : -1) : (SIGNED.has(key) ? -1 : 0);
+const ceiling = key => key === 'total' ? 18 : view.when === 'change' && SIGNED.has(key) ? 2 : 1;
+const signed = (v, key) => (view.when === 'change' && key !== 'total' && v > 0 ? '+' : '') + v.toFixed(2);
 const passes = w => Object.entries(view.min).every(([k, m]) => value(w, k) >= m);
 
 function readView(query) {
   const p = new URLSearchParams(query);
   view = { sort: 'date', when: WHEN[p.get('when')] ? p.get('when') : 'now', asc: true, min: {} };
-  if (CRITERIA[p.get('sort')] || p.get('sort') === 'overall') view.sort = p.get('sort');
+  if (FILTERS[p.get('sort')] || p.get('sort') === 'overall') view.sort = p.get('sort');
   view.asc = p.has('dir') ? p.get('dir') === 'asc' : view.sort === 'date';
   for (const part of (p.get('min') || '').split(',')) {
     const [k, v] = part.split(':');
-    if (CRITERIA[k] && Number.isFinite(+v)) view.min[k] = +v;
+    if (FILTERS[k] && Number.isFinite(+v)) view.min[k] = +v;
   }
 }
 function viewQuery() {
@@ -79,11 +84,11 @@ function refresh() {
 function drawControls() {
   $('sort').value = view.sort; $('when').value = view.when;
   $('dir').textContent = view.sort === 'date' ? (view.asc ? 'Oldest first' : 'Newest first') : (view.asc ? 'Lowest first' : 'Highest first');
-  for (const key of Object.keys(CRITERIA)) {
+  for (const key of Object.keys(FILTERS)) {
     const input = $('min-' + key), on = key in view.min;
     input.min = floor(key); input.max = ceiling(key);
     input.value = on ? view.min[key] : floor(key);
-    input.nextElementSibling.textContent = on ? '≥ ' + signed(view.min[key]) : 'off';
+    input.nextElementSibling.textContent = on ? '≥ ' + signed(view.min[key], key) : 'off';
     input.parentElement.classList.toggle('on', on);
   }
   const n = Object.keys(view.min).length;
@@ -100,7 +105,8 @@ function scoreTable(w) {
     return el('div', { className: 'score' }, el('small', { textContent: when === 'then' ? 'At creation' : 'In 2026' }),
       el('b', { textContent: v.toFixed(2) }), bar, el('p', { textContent: w.why[k][when] }));
   };
-  return el('div', { className: 'scores' }, ...Object.entries(CRITERIA).map(([k, label]) =>
+  return el('div', { className: 'scores' },
+    el('p', { className: 'total' }, el('b', { textContent: `Total: ${total(w).toFixed(2)}` }), ' The sum of the 18 scores, from −6 to 18.'), ...Object.entries(CRITERIA).map(([k, label]) =>
     el('section', {}, el('h3', {}, label, el('small', { textContent: SIGNED.has(k) ? '−1 to 1' : '0 to 1' })),
       cell(k, 'then'), cell(k, 'now'))));
 }
@@ -154,10 +160,10 @@ function drawIndex() {
       jump.push(el('button', { textContent: name, onclick: () => h.scrollIntoView({ behavior: 'smooth' }) }));
     });
   } else if (list.length) {
-    const label = view.sort === 'overall' ? 'Overall' : CRITERIA[view.sort];
+    const label = view.sort === 'overall' ? 'Overall' : FILTERS[view.sort];
     list.sort((x, y) => dir * (value(x, view.sort) - value(y, view.sort)) || x.year - y.year);
-    out.push(el('h2', {}, label, el('small', { textContent: WHEN[view.when] })),
-      el('div', { className: 'grid' }, ...list.map((w, i) => card(w, `${i + 1}. ${signed(value(w, view.sort))}`))));
+    out.push(el('h2', {}, label, el('small', { textContent: view.sort === 'total' ? 'both periods' : WHEN[view.when] })),
+      el('div', { className: 'grid' }, ...list.map((w, i) => card(w, `${i + 1}. ${signed(value(w, view.sort), view.sort)}`))));
   }
   if (!list.length) out.push(el('p', { className: 'status', textContent: 'No work matches these filters.' }));
   $('index').replaceChildren(...out);
@@ -245,16 +251,17 @@ $('yearForm').onsubmit = e => {
   const y = parseYear($('yearInput').value);
   if (y !== null) go(y);
 };
-$('sort').append(...Object.entries({ date: 'Date', overall: 'Overall (mean of nine)', ...CRITERIA })
+$('sort').append(...Object.entries({ date: 'Date', total: FILTERS.total, overall: 'Overall (mean of nine)', ...CRITERIA })
   .map(([value, textContent]) => el('option', { value, textContent })));
 $('sort').onchange = e => { view.sort = e.target.value; view.asc = view.sort === 'date'; refresh(); };
 $('when').onchange = e => {
-  if ((view.when === 'change') !== (e.target.value === 'change')) view.min = {};  // the scale differs
+  if ((view.when === 'change') !== (e.target.value === 'change'))   // the scales differ; the total does not change
+    view.min = 'total' in view.min ? { total: view.min.total } : {};
   view.when = e.target.value; refresh();
 };
 $('dir').onclick = () => { view.asc = !view.asc; refresh(); };
 $('clear').onclick = () => { view.min = {}; refresh(); };
-$('filters').append(...Object.entries(CRITERIA).map(([key, label]) => {
+$('filters').append(...Object.entries(FILTERS).map(([key, label]) => {
   const input = el('input', { id: 'min-' + key, type: 'range', step: 0.05 });
   input.oninput = () => {
     if (+input.value <= floor(key)) delete view.min[key]; else view.min[key] = +input.value;
