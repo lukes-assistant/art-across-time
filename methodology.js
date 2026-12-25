@@ -9,8 +9,8 @@ const SHAPES = {
     how: 'Most art scores near 0. Very little art scores near 1.' },
   double: { name: 'Double Pareto', min: -1, pdf: x => (Math.abs(x) + 0.1) ** -2.16,
     how: 'Most art is near 0. A few works have a large good or bad effect.' },
-  skewed: { name: 'Positively skewed Gaussian', min: -1, pdf: x => { const z = (x + 0.3) / 0.45; return phi(z) * (1 + erf(4 * z / Math.SQRT2)); },
-    how: 'Most first reactions are mild. Strong delight is more common than strong dislike.' },
+  skewed: { name: 'Positively skewed Gaussian', min: -1, pdf: x => { const z = (x + 0.085) / 0.45; return phi(z) * (1 + erf(4 * z / Math.SQRT2)); },
+    how: 'The average is about 0.25, a mild liking. Strong delight is more common than strong dislike.' },
   gaussian: { name: 'Symmetrical Gaussian', min: -1, pdf: x => phi(3 * x),
     how: 'Most art is near 0. Good and bad effects are equally rare.' }
 };
