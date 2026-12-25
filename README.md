@@ -11,8 +11,9 @@ A static site that browses two-dimensional and low-relief art by year.
 Each work has nine criteria, scored "then" (against surviving art up to its creation) and "now" (in 2026).
 
 - `data/scores.tsv` holds the 18 scores of each work, set by hand. Edit this file to change an opinion.
+- `data/why/*.txt` holds one line of justification for each score. Each work has nine lines, in the order of the criteria, as `then|now`.
 - `data/criteria.json` records the range of each criterion and the distribution that all art follows for it.
-- `tools/score.py` copies the scores into `data/curated.json` without a transformation.
+- `tools/score.py` copies the scores and lines into `data/curated.json` without a transformation.
 
 The scores are opinions. Works from 2016 onward have a lasting impact of 0.
 

@@ -1,20 +1,28 @@
-"""Copy the hand-set scores in data/scores.tsv into data/curated.json. It does not transform any value."""
-import csv, json
+"""Merge the hand-set scores (data/scores.tsv) and the hand-written reasons (data/why/*.txt) into data/curated.json."""
+import csv, glob, json
+KEYS = ['originality', 'message', 'hype', 'impact', 'first_impression', 'lasting_impact', 'aesthetic', 'skill', 'human_value']
 SIGNED = {'impact', 'first_impression', 'lasting_impact'}
 
 def main():
-    rows = list(csv.DictReader((l for l in open('data/scores.tsv') if not l.startswith('#')), delimiter='\t'))
-    scores = {r.pop('id'): r for r in rows}
     works = json.load(open('data/curated.json'))
-    assert {w['id'] for w in works} == set(scores), set(scores) ^ {w['id'] for w in works}
+    rows = list(csv.DictReader((l for l in open('data/scores.tsv') if not l.startswith('#')), delimiter='\t'))
+    scores = {r['id']: r for r in rows}
+    why, current = {}, None
+    for path in sorted(glob.glob('data/why/*.txt')):
+        for line in open(path).read().splitlines():
+            if line.startswith('@'): current = why[line[1:]] = []
+            elif line: current.append(line.split('|'))
+    assert {w['id'] for w in works} == set(scores) == set(why)
     for w in works:
-        out = {}
-        for column, value in scores[w['id']].items():
-            key, when = column.rsplit('_', 1)
-            v = float(value)
-            assert (-1 if key in SIGNED else 0) <= v <= 1, (w['id'], column, v)
-            out.setdefault(key, {})[when] = v
-        w['scores'] = out
+        lines = why[w['id']]
+        assert len(lines) == 9 and all(len(l) == 2 for l in lines), w['id']
+        w['scores'], w['why'] = {}, {}
+        for key, pair in zip(KEYS, lines):
+            for when, text in zip(('then', 'now'), pair):
+                v = float(scores[w['id']][f'{key}_{when}'])
+                assert (-1 if key in SIGNED else 0) <= v <= 1, (w['id'], key, v)
+                w['scores'].setdefault(key, {})[when] = v
+                w['why'].setdefault(key, {})[when] = text
     json.dump(works, open('data/curated.json', 'w'), ensure_ascii=False, indent=1)
     print('scored', len(works))
 
