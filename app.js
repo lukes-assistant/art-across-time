@@ -91,9 +91,16 @@ function drawControls() {
     input.nextElementSibling.textContent = on ? '≥ ' + signed(view.min[key], key) : 'off';
     input.parentElement.classList.toggle('on', on);
   }
+  showPeriod();
   const n = Object.keys(view.min).length;
   $('clear').hidden = !n;
   $('filterbox').querySelector('summary').textContent = 'Filter by score' + (n ? ` (${n} on)` : '');
+}
+
+/* The total has no period. Show the period list only when something on the page uses it. */
+function showPeriod() {
+  $('when').parentElement.hidden = view.sort === 'total' && !$('filterbox').open
+    && !Object.keys(view.min).some(key => key !== 'total');
 }
 
 /* The 18 scores of one work, with the reason for each. */
@@ -260,6 +267,7 @@ $('when').onchange = e => {
   view.when = e.target.value; refresh();
 };
 $('dir').onclick = () => { view.asc = !view.asc; refresh(); };
+$('filterbox').ontoggle = showPeriod;
 $('clear').onclick = () => { view.min = {}; refresh(); };
 $('filters').append(...Object.entries(FILTERS).map(([key, label]) => {
   const input = el('input', { id: 'min-' + key, type: 'range', step: 0.05 });
