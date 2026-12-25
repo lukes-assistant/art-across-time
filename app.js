@@ -104,9 +104,9 @@ function drawControls() {
   $('filterbox').querySelector('summary').textContent = 'Filter by score' + (n ? ` (${n} on)` : '');
 }
 
-/* The total and the single scores have no period. Show the period list only when something on the page uses it. */
+/* The date order, the total and the single scores have no period. Show the period list only when something on the page uses it. */
 function showPeriod() {
-  $('when').parentElement.hidden = noPeriod(view.sort) && !$('filterbox').open
+  $('when').parentElement.hidden = (view.sort === 'date' || noPeriod(view.sort)) && !$('filterbox').open
     && Object.keys(view.min).every(noPeriod);
 }
 
