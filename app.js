@@ -236,7 +236,7 @@ function drawLive() {
   loaders.forEach(load => load());
 }
 
-const label = r => r === null ? 'All years' : r[0] === r[1] ? fmt(r[0]) : `${fmt(r[0])} to ${fmt(r[1])}`;
+const label = r => `${fmt(r[0])} to ${fmt(r[1])}`;
 const around = y => [y - span(y), y + span(y)];
 
 /* Put two years in order, inside the timeline. The full timeline is the same as no range. */
@@ -272,31 +272,21 @@ function go(r, m = medium) {
   window.scrollTo({ top: 0 });
 }
 
-/* The handles. A handle keeps its exact place when it already shows the right year. */
+/* One control: the text box and the two handles always show the same range. A handle keeps its exact place when it already shows the right year. */
 const FULL = [-68000, NOW];
 const handles = () => [toYear(+$('from').value), toYear(+$('to').value)];
 function drawTimeline() {
   const r = range || FULL;
   ['from', 'to'].forEach((id, i) => { if (toYear(+$(id).value) !== r[i]) $(id).value = toPos(r[i]); });
   $('allYears').hidden = !range;
-  $('prev').disabled = !range || range[0] <= FULL[0];
-  $('next').disabled = !range || range[1] >= FULL[1];
   drawHandles();
 }
 function drawHandles() {
   const lo = +$('from').value, hi = +$('to').value, years = handles();
-  $('yearLabel').textContent = label(tidy(...years));
+  $('yearInput').value = label(years); $('yearInput').setCustomValidity('');
   $('fill').style.left = `calc(11px + (100% - 22px) * ${lo / 1000})`; $('fill').style.width = `calc((100% - 22px) * ${(hi - lo) / 1000})`;
   $('from').style.zIndex = lo > 500 ? 2 : 1; $('to').style.zIndex = lo > 500 ? 1 : 2;   // so handles that meet can part again
   ['from', 'to'].forEach((id, i) => $(id).setAttribute('aria-valuetext', fmt(years[i])));
-}
-
-/* Move to the next range of the same width on the timeline. */
-function step(dir) {
-  const [a, b] = range, width = toPos(b) - toPos(a);
-  const start = (dir > 0 ? b + 1 : a - 1) || dir;
-  const end = toYear(Math.max(0, Math.min(1000, toPos(start) + dir * width)));
-  go([start, end]);
 }
 
 /* Accepts "1650", "-500", "500 BCE" and "40,000 bc". */
@@ -345,12 +335,10 @@ $('range').onclick = e => {
   $(near).value = pos; go(handles());
 };
 $('allYears').onclick = () => go(null);
-$('prev').onclick = () => step(-1);
-$('next').onclick = () => step(1);
 $('yearInput').oninput = () => $('yearInput').setCustomValidity('');
-$('yearForm').onsubmit = e => {
-  e.preventDefault();
-  const r = parseRange($('yearInput').value);
+$('yearForm').onsubmit = e => e.preventDefault();   // Enter and leaving the box both fire "change"
+$('yearInput').onchange = () => {
+  const text = $('yearInput').value, r = text.trim() ? parseRange(text) : FULL;   // an empty box means all years
   if (r) return go(r);
   $('yearInput').setCustomValidity('Write a year or a range, such as 1650, 500 BCE or 1600 to 1700.');
   $('yearInput').reportValidity();

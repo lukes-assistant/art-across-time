@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Art Across Time</title>
 <meta name="description" content="Browse two-dimensional and low-relief art by year, from Sulawesi cave painting to today.">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header>
@@ -14,17 +14,10 @@
 </header>
 
 <nav class="bar" aria-label="Choose a date range and a medium">
-  <div class="yearrow">
-    <button id="prev" title="Earlier" aria-label="Earlier">◀</button>
-    <output id="yearLabel">All years</output>
-    <button id="next" title="Later" aria-label="Later">▶</button>
-    <form id="yearForm">
-      <input id="yearInput" inputmode="numeric" placeholder="1650 or 1600 to 1700" aria-label="Year or date range">
-      <button>Go</button>
-    </form>
-    <button id="allYears" hidden>All years</button>
-    <a id="home" href="#/">The 300</a>
-  </div>
+  <form id="yearForm">
+    <input id="yearInput" aria-label="Date range, such as 1600 to 1700" autocomplete="off">
+    <button id="allYears" type="button" hidden>All years</button>
+  </form>
   <div id="range">
     <div id="fill"></div>
     <input id="from" type="range" min="0" max="1000" step="any" value="0" aria-label="Start of the date range">
@@ -76,6 +69,6 @@
   Each image keeps the rights and licence of its source.</p>
 </footer>
 <script src="sources.js?v=2"></script>
-<script src="app.js?v=13"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

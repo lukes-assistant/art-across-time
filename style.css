@@ -10,14 +10,11 @@ h1{font-size:32px}h1 a{text-decoration:none}
 header p,footer{color:var(--mute)}
 header p{margin:4px 0 12px}
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(16px,calc((100% - 1168px)/2))}
-.yearrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-#yearLabel{font:24px Georgia,serif;min-width:11ch;text-align:center}
 button,input{font:inherit;color:inherit}
 button{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
-#yearForm{display:flex;gap:4px}
-#yearInput{width:24ch;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
-#home{margin-left:auto}
-button:disabled{opacity:.4;cursor:default}
+#yearForm{display:flex;gap:8px;align-items:center}
+#allYears{white-space:nowrap}
+#yearInput{font:20px Georgia,serif;width:min(25ch,58vw);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 10px}
 /* Two range inputs share one track. Only their handles take the pointer; the track moves the nearest handle. */
 #range{position:relative;height:28px;margin:4px 0;cursor:pointer;touch-action:pan-y}
 #range::before,#fill{content:"";position:absolute;top:11px;height:6px;border-radius:3px}
