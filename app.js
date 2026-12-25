@@ -170,7 +170,7 @@ function drawIndex() {
     const label = view.sort === 'overall' ? 'Overall' : FILTERS[view.sort];
     list.sort((x, y) => dir * (value(x, view.sort) - value(y, view.sort)) || x.year - y.year);
     out.push(el('h2', {}, label, el('small', { textContent: view.sort === 'total' ? 'both periods' : WHEN[view.when] })),
-      el('div', { className: 'grid' }, ...list.map((w, i) => card(w, `${i + 1}. ${signed(value(w, view.sort), view.sort)}`))));
+      el('div', { className: 'grid' }, ...list.map(w => card(w, signed(value(w, view.sort), view.sort)))));
   }
   if (!list.length) out.push(el('p', { className: 'status', textContent: 'No work matches these filters.' }));
   $('index').replaceChildren(...out);
