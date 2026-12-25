@@ -6,7 +6,7 @@ const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.crea
 const ERAS = [
   ['Deep time', -100000, -10000], ['Early societies', -10000, -1000], ['Antiquity', -1000, 500],
   ['Medieval worlds', 500, 1400], ['Renaissance and early modern', 1400, 1700], ['Eighteenth century', 1700, 1800],
-  ['Nineteenth century', 1800, 1900], ['1900 to 1945', 1900, 1946], ['1946 to 1979', 1946, 1980], ['1980 to today', 1980, 3000]];
+  ['Nineteenth century', 1800, 1900], ['1900 to 1945', 1900, 1946], ['1946 to 1975', 1946, 1976], ['1976 to 1999', 1976, 2000], ['2000 to today', 2000, 3000]];
 const MEDIA = { all: 'All', painting: 'Painting', drawing: 'Drawing', print: 'Print', photograph: 'Photography',
   textile: 'Textile', relief: 'Relief and mosaic', manuscript: 'Manuscript' };
 
@@ -17,7 +17,7 @@ function group(m) {
   if (/tapestry|embroid|textile|quilt/i.test(m)) return 'textile';
   if (/photo/i.test(m)) return 'photograph';
   if (/print|engraving|lithograph|digital/i.test(m)) return 'print';
-  if (/^ink/i.test(m)) return 'drawing';
+  if (/^ink|drawing/i.test(m)) return 'drawing';
   return 'painting';
 }
 
@@ -294,5 +294,5 @@ $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
-fetch('data/curated.json?v=9').then(r => r.json()).then(j => { works = j; render(); })
+fetch('data/curated.json?v=10').then(r => r.json()).then(j => { works = j; render(); })
   .catch(() => { $('index').textContent = 'The index did not load.'; });
