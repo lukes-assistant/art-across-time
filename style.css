@@ -15,9 +15,20 @@ header p{margin:4px 0 12px}
 button,input{font:inherit;color:inherit}
 button{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
 #yearForm{display:flex;gap:4px}
-#yearInput{width:15ch;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+#yearInput{width:24ch;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
 #home{margin-left:auto}
-#slider{width:100%;accent-color:var(--accent)}
+button:disabled{opacity:.4;cursor:default}
+/* Two range inputs share one track. Only their handles take the pointer; the track moves the nearest handle. */
+#range{position:relative;height:28px;margin:4px 0;cursor:pointer;touch-action:pan-y}
+#range::before,#fill{content:"";position:absolute;top:11px;height:6px;border-radius:3px}
+#range::before{left:0;right:0;background:var(--line)}
+#fill{background:var(--accent)}
+#range input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:28px;margin:0;background:none;pointer-events:none}
+#range input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:22px;height:22px;border-radius:50%;background:var(--accent);border:3px solid var(--bg);box-shadow:0 0 0 1px var(--accent);cursor:grab}
+#range input::-moz-range-thumb{pointer-events:auto;box-sizing:border-box;width:22px;height:22px;border-radius:50%;background:var(--accent);border:3px solid var(--bg);box-shadow:0 0 0 1px var(--accent);cursor:grab}
+#range input:focus{outline:none}
+#range input:focus-visible::-webkit-slider-thumb{outline:3px solid var(--fg)}
+#range input:focus-visible::-moz-range-thumb{outline:3px solid var(--fg)}
 #ticks{position:relative;height:16px;font-size:11px;color:var(--mute)}
 #ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
 #ticks span:first-child{transform:none}#ticks span:last-child{transform:translateX(-100%)}

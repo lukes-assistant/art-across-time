@@ -80,7 +80,7 @@ function viewQuery() {
 }
 /* Redraw in place: replaceState does not scroll or add a history entry per slider move. */
 function refresh() {
-  history.replaceState(null, '', hashFor(null, medium));
+  history.replaceState(null, '', hashFor(range, medium));
   drawControls();
   drawIndex();
 }
@@ -120,7 +120,9 @@ function scoreTable(w) {
       ...(SINGLE.has(k) ? [cell(k)] : [cell(k, 'then'), cell(k, 'now')]))));
 }
 
-let works = [], medium = 'all', year = null, page = 1, run = 0;
+let works = [], medium = 'all', range = null, run = 0, liveKey = '';   // range is [first year, last year], or null for all years
+const inRange = w => !range || (w.year >= range[0] && w.year <= range[1]);
+const inMedium = w => medium === 'all' || group(w.medium) === medium;
 
 function show(item) {
   const img = $('vimg');
@@ -136,7 +138,7 @@ function show(item) {
     el('p', { className: 'actions' },
       item.link ? el('a', { href: item.link, target: '_blank', rel: 'noopener', textContent: 'Read about this work ↗' }) : null,
       item.year !== undefined && !Number.isNaN(item.year)
-        ? el('button', { textContent: `More art from around ${fmt(item.year)}`, onclick: () => { $('view').close(); go(item.year); } }) : null),
+        ? el('button', { textContent: `More art from around ${fmt(item.year)}`, onclick: () => { $('view').close(); go(around(item.year)); } }) : null),
     el('p', { className: 'rights' }, item.thumb ? 'Image: ' : 'No image. ',
       el('a', { href: item.file_page || item.link || '#', target: '_blank', rel: 'noopener',
         textContent: [item.credit, item.license, item.rights].filter(Boolean).join(' · ') || 'source' })),
@@ -167,7 +169,7 @@ function card(item, badge) {
 }
 
 function drawIndex() {
-  const list = works.filter(w => (medium === 'all' || group(w.medium) === medium) && passes(w));
+  const list = works.filter(w => inRange(w) && inMedium(w) && passes(w));
   const dir = view.asc ? 1 : -1;
   const out = [], jump = [];
   if (view.sort === 'date') {
@@ -186,24 +188,30 @@ function drawIndex() {
     out.push(el('h2', {}, label, el('small', { textContent: view.sort === 'total' ? 'both periods' : view.sort === 'originality' ? WHEN.then : SINGLE.has(view.sort) ? 'one score' : WHEN[view.when] })),
       el('div', { className: 'grid' }, ...list.map(w => card(w, signed(value(w, view.sort), view.sort)))));
   }
-  if (!list.length) out.push(el('p', { className: 'status', textContent: 'No work matches these filters.' }));
+  if (!list.length) {
+    out.push(el('p', { className: 'status', textContent: 'No work in the index matches these filters.' }));
+    if (range) {
+      const gap = w => Math.max(range[0] - w.year, w.year - range[1], 0);
+      const near = works.filter(w => inMedium(w) && passes(w)).sort((x, y) => gap(x) - gap(y)).slice(0, 6).sort((x, y) => x.year - y.year);
+      if (near.length) out.push(el('h2', { textContent: 'Nearest works outside the range' }), el('div', { className: 'grid' }, ...near.map(w => card(w))));
+    }
+  }
+  if (range) jump.push(el('button', { textContent: 'Museum results ↓', onclick: () => $('live').scrollIntoView({ behavior: 'smooth' }) }));
   $('index').replaceChildren(...out);
   $('jump').replaceChildren(...jump);
   $('count').textContent = `${list.length} of ${works.length} works`;
 }
 
 /* One block per source; each fills in when its API answers. */
-function drawYear() {
-  const id = ++run, d = span(year), a = year - d, b = Math.min(NOW, year + d);
-  const near = works.filter(w => medium === 'all' || group(w.medium) === medium)
-    .sort((x, y) => Math.abs(x.year - year) - Math.abs(y.year - year)).slice(0, 6).sort((x, y) => x.year - y.year);
-  const title = el('h2', {}, `${fmt(a)} to ${fmt(b)}`);
-  const blocks = [title, el('h3', { textContent: 'Nearest works in the index' }), el('div', { className: 'grid' }, ...near.map(w => card(w)))];
+function drawLive() {
+  const id = ++run, [a, b] = range;
+  const title = el('h2', {}, 'Museum results', el('small', { textContent: label(range) }));
+  const blocks = [title, el('p', { className: 'status', textContent: 'The date range and the medium apply here. The sort order and the score filters apply only to the index.' })];
   const loaders = SOURCES.map(src => {
     const grid = el('div', { className: 'grid' }), status = el('p', { className: 'status' });
     const more = el('button', { textContent: 'More', hidden: true });
     let p = 1;
-    const block = el('div', {}, el('h3', { textContent: src.name }), grid, status, more);
+    const block = el('div', {}, el('h3', { textContent: src.name }), src.note && src.note(a, b) ? el('p', { className: 'status', textContent: src.note(a, b) }) : null, grid, status, more);
     blocks.push(block);
     const load = async () => {
       status.textContent = 'Loading…'; more.hidden = true;
@@ -228,26 +236,67 @@ function drawYear() {
   loaders.forEach(load => load());
 }
 
+const label = r => r === null ? 'All years' : r[0] === r[1] ? fmt(r[0]) : `${fmt(r[0])} to ${fmt(r[1])}`;
+const around = y => [y - span(y), y + span(y)];
+
+/* Put two years in order, inside the timeline. The full timeline is the same as no range. */
+function tidy(a, b) {
+  const clamp = y => Math.max(-68000, Math.min(NOW, y)) || 1;   // there is no year 0
+  [a, b] = [clamp(Math.min(a, b)), clamp(Math.max(a, b))];
+  return a === -68000 && b === NOW ? null : [a, b];
+}
+
+/* Addresses: "#/", "#/years/1600/1700", then a medium and the sort query. The older "#/year/1650" still works. */
 function render() {
   const [path, query] = location.hash.split('?');
   readView(query);
-  const [, y, m] = path.match(/^#\/(?:year\/(-?\d+)|all)(?:\/(\w+))?/) || [];
-  year = y === undefined ? null : Math.max(-68000, Math.min(NOW, Number(y)));
+  const [, one, a, b, m] = path.match(/^#\/(?:year\/(-?\d+)|years\/(-?\d+)\/(-?\d+)|all)(?:\/(\w+))?/) || [];
+  range = one !== undefined ? tidy(...around(+one)) : a !== undefined ? tidy(+a, +b) : null;
   medium = MEDIA[m] ? m : 'all';
-  $('index').hidden = $('jump').hidden = $('tools').hidden = year !== null;
-  $('live').hidden = year === null;
-  $('yearLabel').textContent = year === null ? 'All years' : fmt(year);
-  $('slider').value = year === null ? 1000 : toPos(year);
+  drawTimeline();
   [...$('media').children].forEach(c => c.setAttribute('aria-pressed', c.dataset.m === medium));
-  if (year === null) { run++; drawControls(); drawIndex(); } else drawYear();
+  drawControls(); drawIndex();
+  const key = range ? [...range, medium].join() : '';
+  $('live').hidden = !range;
+  if (key !== liveKey) {   // a new sort order does not need new museum results
+    liveKey = key; run++; clearTimeout(render.wait);
+    $('live').replaceChildren();
+    if (range) render.wait = setTimeout(drawLive, 400);   // arrow keys can change the range many times
+  }
 }
 
-const hashFor = (y, m) => (y === null ? (m === 'all' ? '#/' : `#/all/${m}`) : `#/year/${y}` + (m === 'all' ? '' : `/${m}`)) + viewQuery();
-function go(y, m = medium) { location.hash = hashFor(y, m); window.scrollTo({ top: 0 }); }
+const hashFor = (r, m) => (r === null ? (m === 'all' ? '#/' : `#/all/${m}`) : `#/years/${r[0]}/${r[1]}` + (m === 'all' ? '' : `/${m}`)) + viewQuery();
+function go(r, m = medium) {
+  const hash = hashFor(r && tidy(...r), m);
+  if (hash === (location.hash || '#/')) render(); else location.hash = hash;
+  window.scrollTo({ top: 0 });
+}
 
+/* The handles. A handle keeps its exact place when it already shows the right year. */
+const FULL = [-68000, NOW];
+const handles = () => [toYear(+$('from').value), toYear(+$('to').value)];
+function drawTimeline() {
+  const r = range || FULL;
+  ['from', 'to'].forEach((id, i) => { if (toYear(+$(id).value) !== r[i]) $(id).value = toPos(r[i]); });
+  $('allYears').hidden = !range;
+  $('prev').disabled = !range || range[0] <= FULL[0];
+  $('next').disabled = !range || range[1] >= FULL[1];
+  drawHandles();
+}
+function drawHandles() {
+  const lo = +$('from').value, hi = +$('to').value, years = handles();
+  $('yearLabel').textContent = label(tidy(...years));
+  $('fill').style.left = `calc(11px + (100% - 22px) * ${lo / 1000})`; $('fill').style.width = `calc((100% - 22px) * ${(hi - lo) / 1000})`;
+  $('from').style.zIndex = lo > 500 ? 2 : 1; $('to').style.zIndex = lo > 500 ? 1 : 2;   // so handles that meet can part again
+  ['from', 'to'].forEach((id, i) => $(id).setAttribute('aria-valuetext', fmt(years[i])));
+}
+
+/* Move to the next range of the same width on the timeline. */
 function step(dir) {
-  const from = year ?? NOW;
-  go(Math.max(-68000, Math.min(NOW, from + dir * (2 * span(from) + 1))));
+  const [a, b] = range, width = toPos(b) - toPos(a);
+  const start = (dir > 0 ? b + 1 : a - 1) || dir;
+  const end = toYear(Math.max(0, Math.min(1000, toPos(start) + dir * width)));
+  go([start, end]);
 }
 
 /* Accepts "1650", "-500", "500 BCE" and "40,000 bc". */
@@ -258,19 +307,53 @@ function parseYear(s) {
 }
 
 $('media').append(...Object.entries(MEDIA).map(([k, v]) => {
-  const b = el('button', { textContent: v, onclick: () => go(year, k) }); b.dataset.m = k; return b;
+  const b = el('button', { textContent: v, onclick: () => go(range, k) }); b.dataset.m = k; return b;
 }));
+/* Accepts one year, or two years with "to" or a dash. "500 to 300 BCE" puts both years BCE. */
+function parseRange(s) {
+  const parts = s.trim().split(/\s*(?:\bto\b|–|—)\s*|(?<=[\da-z])\s*-\s*(?=\d)/i);
+  if (parts.length === 2 && /^[\d,\s]+$/.test(parts[0]) && /bce?$/i.test(parts[1].trim())) parts[0] += 'BCE';
+  const years = parts.map(parseYear);
+  if (years.includes(null) || years.length > 2) return null;
+  return years.length === 1 ? around(years[0]) : years;
+}
 $('ticks').append(...[-68000, -3000, 500, 1600, 1900, NOW].map(y => {
-  const s = el('span', { textContent: y === NOW ? 'Today' : fmt(y) }); s.style.left = toPos(y) / 10 + '%'; return s;
+  const s = el('span', { textContent: y === NOW ? 'Today' : fmt(y) }); s.style.left = `calc(11px + (100% - 22px) * ${toPos(y) / 1000})`; return s;
 }));
-$('slider').oninput = e => { $('yearLabel').textContent = fmt(toYear(+e.target.value)); };
-$('slider').onchange = e => go(toYear(+e.target.value));
+for (const id of ['from', 'to']) {
+  $(id).oninput = () => {
+    const other = +$(id === 'from' ? 'to' : 'from').value;
+    if (id === 'from' ? +$(id).value > other : +$(id).value < other) $(id).value = other;   // a handle stops at the other one
+    drawHandles();
+  };
+  $(id).onchange = () => go(handles());
+  $(id).onkeydown = e => {   // one year per key at least, so that a key always moves the range
+    const move = { ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1, PageDown: -10, PageUp: 10 }[e.key];
+    if (!move) return;
+    e.preventDefault();
+    const i = id === 'from' ? 0 : 1, r = handles(), before = r[i];
+    r[i] = toYear(Math.max(0, Math.min(1000, toPos(before) + move * 2)));
+    if (r[i] === before) r[i] += Math.sign(move);
+    r[i] = i ? Math.max(r[0], r[1]) : Math.min(r[0], r[1]);
+    go(r);
+  };
+}
+$('range').onclick = e => {
+  if (e.target.tagName === 'INPUT') return;
+  const box = $('range').getBoundingClientRect(), pos = Math.max(0, Math.min(1000, (e.clientX - box.left - 11) / (box.width - 22) * 1000));
+  const near = Math.abs(pos - $('from').value) <= Math.abs(pos - $('to').value) ? 'from' : 'to';
+  $(near).value = pos; go(handles());
+};
+$('allYears').onclick = () => go(null);
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
+$('yearInput').oninput = () => $('yearInput').setCustomValidity('');
 $('yearForm').onsubmit = e => {
   e.preventDefault();
-  const y = parseYear($('yearInput').value);
-  if (y !== null) go(y);
+  const r = parseRange($('yearInput').value);
+  if (r) return go(r);
+  $('yearInput').setCustomValidity('Write a year or a range, such as 1650, 500 BCE or 1600 to 1700.');
+  $('yearInput').reportValidity();
 };
 $('sort').append(...Object.entries({ date: 'Date', total: FILTERS.total, ...CRITERIA })
   .map(([value, textContent]) => el('option', { value, textContent })));

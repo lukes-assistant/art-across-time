@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Art Across Time</title>
 <meta name="description" content="Browse two-dimensional and low-relief art by year, from Sulawesi cave painting to today.">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header>
@@ -13,18 +13,23 @@
   <p>Paintings, drawings, prints, photographs, textiles and reliefs, from about 67,800 years ago to today. <a href="methodology.html">Methodology</a></p>
 </header>
 
-<nav class="bar" aria-label="Choose a year and a medium">
+<nav class="bar" aria-label="Choose a date range and a medium">
   <div class="yearrow">
     <button id="prev" title="Earlier" aria-label="Earlier">◀</button>
     <output id="yearLabel">All years</output>
     <button id="next" title="Later" aria-label="Later">▶</button>
     <form id="yearForm">
-      <input id="yearInput" inputmode="numeric" placeholder="1650 or 500 BCE" aria-label="Year">
+      <input id="yearInput" inputmode="numeric" placeholder="1650 or 1600 to 1700" aria-label="Year or date range">
       <button>Go</button>
     </form>
+    <button id="allYears" hidden>All years</button>
     <a id="home" href="#/">The 300</a>
   </div>
-  <input id="slider" type="range" min="0" max="1000" value="1000" aria-label="Timeline">
+  <div id="range">
+    <div id="fill"></div>
+    <input id="from" type="range" min="0" max="1000" step="any" value="0" aria-label="Start of the date range">
+    <input id="to" type="range" min="0" max="1000" step="any" value="1000" aria-label="End of the date range">
+  </div>
   <div id="ticks"></div>
   <div id="media" class="chips"></div>
 </nav>
@@ -70,7 +75,7 @@
   <a href="https://query.wikidata.org/">Wikidata / Wikimedia Commons</a>.
   Each image keeps the rights and licence of its source.</p>
 </footer>
-<script src="sources.js"></script>
-<script src="app.js?v=12"></script>
+<script src="sources.js?v=2"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>

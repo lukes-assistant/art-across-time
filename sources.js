@@ -84,6 +84,7 @@ const SOURCES = [
     types: { all: '', drawing: 'drawing', print: 'print', photograph: 'photo' },
     async search(a, b, m, page) {
       if (!(m in this.types) || b < 1000) return null;
+      a = Math.max(a, 1000);
       const j = await getJSON('https://www.loc.gov/photos/?' + qs({ dates: `${a}/${b}`, q: this.types[m],
         fa: 'online-format:image', fo: 'json', c: PAGE, sp: page }));
       return j.results.filter(x => x.image_url?.length && !x.image_url[0].includes('/static/')).map(x => {
@@ -95,21 +96,26 @@ const SOURCES = [
   },
   {
     name: 'Wikidata and Wikimedia Commons',
+    note: (a, b) => b > 1206 && b - a > 5 ? 'In a long range, each page shows one part of the period.' : '',
     types: { all: 'Q3305213 Q93184 Q11060274 Q22669139 Q133067 Q22669857 Q219423 Q125191 Q28823',
       painting: 'Q3305213 Q22669857 Q219423 Q184296', drawing: 'Q93184', print: 'Q11060274 Q11835431 Q18219090', photograph: 'Q125191',
       textile: 'Q184296 Q28966302', relief: 'Q245117 Q133067', manuscript: 'Q48498 Q8362' },
     async search(a, b, m, page) {
       if (!this.types[m]) return null;
       const d = y => `"${y < 0 ? '-' : ''}${String(Math.abs(y)).padStart(4, '0')}-01-01T00:00:00Z"^^xsd:dateTime`;
-      const mid = Math.round((a + b) / 2);
-      if (mid > 1200) { a = Math.max(a, mid - 2); b = Math.min(b, mid + 2); }
+      // A long recent range is too slow for one query, so each page takes a different part of it.
+      const parts = a <= 1200 ? [[a, Math.min(b, 1200)]] : [], lo = Math.max(a, 1201);
+      if (b >= lo) parts.push(...(b - lo <= 5 ? [[lo, b]] : [.5, .25, .75, .1, .9, .4, .6].map(f => {
+        const y = Math.round(lo + (b - lo) * f); return [Math.max(lo, y - 2), Math.min(b, y + 2)]; })));
+      const offset = Math.floor((page - 1) / parts.length) * PAGE;
+      [a, b] = parts[(page - 1) % parts.length];
       const q = `SELECT ?item ?itemLabel ?pic ?date ?maker WHERE {
         { SELECT ?item (SAMPLE(?img) AS ?pic) (MIN(?d) AS ?date) (MAX(?sl) AS ?n) WHERE {
             ?item wdt:P571 ?d. hint:Prior hint:rangeSafe true. FILTER(?d >= ${d(a)} && ?d < ${d(b + 1)})
             ?item wdt:P31 ?t. VALUES ?t { ${this.types[m].split(' ').map(x => 'wd:' + x).join(' ')} }
             ?item wikibase:sitelinks ?sl. FILTER(?sl > 1) ?item wdt:P18 ?img.
             hint:SubQuery hint:optimizer "None".
-          } GROUP BY ?item ORDER BY DESC(?n) LIMIT ${PAGE} OFFSET ${(page - 1) * PAGE} }
+          } GROUP BY ?item ORDER BY DESC(?n) LIMIT ${PAGE} OFFSET ${offset} }
         OPTIONAL { ?item wdt:P170 ?c. ?c rdfs:label ?maker. FILTER(LANG(?maker) = "en") }
         SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
       } ORDER BY DESC(?n)`;
@@ -127,7 +133,8 @@ const SOURCES = [
     name: 'Wellcome Collection',
     types: { all: true },
     async search(a, b, m, page) {
-      if (!this.types[m] || a < 1000) return null;
+      if (!this.types[m] || b < 1000) return null;
+      a = Math.max(a, 1000);
       const j = await getJSON('https://api.wellcomecollection.org/catalogue/v2/images?' + qs({
         'source.production.dates.from': `${a}-01-01`, 'source.production.dates.to': `${b}-12-31`,
         include: 'source.contributors', pageSize: PAGE, page }));
