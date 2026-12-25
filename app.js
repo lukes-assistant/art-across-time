@@ -44,7 +44,7 @@ const total = w => Math.round(Object.values(w.scores).reduce((t, v) => t + v.the
 const FILTERS = { total: 'Total (sum of 18)', ...CRITERIA };
 
 /* Sort and filter state. It lives in the address after "?", so a view can be shared. */
-let view = { sort: 'date', when: 'now', asc: true, min: {} };
+let view = { sort: 'total', when: 'now', asc: false, min: {} };
 function value(w, key, when = view.when) {
   if (key === 'total') return total(w);
   if (key === 'overall') return Object.keys(CRITERIA).reduce((t, k) => t + value(w, k, when), 0) / 9;
@@ -58,8 +58,8 @@ const passes = w => Object.entries(view.min).every(([k, m]) => value(w, k) >= m)
 
 function readView(query) {
   const p = new URLSearchParams(query);
-  view = { sort: 'date', when: WHEN[p.get('when')] ? p.get('when') : 'now', asc: true, min: {} };
-  if (FILTERS[p.get('sort')] || p.get('sort') === 'overall') view.sort = p.get('sort');
+  view = { sort: 'total', when: WHEN[p.get('when')] ? p.get('when') : 'now', asc: true, min: {} };
+  if (FILTERS[p.get('sort')] || ['date', 'overall'].includes(p.get('sort'))) view.sort = p.get('sort');
   view.asc = p.has('dir') ? p.get('dir') === 'asc' : view.sort === 'date';
   for (const part of (p.get('min') || '').split(',')) {
     const [k, v] = part.split(':');
@@ -68,7 +68,7 @@ function readView(query) {
 }
 function viewQuery() {
   const p = [];
-  if (view.sort !== 'date') p.push('sort=' + view.sort);
+  if (view.sort !== 'total') p.push('sort=' + view.sort);
   if (view.when !== 'now') p.push('when=' + view.when);
   if (view.asc !== (view.sort === 'date')) p.push('dir=' + (view.asc ? 'asc' : 'desc'));
   const min = Object.entries(view.min).map(([k, v]) => `${k}:${v}`).join(',');
