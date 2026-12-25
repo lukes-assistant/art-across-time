@@ -365,5 +365,5 @@ $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
-fetch('data/curated.json?v=10').then(r => r.json()).then(j => { works = j; render(); })
+fetch('data/curated.json?v=11').then(r => r.json()).then(j => { works = j; render(); })
   .catch(() => { $('index').textContent = 'The index did not load.'; });
