@@ -33,7 +33,7 @@
     "then": 1.0,
     "now": 0.1
    },
-   "lasting_impact": 0.6,
+   "lasting_impact": 0.25,
    "aesthetic": {
     "then": 1.0,
     "now": 0.3
@@ -62,7 +62,7 @@
     "then": "No viewer had a surviving older image to rival it.",
     "now": "It is faint, and many viewers need the tracing."
    },
-   "lasting_impact": "The stencil habit continued for millennia and now marks the start of images.",
+   "lasting_impact": "Its date became known only in 2026, so its effect is recent.",
    "aesthetic": {
     "then": "It is the whole aesthetic standard of its moment.",
     "now": "The faded pigment gives a quiet, limited beauty."
@@ -94,7 +94,7 @@
    "originality": 1.0,
    "message": {
     "then": 1.0,
-    "now": 0.8
+    "now": 0.5
    },
    "hype": {
     "then": 1.0,
@@ -108,7 +108,7 @@
     "then": 1.0,
     "now": 0.24
    },
-   "lasting_impact": 0.6,
+   "lasting_impact": 0.3,
    "aesthetic": {
     "then": 1.0,
     "now": 0.45
@@ -137,7 +137,7 @@
     "then": "A story on a wall had no surviving precedent.",
     "now": "Damage makes the first look hard to read."
    },
-   "lasting_impact": "It changed accounts of early storytelling, but only since its recent study.",
+   "lasting_impact": "It changed accounts of early storytelling, but only since 2024.",
    "aesthetic": {
     "then": "It is the finest surviving scene of its moment.",
     "now": "The large red pig has charm, but it is badly worn."
@@ -156,7 +156,7 @@
   "place": "Ardèche, France",
   "medium": "Cave painting",
   "genre": "Animal",
-  "note": "Shading and overlap give the animals volume and movement.",
+  "note": "Shading and overlap give the animals volume and movement. The image shows a museum replica.",
   "year": -34000,
   "id": "panel-of-the-lions-chauvet-cave",
   "link": "https://en.wikipedia.org/wiki/Chauvet_Cave",
@@ -183,7 +183,7 @@
     "then": 1.0,
     "now": 0.86
    },
-   "lasting_impact": 0.75,
+   "lasting_impact": 0.65,
    "aesthetic": {
     "then": 0.99,
     "now": 0.91
@@ -205,14 +205,14 @@
     "now": "The 1994 discovery and films made it famous."
    },
    "impact": {
-    "then": "The cave shows a mature school of drawing.",
+    "then": "It suggests an established school, but its effect on others is unverified.",
     "now": "It overturned the idea that art slowly improved from crude starts."
    },
    "first_impression": {
     "then": "The animals would have seemed alive by firelight.",
     "now": "Viewers are shocked that it is so old."
    },
-   "lasting_impact": "It now shapes every account of Ice Age art.",
+   "lasting_impact": "It shapes accounts of Ice Age art, but only since 1994.",
    "aesthetic": {
     "then": "The line and shading were supreme for the time.",
     "now": "The charcoal modelling is still beautiful."
@@ -244,7 +244,7 @@
    "originality": 0.92,
    "message": {
     "then": 0.9,
-    "now": 0.62
+    "now": 0.4
    },
    "hype": {
     "then": 0.9,
@@ -355,7 +355,7 @@
     "now": "It is the most famous cave art in the world."
    },
    "impact": {
-    "then": "It represents the height of its painting tradition.",
+    "then": "It suggests a strong tradition, but its effect on others is unverified.",
     "now": "Picasso-era artists and designers drew on its imagery."
    },
    "first_impression": {
@@ -430,7 +430,7 @@
     "now": "Its image is a national and textbook icon."
    },
    "impact": {
-    "then": "It shows a refined local school.",
+    "then": "It suggests a refined local school, but its effect on others is unverified.",
     "now": "Modern artists praised it and borrowed its force."
    },
    "first_impression": {
@@ -469,7 +469,7 @@
    "originality": 0.92,
    "message": {
     "then": 0.82,
-    "now": 0.52
+    "now": 0.3
    },
    "hype": {
     "then": 0.85,
@@ -541,13 +541,13 @@
   "license": "Public domain",
   "credit": "Mariano",
   "scores": {
-   "originality": 0.6,
+   "originality": 0.3,
    "message": {
     "then": 0.92,
     "now": 0.85
    },
    "hype": {
-    "then": 0.85,
+    "then": 0.6,
     "now": 0.74
    },
    "impact": {
@@ -622,7 +622,7 @@
     "now": 0.78
    },
    "hype": {
-    "then": 0.92,
+    "then": 0.8,
     "now": 0.62
    },
    "impact": {
@@ -640,7 +640,7 @@
    },
    "skill": 0.75,
    "human_value": {
-    "then": 0.85,
+    "then": 0.6,
     "now": 0.8
    }
   },
@@ -697,7 +697,7 @@
     "now": 0.72
    },
    "hype": {
-    "then": 0.85,
+    "then": 0.55,
     "now": 0.65
    },
    "impact": {
@@ -847,7 +847,7 @@
     "now": 0.55
    },
    "hype": {
-    "then": 0.78,
+    "then": 0.45,
     "now": 0.48
    },
    "impact": {
@@ -865,7 +865,7 @@
    },
    "skill": 0.55,
    "human_value": {
-    "then": 0.8,
+    "then": 0.55,
     "now": 0.68
    }
   },
@@ -916,7 +916,7 @@
   "license": "Public domain",
   "credit": "",
   "scores": {
-   "originality": 0.55,
+   "originality": 0.45,
    "message": {
     "then": 0.85,
     "now": 0.72
@@ -940,7 +940,7 @@
    },
    "skill": 0.75,
    "human_value": {
-    "then": 0.75,
+    "then": 0.5,
     "now": 0.75
    }
   },
@@ -951,11 +951,11 @@
     "now": "The hunt reads clearly today."
    },
    "hype": {
-    "then": "Few people saw inside a private tomb.",
+    "then": "It was in one official's tomb-chapel, so its audience was small.",
     "now": "It is a popular British Museum image."
    },
    "impact": {
-    "then": "A closed tomb could influence few artists.",
+    "then": "It served one tomb-chapel, and no wide influence is known.",
     "now": "Its modern reach is mostly educational."
    },
    "first_impression": {
@@ -991,7 +991,7 @@
   "license": "Public domain",
   "credit": "Photographed by the British Museum; original artist unknown",
   "scores": {
-   "originality": 0.45,
+   "originality": 0.3,
    "message": {
     "then": 0.92,
     "now": 0.82
@@ -1090,7 +1090,7 @@
    },
    "skill": 0.95,
    "human_value": {
-    "then": 0.75,
+    "then": 0.5,
     "now": 0.85
    }
   },
@@ -1165,7 +1165,7 @@
    },
    "skill": 0.75,
    "human_value": {
-    "then": 0.7,
+    "then": 0.55,
     "now": 0.78
    }
   },
@@ -1291,7 +1291,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "Phillip Maiwald (Nikopol)",
   "scores": {
-   "originality": 0.6,
+   "originality": 0.4,
    "message": {
     "then": 0.9,
     "now": 0.6
@@ -1315,7 +1315,7 @@
    },
    "skill": 0.8,
    "human_value": {
-    "then": 0.65,
+    "then": 0.5,
     "now": 0.65
    }
   },
@@ -1390,7 +1390,7 @@
    },
    "skill": 0.35,
    "human_value": {
-    "then": 0.7,
+    "then": 0.5,
     "now": 0.7
    }
   },
@@ -1519,7 +1519,7 @@
    "originality": 0.8,
    "message": {
     "then": 0.92,
-    "now": 0.7
+    "now": 0.5
    },
    "hype": {
     "then": 0.4,
@@ -1594,7 +1594,7 @@
    "originality": 0.75,
    "message": {
     "then": 0.6,
-    "now": 0.4
+    "now": 0.25
    },
    "hype": {
     "then": 0.55,
@@ -1672,7 +1672,7 @@
     "now": 0.8
    },
    "hype": {
-    "then": 0.8,
+    "then": 0.5,
     "now": 0.72
    },
    "impact": {
@@ -1690,7 +1690,7 @@
    },
    "skill": 0.95,
    "human_value": {
-    "then": 0.75,
+    "then": 0.5,
     "now": 0.8
    }
   },
@@ -1840,7 +1840,7 @@
    },
    "skill": 0.75,
    "human_value": {
-    "then": 0.7,
+    "then": 0.55,
     "now": 0.82
    }
   },
@@ -1976,7 +1976,7 @@
     "now": 0.65
    },
    "impact": {
-    "then": 0.55,
+    "then": 0.35,
     "now": 0.45
    },
    "first_impression": {
@@ -2122,7 +2122,7 @@
     "now": 0.35
    },
    "hype": {
-    "then": 0.65,
+    "then": 0.4,
     "now": 0.2
    },
    "impact": {
@@ -2131,7 +2131,7 @@
    },
    "first_impression": {
     "then": 0.4,
-    "now": -0.1
+    "now": 0.05
    },
    "lasting_impact": 0.35,
    "aesthetic": {
@@ -2197,7 +2197,7 @@
     "now": 0.62
    },
    "hype": {
-    "then": 0.65,
+    "then": 0.5,
     "now": 0.3
    },
    "impact": {
@@ -2251,16 +2251,16 @@
  },
  {
   "date": "c. 700–720",
-  "title": "Lindisfarne Gospels, carpet page",
+  "title": "Lindisfarne Gospels, Matthew opening page",
   "maker": "Eadfrith",
   "place": "Northumbria",
   "medium": "Manuscript",
   "genre": "Ornament",
-  "note": "Interlace fills the page with exact geometry.",
+  "note": "Interlaced letters open the Gospel of Matthew.",
   "year": 715,
-  "id": "lindisfarne-gospels-carpet-page",
+  "id": "lindisfarne-gospels-matthew-opening-page",
   "link": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels",
-  "thumb": "img/lindisfarne-gospels-carpet-page.jpg",
+  "thumb": "img/lindisfarne-gospels-matthew-opening-page.jpg",
   "full": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/LindisfarneFol27rIncipitMatt.jpg/1280px-LindisfarneFol27rIncipitMatt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "file_page": "https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg",
   "license": "Public domain",
@@ -2365,7 +2365,7 @@
    },
    "skill": 0.75,
    "human_value": {
-    "then": 0.7,
+    "then": 0.5,
     "now": 0.68
    }
   },
@@ -2426,7 +2426,7 @@
     "now": 0.8
    },
    "impact": {
-    "then": 0.45,
+    "then": 0.3,
     "now": 0.6
    },
    "first_impression": {
@@ -2494,7 +2494,7 @@
    "originality": 0.6,
    "message": {
     "then": 0.85,
-    "now": 0.68
+    "now": 0.5
    },
    "hype": {
     "then": 0.85,
@@ -2661,11 +2661,11 @@
    "lasting_impact": 0.7,
    "aesthetic": {
     "then": 0.62,
-    "now": 0.62
+    "now": 0.7
    },
    "skill": 0.75,
    "human_value": {
-    "then": 0.6,
+    "then": 0.5,
     "now": 0.78
    }
   },
@@ -2690,7 +2690,7 @@
    "lasting_impact": "It is a primary public image of 1066.",
    "aesthetic": {
     "then": "The colour and rhythm were pleasing.",
-    "now": "The naive charm appeals."
+    "now": "The naive charm appeals, and people often copy its style."
    },
    "skill": "About seventy metres of embroidery show great effort.",
    "human_value": {
@@ -2791,7 +2791,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Randy Levine",
   "scores": {
-   "originality": 0.5,
+   "originality": 0.35,
    "message": {
     "then": 0.65,
     "now": 0.45
@@ -2941,10 +2941,10 @@
   "license": "Public domain",
   "credit": "Unknown authorUnknown author",
   "scores": {
-   "originality": 0.4,
+   "originality": 0.25,
    "message": {
     "then": 0.9,
-    "now": 0.65
+    "now": 0.2
    },
    "hype": {
     "then": 0.25,
@@ -3026,7 +3026,7 @@
     "now": 0.18
    },
    "impact": {
-    "then": 0.45,
+    "then": 0.25,
     "now": 0.2
    },
    "first_impression": {
@@ -3166,7 +3166,7 @@
   "license": "Public domain",
   "credit": "Duccio di Buoninsegna",
   "scores": {
-   "originality": 0.6,
+   "originality": 0.4,
    "message": {
     "then": 0.9,
     "now": 0.68
@@ -3256,7 +3256,7 @@
    },
    "first_impression": {
     "then": 0.15,
-    "now": -0.15
+    "now": 0.05
    },
    "lasting_impact": 0.35,
    "aesthetic": {
@@ -3319,7 +3319,7 @@
    "originality": 0.72,
    "message": {
     "then": 0.92,
-    "now": 0.82
+    "now": 0.6
    },
    "hype": {
     "then": 0.6,
@@ -3415,7 +3415,7 @@
    },
    "skill": 0.9,
    "human_value": {
-    "then": 0.7,
+    "then": 0.5,
     "now": 0.72
    }
   },
@@ -3469,10 +3469,10 @@
    "originality": 0.92,
    "message": {
     "then": 0.82,
-    "now": 0.8
+    "now": 0.6
    },
    "hype": {
-    "then": 0.6,
+    "then": 0.35,
     "now": 0.84
    },
    "impact": {
@@ -3490,7 +3490,7 @@
    },
    "skill": 0.97,
    "human_value": {
-    "then": 0.75,
+    "then": 0.5,
     "now": 0.8
    }
   },
@@ -3622,7 +3622,7 @@
     "now": 0.78
    },
    "hype": {
-    "then": 0.65,
+    "then": 0.45,
     "now": 0.97
    },
    "impact": {
@@ -3640,7 +3640,7 @@
    },
    "skill": 0.8,
    "human_value": {
-    "then": 0.85,
+    "then": 0.6,
     "now": 0.92
    }
   },
@@ -3769,10 +3769,10 @@
    "originality": 0.6,
    "message": {
     "then": 0.72,
-    "now": 0.72
+    "now": 0.6
    },
    "hype": {
-    "then": 0.55,
+    "then": 0.35,
     "now": 0.65
    },
    "impact": {
@@ -3790,12 +3790,12 @@
    },
    "skill": 0.92,
    "human_value": {
-    "then": 0.7,
+    "then": 0.5,
     "now": 0.72
    }
   },
   "why": {
-   "originality": "A captive unicorn in a flower field was enchanting.",
+   "originality": "A lone captive unicorn on a flower field varied a known tapestry type.",
    "message": {
     "then": "The fenced beast suggests love or Christ.",
     "now": "Capture is clear, the allegory is not."
@@ -3844,7 +3844,7 @@
    "originality": 0.65,
    "message": {
     "then": 0.85,
-    "now": 0.65
+    "now": 0.45
    },
    "hype": {
     "then": 0.85,
@@ -3870,7 +3870,7 @@
    }
   },
   "why": {
-   "originality": "A giant cosmic disc was commanding.",
+   "originality": "It joined known cosmic signs in one giant carved disc.",
    "message": {
     "then": "It stated cosmic order to the Mexica.",
     "now": "The central face strikes, the calendar ideas are lost on many."
@@ -4020,7 +4020,7 @@
    }
   },
   "why": {
-   "originality": "An ideal nude pair in print was a showcase.",
+   "originality": "An ideal nude pair, built from measured proportions, was new in northern prints.",
    "message": {
     "then": "The Fall is clear from snake and fruit.",
     "now": "The story is known, the symbols are not."
@@ -4222,7 +4222,7 @@
     "now": 0.45
    },
    "hype": {
-    "then": 0.55,
+    "then": 0.4,
     "now": 0.28
    },
    "impact": {
@@ -4245,7 +4245,7 @@
    }
   },
   "why": {
-   "originality": "The rocks alive with hidden faces were dazzling.",
+   "originality": "Rocks with hidden faces gave a known court scene a new form.",
    "message": {
     "then": "The first king's court is shown in harmony.",
     "now": "The story needs the Shahnama."
@@ -4447,7 +4447,7 @@
     "now": 0.55
    },
    "hype": {
-    "then": 0.55,
+    "then": 0.4,
     "now": 0.18
    },
    "impact": {
@@ -4470,7 +4470,7 @@
    }
   },
   "why": {
-   "originality": "The turbulent diagonal was energetic.",
+   "originality": "The crowded diagonal chase gave new energy to a known court format.",
    "message": {
     "then": "The emperor's courage is shown.",
     "now": "The chaos reads, the event does not."
@@ -4626,7 +4626,7 @@
     "now": "The struggle and resolve read at once."
    },
    "hype": {
-    "then": "It provoked a court audience.",
+    "then": "It was a Medici court work, but no reaction from the time is known.",
     "now": "The artist's life has made it very current."
    },
    "impact": {
@@ -4690,7 +4690,7 @@
    },
    "skill": 0.93,
    "human_value": {
-    "then": 0.7,
+    "then": 0.5,
     "now": 0.85
    }
   },
@@ -4765,7 +4765,7 @@
    },
    "skill": 0.97,
    "human_value": {
-    "then": 0.8,
+    "then": 0.55,
     "now": 0.85
    }
   },
@@ -4840,7 +4840,7 @@
    },
    "skill": 0.85,
    "human_value": {
-    "then": 0.8,
+    "then": 0.5,
     "now": 0.94
    }
   },
@@ -4915,7 +4915,7 @@
    },
    "skill": 0.75,
    "human_value": {
-    "then": 0.75,
+    "then": 0.55,
     "now": 0.7
    }
   },
@@ -5047,7 +5047,7 @@
     "now": 0.72
    },
    "hype": {
-    "then": 0.65,
+    "then": 0.35,
     "now": 0.75
    },
    "impact": {
@@ -5065,7 +5065,7 @@
    },
    "skill": 0.82,
    "human_value": {
-    "then": 0.5,
+    "then": 0.4,
     "now": 0.55
    }
   },
@@ -5140,7 +5140,7 @@
    },
    "skill": 0.82,
    "human_value": {
-    "then": 0.7,
+    "then": 0.55,
     "now": 0.68
    }
   },
@@ -5290,7 +5290,7 @@
    },
    "skill": 0.65,
    "human_value": {
-    "then": 0.82,
+    "then": 0.65,
     "now": 0.87
    }
   },
@@ -5502,11 +5502,11 @@
    },
    "impact": {
     "then": 0.9,
-    "now": 0.85
+    "now": 0.55
    },
    "first_impression": {
     "then": 0.8,
-    "now": -0.2
+    "now": 0.05
    },
    "lasting_impact": 0.75,
    "aesthetic": {
@@ -5526,12 +5526,12 @@
     "now": "Viewers need to be told what to see."
    },
    "hype": {
-    "then": "The new process caused a sensation.",
+    "then": "The process caused a sensation in 1839, and this plate was an early example.",
     "now": "It is known through histories of photography."
    },
    "impact": {
     "then": "It helped announce photography.",
-    "now": "It stands at the root of a vast medium."
+    "now": "It is an early example of a medium that changed the world."
    },
    "first_impression": {
     "then": "The exact detail amazed Paris.",
@@ -5655,7 +5655,7 @@
     "now": 0.2
    },
    "first_impression": {
-    "then": 0.36,
+    "then": 0.15,
     "now": 0.3
    },
    "lasting_impact": 0.5,
@@ -5735,7 +5735,7 @@
    },
    "lasting_impact": 0.85,
    "aesthetic": {
-    "then": 0.55,
+    "then": 0.35,
     "now": 0.52
    },
    "skill": 0.6,
@@ -5793,7 +5793,7 @@
   "scores": {
    "originality": 0.88,
    "message": {
-    "then": 0.65,
+    "then": 0.35,
     "now": 0.52
    },
    "hype": {
@@ -5802,7 +5802,7 @@
    },
    "impact": {
     "then": 0.85,
-    "now": 0.85
+    "now": 0.7
    },
    "first_impression": {
     "then": -0.3,
@@ -5810,7 +5810,7 @@
    },
    "lasting_impact": 0.85,
    "aesthetic": {
-    "then": 0.5,
+    "then": 0.3,
     "now": 0.62
    },
    "skill": 0.3,
@@ -5831,7 +5831,7 @@
    },
    "impact": {
     "then": "It gave Impressionism its name.",
-    "now": "Its approach became common practice."
+    "now": "It named a movement, and other works spread the approach."
    },
    "first_impression": {
     "then": "Many saw a careless daub.",
@@ -5880,12 +5880,12 @@
     "now": 0.6
    },
    "first_impression": {
-    "then": 0.76,
+    "then": 0.5,
     "now": 0.6
    },
    "lasting_impact": 0.65,
    "aesthetic": {
-    "then": 0.78,
+    "then": 0.65,
     "now": 0.8
    },
    "skill": 0.85,
@@ -5955,7 +5955,7 @@
     "now": 0.88
    },
    "first_impression": {
-    "then": 0.5,
+    "then": 0.25,
     "now": 0.94
    },
    "lasting_impact": 0.9,
@@ -5965,7 +5965,7 @@
    },
    "skill": 0.65,
    "human_value": {
-    "then": 0.8,
+    "then": 0.5,
     "now": 0.98
    }
   },
@@ -6105,13 +6105,13 @@
     "now": 0.85
    },
    "first_impression": {
-    "then": 0.84,
+    "then": 0.3,
     "now": 0.88
    },
    "lasting_impact": 0.88,
    "aesthetic": {
-    "then": 0.45,
-    "now": 0.6
+    "then": 0.3,
+    "now": 0.75
    },
    "skill": 0.35,
    "human_value": {
@@ -6140,7 +6140,7 @@
    "lasting_impact": "It is a permanent symbol of modern anxiety.",
    "aesthetic": {
     "then": "Many found it ugly.",
-    "now": "Its force matters more than beauty."
+    "now": "Its force matters more than beauty, and people copy it everywhere."
    },
    "skill": "The crude handling shows little display of skill.",
    "human_value": {
@@ -6195,7 +6195,7 @@
    }
   },
   "why": {
-   "originality": "A wide frieze on life and death was ambitious.",
+   "originality": "It put the stages of life in one wide frieze with invented symbols.",
    "message": {
     "then": "The title states its great questions.",
     "now": "The questions remain clear with the title."
@@ -6244,7 +6244,7 @@
    "originality": 0.85,
    "message": {
     "then": 0.9,
-    "now": 0.8
+    "now": 0.5
    },
    "hype": {
     "then": 0.25,
@@ -6345,7 +6345,7 @@
    }
   },
   "why": {
-   "originality": "Two lovers dissolved in gold was lavish.",
+   "originality": "It joined flat gold ornament and a modern embrace in a new way.",
    "message": {
     "then": "The embrace is tender and clear.",
     "now": "Love reads at once."
@@ -6393,7 +6393,7 @@
   "scores": {
    "originality": 0.99,
    "message": {
-    "then": 0.6,
+    "then": 0.3,
     "now": 0.55
    },
    "hype": {
@@ -6405,7 +6405,7 @@
     "now": 0.3
    },
    "first_impression": {
-    "then": 0.6,
+    "then": 0.35,
     "now": 0.68
    },
    "lasting_impact": 0.4,
@@ -6469,7 +6469,7 @@
    "originality": 0.99,
    "message": {
     "then": 0.8,
-    "now": 0.74
+    "now": 0.35
    },
    "hype": {
     "then": 0.7,
@@ -6486,7 +6486,7 @@
    "lasting_impact": 0.85,
    "aesthetic": {
     "then": 0.08,
-    "now": 0.08
+    "now": 0.2
    },
    "skill": 0.04,
    "human_value": {
@@ -6515,7 +6515,7 @@
    "lasting_impact": "It changed what a painting can be.",
    "aesthetic": {
     "then": "It refused conventional beauty.",
-    "now": "It offers very little beauty."
+    "now": "It offers little beauty, although artists often repeat it."
    },
    "skill": "A plain square shows almost no skill.",
    "human_value": {
@@ -6543,7 +6543,7 @@
   "scores": {
    "originality": 0.88,
    "message": {
-    "then": 0.45,
+    "then": 0.35,
     "now": 0.36
    },
    "hype": {
@@ -6636,7 +6636,7 @@
    "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.55,
-    "now": 0.6
+    "now": 0.72
    },
    "skill": 0.25,
    "human_value": {
@@ -6665,7 +6665,7 @@
    "lasting_impact": "It remains a reference for modern design.",
    "aesthetic": {
     "then": "The balance was refined.",
-    "now": "The clean colour pleases many."
+    "now": "The clean colour pleases many, and designers copy it widely."
    },
    "skill": "The exact balance is careful, with little manual display.",
    "human_value": {
@@ -6693,7 +6693,7 @@
   "scores": {
    "originality": 0.6,
    "message": {
-    "then": 0.75,
+    "then": 0.5,
     "now": 0.72
    },
    "hype": {
@@ -6711,7 +6711,7 @@
    "lasting_impact": 0.55,
    "aesthetic": {
     "then": 0.45,
-    "now": 0.45
+    "now": 0.62
    },
    "skill": 0.7,
    "human_value": {
@@ -6740,7 +6740,7 @@
    "lasting_impact": "It is a fixed American symbol, often parodied.",
    "aesthetic": {
     "then": "The finish was neat.",
-    "now": "The beauty is plain."
+    "now": "The beauty is plain, but it is among the most copied paintings."
    },
    "skill": "The careful detail is solid work.",
    "human_value": {
@@ -6786,7 +6786,7 @@
    "lasting_impact": 0.75,
    "aesthetic": {
     "then": 0.68,
-    "now": 0.66
+    "now": 0.72
    },
    "skill": 0.4,
    "human_value": {
@@ -6815,7 +6815,7 @@
    "lasting_impact": "It stands for the Depression and guides photojournalism.",
    "aesthetic": {
     "then": "The image was strong.",
-    "now": "The composition is beautiful in a grave way."
+    "now": "The composition is beautiful in a grave way, and it is widely reproduced."
    },
    "skill": "The framing and timing show a trained eye.",
    "human_value": {
@@ -6861,7 +6861,7 @@
    "lasting_impact": 0.92,
    "aesthetic": {
     "then": 0.55,
-    "now": 0.58
+    "now": 0.7
    },
    "skill": 0.72,
    "human_value": {
@@ -6890,7 +6890,7 @@
    "lasting_impact": "It remains a central work against war.",
    "aesthetic": {
     "then": "The harsh form was not pretty.",
-    "now": "The stark beauty moves some."
+    "now": "The stark beauty moves some, and copies appear in many places."
    },
    "skill": "The huge design was made quickly and surely.",
    "human_value": {
@@ -6940,7 +6940,7 @@
    },
    "skill": 0.6,
    "human_value": {
-    "then": 0.7,
+    "then": 0.55,
     "now": 0.76
    }
   },
@@ -7068,7 +7068,7 @@
   "scores": {
    "originality": 0.96,
    "message": {
-    "then": 0.5,
+    "then": 0.3,
     "now": 0.38
    },
    "hype": {
@@ -7080,7 +7080,7 @@
     "now": 0.7
    },
    "first_impression": {
-    "then": 0.4,
+    "then": -0.1,
     "now": -0.2
    },
    "lasting_impact": 0.7,
@@ -7155,15 +7155,15 @@
     "now": 0.85
    },
    "first_impression": {
-    "then": 0.2,
+    "then": -0.1,
     "now": 0.0
    },
    "lasting_impact": 0.8,
    "aesthetic": {
     "then": 0.25,
-    "now": 0.28
+    "now": 0.45
    },
-   "skill": 0.15,
+   "skill": 0.25,
    "human_value": {
     "then": 0.55,
     "now": 0.55
@@ -7190,9 +7190,9 @@
    "lasting_impact": "It changed art and its market.",
    "aesthetic": {
     "then": "It was plain commercial design.",
-    "now": "The beauty is that of packaging."
+    "now": "The beauty is that of packaging, but it is copied everywhere."
    },
-   "skill": "The repeated commercial images show little effort by hand.",
+   "skill": "Warhol painted 32 canvases by hand, but the result shows little skill.",
    "human_value": {
     "then": "It commented on mass life.",
     "now": "Its value is mostly cultural commentary."
@@ -7238,7 +7238,7 @@
     "then": 0.45,
     "now": 0.45
    },
-   "skill": 0.6,
+   "skill": 0.8,
    "human_value": {
     "then": 0.9,
     "now": 0.88
@@ -7267,7 +7267,7 @@
     "then": "Beauty was not the aim.",
     "now": "Its beauty lies in variety and care."
    },
-   "skill": "Thousands of people gave great collective labour.",
+   "skill": "Thousands of people sewed panels for one of the largest group works.",
    "human_value": {
     "then": "It fought stigma and mourned the dead.",
     "now": "It dignifies loss for everyone."
@@ -7291,7 +7291,7 @@
   "license": "CC BY-SA 3.0 de",
   "credit": "Joachim F. Thurn",
   "scores": {
-   "originality": 0.55,
+   "originality": 0.35,
    "message": {
     "then": 0.92,
     "now": 0.86
