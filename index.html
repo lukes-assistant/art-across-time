@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Art Across Time</title>
 <meta name="description" content="Browse two-dimensional and low-relief art by year, from Sulawesi cave painting to today.">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header>
@@ -14,16 +14,7 @@
 </header>
 
 <nav class="bar" aria-label="Choose a date range and a medium">
-  <form id="yearForm">
-    <input id="yearInput" aria-label="Date range, such as 1600 to 1700" autocomplete="off">
-    <button id="allYears" type="button" hidden>All years</button>
-  </form>
-  <div id="range">
-    <div id="fill"></div>
-    <input id="from" type="range" min="0" max="1000" step="any" value="0" aria-label="Start of the date range">
-    <input id="to" type="range" min="0" max="1000" step="any" value="1000" aria-label="End of the date range">
-  </div>
-  <div id="ticks"></div>
+  <div id="ranges" class="chips"></div>
   <div id="media" class="chips"></div>
 </nav>
 
@@ -46,7 +37,6 @@
       <div id="filters"></div>
     </details>
   </div>
-  <div id="jump" class="chips"></div>
   <section id="index"></section>
 </main>
 
@@ -59,6 +49,6 @@
 <footer>
   <p>The index holds 300 selected works. Each image keeps the rights and licence of its source.</p>
 </footer>
-<script src="app.js?v=17"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>
