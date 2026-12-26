@@ -5,7 +5,7 @@ A static site that browses two-dimensional and low-relief art by year.
 - `data/curation.tsv` holds the 300 works. Each row was chosen by hand.
 - `data/local.json` sets the image of a work by title. `thumb` and `full` can be a path in `img/` or any image address on the web. The page treats both the same way.
 - The source column names the origin: `W:` English Wikipedia, `R:` another Wikipedia, `F:` Commons file, `V:` V&A, `A:` WikiArt, `M:` the MoMA open dataset.
-- `sources.js` queries seven APIs live: Art Institute of Chicago, The Met, Cleveland Museum of Art, V&A, Library of Congress, Wikidata, Wellcome Collection.
+- The site shows only these scored works. A work without scores does not appear.
 - `tools/resolve.py` and `tools/thumbs.py` fetch the image and licence for each row. They do not select works.
 
 ## Scores
@@ -32,4 +32,3 @@ To test locally, run `python3 -m http.server` and open http://localhost:8000.
 Each image keeps the licence of its source. `data/curated.json` records the credit and licence.
 The Liang Metanduno figure is CC BY-NC-ND 4.0, so it is for non-commercial use only.
 Guernica, The Two Fridas, Autumn Rhythm and the Michelle Obama portrait are copyrighted. The repository copies their Wikipedia fair-use images. No free licence covers them on this site.
-Las Etnias has no image, so the site shows a text card.

@@ -120,7 +120,7 @@ function scoreTable(w) {
       ...(SINGLE.has(k) ? [cell(k)] : [cell(k, 'then'), cell(k, 'now')]))));
 }
 
-let works = [], medium = 'all', range = null, run = 0, liveKey = '';   // range is [first year, last year], or null for all years
+let works = [], medium = 'all', range = null;   // range is [first year, last year], or null for all years
 const inRange = w => !range || (w.year >= range[0] && w.year <= range[1]);
 const inMedium = w => medium === 'all' || group(w.medium) === medium;
 
@@ -138,11 +138,11 @@ function show(item) {
     el('p', { className: 'actions' },
       item.link ? el('a', { href: item.link, target: '_blank', rel: 'noopener', textContent: 'Read about this work ↗' }) : null,
       item.year !== undefined && !Number.isNaN(item.year)
-        ? el('button', { textContent: `More art from around ${fmt(item.year)}`, onclick: () => { $('view').close(); go(around(item.year)); } }) : null),
+        ? el('button', { textContent: `Works from around ${fmt(item.year)}`, onclick: () => { $('view').close(); go(around(item.year)); } }) : null),
     el('p', { className: 'rights' }, item.thumb ? 'Image: ' : 'No image. ',
       el('a', { href: item.file_page || item.link || '#', target: '_blank', rel: 'noopener',
         textContent: [item.credit, item.license, item.rights].filter(Boolean).join(' · ') || 'source' })),
-    item.scores ? scoreTable(item) : null);
+    scoreTable(item));
   $('view').showModal();
   $('view').scrollTop = 0;
 }
@@ -153,14 +153,14 @@ function card(item, badge) {
     : el('span', { className: 'none', textContent: item.title });
   // An image can be a local file or any web address. A busy host can refuse a burst of requests,
   // so an index work tries again: large image, then both once more. After that it shows its title.
-  if (item.thumb && item.scores) {
+  if (item.thumb) {
     const next = [[item.full || item.thumb, 1500], [item.thumb, 4000], [item.full || item.thumb, 9000]];
     pic.onerror = () => {
       if (!next.length) return pic.replaceWith(el('span', { className: 'none', textContent: item.title }));
       const [src, wait] = next.shift();
       setTimeout(() => { pic.removeAttribute('src'); pic.src = src; }, wait * (1 + Math.random()));
     };
-  } else if (item.thumb) pic.onerror = () => pic.closest('.card').remove();
+  }
   return el('button', { className: 'card', onclick: () => show(item) },
     el('span', { className: 'pic' }, pic),
     el('span', { className: 'cap' }, el('b', { textContent: item.title }),
@@ -196,62 +196,9 @@ function drawIndex() {
       if (near.length) out.push(el('h2', { textContent: 'Nearest works outside the range' }), el('div', { className: 'grid' }, ...near.map(w => card(w))));
     }
   }
-  if (range) jump.push(el('button', { textContent: 'More art ↓', onclick: () => $('live').scrollIntoView({ behavior: 'smooth' }) }));
   $('index').replaceChildren(...out);
   $('jump').replaceChildren(...jump);
-  orderLive();
   $('count').textContent = `${list.length} of ${works.length} works`;
-}
-
-/* More art from the date range: all sources together in one list, in date order. The source of a work has no effect. */
-const sameWork = x => `${x.title}`.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-function yearOf(x) {
-  if (Number.isFinite(x.year)) return x.year;
-  const text = String(x.date || ''), y = text.match(/\d{3,4}/), c = text.match(/(\d{1,2})(?:st|nd|rd|th)\s+century/i);
-  const bc = /\bB\.?C/i.test(text) ? -1 : 1;
-  if (y) return bc * y[0];
-  if (c) return bc * (c[1] * 100 - 50);
-  const inTitle = String(x.title).match(/\b1\d{3}\b|\b20\d\d\b/g)?.map(Number).find(n => n >= range[0] && n <= range[1]);
-  if (inTitle) return inTitle;
-  // No date: the sources only say that it fits the range, so its place in the list is arbitrary but fixed.
-  let h = 0; for (const ch of sameWork(x)) h = (h * 31 + ch.codePointAt(0)) % 997;
-  return range[0] + (range[1] - range[0]) * h / 997;
-}
-/* Date order, oldest first, unless the index shows the newest first. */
-function orderLive() {
-  const grid = $('live').querySelector('.grid');
-  if (!grid) return;
-  const dir = view.sort === 'date' && !view.asc ? -1 : 1;
-  grid.append(...[...grid.children].sort((x, y) => dir * (x.dataset.year - y.dataset.year)));
-}
-function drawLive() {
-  const id = ++run, [a, b] = range, seen = new Set(works.map(sameWork));
-  const grid = el('div', { className: 'grid' }), status = el('p', { className: 'status' }), more = el('button', { textContent: 'More' });
-  $('live').replaceChildren(el('h2', {}, 'More art from these years', el('small', { textContent: 'not scored' })), grid, status, more);
-  let open = SOURCES.map(src => ({ src, page: 1 }));
-  const load = async () => {
-    status.textContent = 'Loading…'; more.hidden = true;
-    let failed = 0;
-    await Promise.all(open.map(async o => {
-      try {
-        const items = await o.src.search(a, b, medium, o.page);
-        if (id !== run) return;
-        o.page++; o.done = !items || !items.length;
-        for (const x of items || []) {
-          if (seen.has(sameWork(x))) continue;   // the index or another source already shows it
-          seen.add(sameWork(x));
-          const c = card(x); c.dataset.year = yearOf(x); grid.append(c);
-        }
-        orderLive();
-      } catch (e) { failed++; }
-    }));
-    if (id !== run) return;
-    open = open.filter(o => !o.done);
-    status.textContent = grid.children.length ? '' : failed ? 'The extra works did not load.' : 'No more art for these years.';
-    more.textContent = !grid.children.length && failed ? 'Try again' : 'More'; more.hidden = !open.length;
-  };
-  more.onclick = load;
-  load();
 }
 
 const label = r => `${fmt(r[0])} to ${fmt(r[1])}`;
@@ -274,13 +221,6 @@ function render() {
   drawTimeline();
   [...$('media').children].forEach(c => c.setAttribute('aria-pressed', c.dataset.m === medium));
   drawControls(); drawIndex();
-  const key = range ? [...range, medium].join() : '';
-  $('live').hidden = !range;
-  if (key !== liveKey) {   // a new sort order does not need a new search
-    liveKey = key; run++; clearTimeout(render.wait);
-    $('live').replaceChildren();
-    if (range) render.wait = setTimeout(drawLive, 400);   // arrow keys can change the range many times
-  }
 }
 
 const hashFor = (r, m) => (r === null ? (m === 'all' ? '#/' : `#/all/${m}`) : `#/years/${r[0]}/${r[1]}` + (m === 'all' ? '' : `/${m}`)) + viewQuery();
@@ -383,5 +323,6 @@ $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
-fetch('data/curated.json?v=11').then(r => r.json()).then(j => { works = j; render(); })
+fetch('data/curated.json?v=11').then(r => r.json())
+  .then(j => { works = j.filter(w => w.scores); render(); })   // only scored works appear
   .catch(() => { $('index').textContent = 'The index did not load.'; });
