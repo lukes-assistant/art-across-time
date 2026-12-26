@@ -25,6 +25,8 @@ The scores are opinions. Works from 2016 onward have a lasting impact of 0.
 
 To add a work, add a row to `data/curation.tsv`, add its scores to `data/scores.tsv`, then run `tools/resolve.py` and `tools/thumbs.py` from the repository root.
 
+After that, run `tools/ranges.py` and copy the line it prints into `app.js`, so the date notches fit the works again.
+
 To test locally, run `python3 -m http.server` and open http://localhost:8000.
 
 ## Rights

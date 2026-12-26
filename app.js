@@ -106,16 +106,16 @@ function scoreTable(w) {
       ...(SINGLE.has(k) ? [cell(k)] : [cell(k, 'then'), cell(k, 'now')]))));
 }
 
-let works = [], ranges = [], medium = 'all', range = null;   // range is an index into ranges, or null for all years
-const inRange = w => range === null || ranges[range].includes(w);
+/* The date control has 11 fixed notches, so 10 ranges with nearly the same number of works in each.
+   tools/ranges.py computed these years from the works. A range starts at its notch and ends before the next one. */
+const NOTCHES = [-65800, 715, 1600, 1907, 1925, 1946, 1977, 1984, 1990, 2001, 2023];
+const LAST = NOTCHES.length - 1;
+const endYear = n => n === LAST ? NOTCHES[LAST] : NOTCHES[n] - 1;
+const rangeName = (a, b) => `${fmt(NOTCHES[a])} to ${fmt(endYear(b))}`;
+const segment = year => Math.max(0, NOTCHES.slice(0, LAST).findLastIndex(y => y <= year));
 
-/* Ten date ranges with an equal number of works each. They come from the works, so they move when works are added. */
-const RANGES = 10;
-function partition() {
-  const all = [...works].sort((x, y) => x.year - y.year), cut = i => Math.round(i * all.length / RANGES);
-  ranges = Array.from({ length: RANGES }, (_, i) => all.slice(cut(i), cut(i + 1)));
-}
-const rangeName = i => `${fmt(ranges[i][0].year)} to ${fmt(ranges[i].at(-1).year)}`;
+let works = [], medium = 'all', range = null;   // range is [first notch, last notch], or null for all years
+const inRange = (w, r = range) => !r || (segment(w.year) >= r[0] && segment(w.year) < r[1]);
 const inMedium = w => medium === 'all' || group(w.medium) === medium;
 
 function show(item) {
@@ -131,7 +131,7 @@ function show(item) {
     item.note ? el('p', { textContent: item.note }) : null,
     el('p', { className: 'actions' },
       item.link ? el('a', { href: item.link, target: '_blank', rel: 'noopener', textContent: 'Read about this work ↗' }) : null,
-      el('button', { textContent: 'Works from the same period', onclick: () => { $('view').close(); go(ranges.findIndex(r => r.includes(item))); } })),
+      el('button', { textContent: 'Works from the same period', onclick: () => { $('view').close(); const n = segment(item.year); go([n, n + 1]); } })),
     el('p', { className: 'rights' }, item.thumb ? 'Image: ' : 'No image. ',
       el('a', { href: item.file_page || item.link || '#', target: '_blank', rel: 'noopener',
         textContent: [item.credit, item.license, item.rights].filter(Boolean).join(' · ') || 'source' })),
@@ -166,12 +166,12 @@ function drawIndex() {
   const dir = view.asc ? 1 : -1;
   const out = [];
   if (view.sort === 'date') {
-    const order = ranges.map((works, i) => [works, i]);
+    list.sort((x, y) => dir * (x.year - y.year));
+    const order = [...Array(LAST).keys()];
     if (!view.asc) order.reverse();
-    for (const [works, i] of order) {
-      const part = works.filter(w => list.includes(w));
-      if (!view.asc) part.reverse();
-      if (part.length) out.push(el('h2', {}, rangeName(i), el('small', { textContent: `${part.length} works` })),
+    for (const n of order) {
+      const part = list.filter(w => segment(w.year) === n);
+      if (part.length) out.push(el('h2', {}, rangeName(n, n + 1), el('small', { textContent: `${part.length} works` })),
         el('div', { className: 'grid' }, ...part.map(w => card(w))));
     }
   } else if (list.length) {
@@ -185,29 +185,59 @@ function drawIndex() {
   $('count').textContent = `${list.length} of ${works.length} works`;
 }
 
-/* Addresses: "#/", "#/range/4", then a medium and the sort query. */
+/* Addresses: "#/", "#/years/1600/1945", then a medium and the sort query. The years snap to the notches. */
 function render() {
   const [path, query] = location.hash.split('?');
   readView(query);
-  const [, n, m] = path.match(/^#\/(?:range\/(\d+)|all)(?:\/(\w+))?/) || [];
-  range = ranges[n - 1] ? n - 1 : null;
+  const [, a, b, m] = path.match(/^#\/(?:years\/(-?\d+)\/(-?\d+)|all)(?:\/(\w+))?/) || [];
+  range = a === undefined ? null : tidy([segment(Math.min(a, b)), segment(Math.max(a, b)) + 1]);
   medium = MEDIA[m] ? m : 'all';
-  for (const c of $('ranges').children) c.setAttribute('aria-pressed', c.dataset.r === String(range));
+  [$('from').value, $('to').value] = range || [0, LAST];
+  drawHandles();
   for (const c of $('media').children) c.setAttribute('aria-pressed', c.dataset.m === medium);
   drawControls(); drawIndex();
 }
 
-const hashFor = (r, m) => (r === null ? (m === 'all' ? '#/' : `#/all/${m}`) : `#/range/${r + 1}` + (m === 'all' ? '' : `/${m}`)) + viewQuery();
+const hashFor = (r, m) => (r === null ? (m === 'all' ? '#/' : `#/all/${m}`) : `#/years/${NOTCHES[r[0]]}/${endYear(r[1])}` + (m === 'all' ? '' : `/${m}`)) + viewQuery();
 function go(r, m = medium) {
-  location.hash = hashFor(r, m);
+  location.hash = hashFor(r && tidy(r), m);
   window.scrollTo({ top: 0 });
 }
 
-function drawRanges() {
-  $('ranges').replaceChildren(...[null, ...ranges.keys()].map(i => {
-    const b = el('button', { textContent: i === null ? 'All years' : rangeName(i), onclick: () => go(i) }); b.dataset.r = i; return b;
-  }));
+/* The full timeline is the same as no range. */
+const tidy = r => r[0] === 0 && r[1] === LAST ? null : r;
+const place = n => `calc(11px + (100% - 22px) * ${n / LAST})`;   // the centre of a handle at notch n
+function drawHandles() {
+  const a = +$('from').value, b = +$('to').value;
+  $('years').textContent = rangeName(a, b);
+  $('fill').style.left = place(a); $('fill').style.width = `calc((100% - 22px) * ${(b - a) / LAST})`;
+  $('from').setAttribute('aria-valuetext', fmt(NOTCHES[a])); $('to').setAttribute('aria-valuetext', fmt(endYear(b)));
+  $('allYears').hidden = !tidy([a, b]);
 }
+/* The handles stay at least one notch apart. */
+function moveHandle(id, n) {
+  $(id).value = id === 'from' ? Math.min(n, $('to').value - 1) : Math.max(n, +$('from').value + 1);
+  drawHandles();
+}
+const useHandles = () => go([+$('from').value, +$('to').value]);
+for (const id of ['from', 'to']) {
+  $(id).min = 0; $(id).max = LAST;
+  $(id).oninput = () => moveHandle(id, +$(id).value);
+  $(id).onchange = useHandles;
+}
+$('range').onclick = e => {   // a click on the track moves the nearest handle to the nearest notch
+  if (e.target.tagName === 'INPUT') return;
+  const box = $('range').getBoundingClientRect(), pos = (e.clientX - box.left - 11) / (box.width - 22) * LAST;
+  moveHandle(Math.abs(pos - $('from').value) <= Math.abs(pos - $('to').value) ? 'from' : 'to', Math.max(0, Math.min(LAST, Math.round(pos))));
+  useHandles();
+};
+$('allYears').onclick = () => go(null);
+NOTCHES.forEach((y, n) => {
+  const mark = el('i'), name = el('span', { textContent: fmt(y) });
+  mark.style.left = name.style.left = place(n);
+  $('fill').after(mark); $('ticks').append(name);
+});
+
 $('media').append(...Object.entries(MEDIA).map(([k, v]) => {
   const b = el('button', { textContent: v, onclick: () => go(range, k) }); b.dataset.m = k; return b;
 }));
@@ -234,5 +264,5 @@ $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
 fetch('data/curated.json?v=11').then(r => r.json())
-  .then(j => { works = j.filter(w => w.scores); partition(); drawRanges(); render(); $('ranges').querySelector('[aria-pressed=true]').scrollIntoView({ block: 'nearest', inline: 'center' }); })   // only scored works appear
+  .then(j => { works = j.filter(w => w.scores); render(); })   // only scored works appear
   .catch(() => { $('index').textContent = 'The index did not load.'; });
