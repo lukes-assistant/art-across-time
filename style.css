@@ -30,7 +30,10 @@ button{background:var(--card);border:1px solid var(--line);border-radius:6px;pad
 #ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
 #ticks span:first-child{transform:none}#ticks span:last-child{transform:translateX(-100%)}
 #range i{position:absolute;top:7px;width:2px;height:14px;margin-left:-1px;background:var(--mute);pointer-events:none}
-@media (max-width:900px){#ticks{font-size:10px}#ticks span:nth-child(2){display:none}#ticks span:first-child{margin-left:-11px}#ticks span:last-child{margin-left:11px}}
+#ticks span:first-child{margin-left:-11px}#ticks span:last-child{margin-left:11px}
+@media (max-width:1700px){#ticks span:nth-child(2n){display:none}}   /* fewer year labels on narrow screens; every notch stays */
+@media (max-width:900px){#ticks span:not(:nth-child(4n+1)){display:none}}
+@media (max-width:420px){#ticks span:nth-child(5){display:none}}
 .chips{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
 .chips button{border-radius:99px;white-space:nowrap}
 .chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--bg)}

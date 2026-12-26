@@ -106,9 +106,9 @@ function scoreTable(w) {
       ...(SINGLE.has(k) ? [cell(k)] : [cell(k, 'then'), cell(k, 'now')]))));
 }
 
-/* The date control has 11 fixed notches, so 10 ranges with nearly the same number of works in each.
+/* The date control has 21 fixed notches, so 20 ranges with nearly the same number of works in each.
    tools/ranges.py computed these years from the works. A range starts at its notch and ends before the next one. */
-const NOTCHES = [-65800, 715, 1600, 1907, 1925, 1946, 1977, 1984, 1990, 2001, 2023];
+const NOTCHES = [-65800, -575, 715, 1416, 1600, 1857, 1907, 1915, 1925, 1935, 1946, 1962, 1977, 1979, 1984, 1987, 1990, 1995, 2001, 2010, 2023];
 const LAST = NOTCHES.length - 1;
 const endYear = n => n === LAST ? NOTCHES[LAST] : NOTCHES[n] - 1;
 const rangeName = (a, b) => `${fmt(NOTCHES[a])} to ${fmt(endYear(b))}`;
