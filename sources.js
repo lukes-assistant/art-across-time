@@ -96,7 +96,6 @@ const SOURCES = [
   },
   {
     name: 'Wikidata and Wikimedia Commons',
-    note: (a, b) => b > 1206 && b - a > 5 ? 'In a long range, each page shows one part of the period.' : '',
     types: { all: 'Q3305213 Q93184 Q11060274 Q22669139 Q133067 Q22669857 Q219423 Q125191 Q28823',
       painting: 'Q3305213 Q22669857 Q219423 Q184296', drawing: 'Q93184', print: 'Q11060274 Q11835431 Q18219090', photograph: 'Q125191',
       textile: 'Q184296 Q28966302', relief: 'Q245117 Q133067', manuscript: 'Q48498 Q8362' },
