@@ -12,7 +12,7 @@ The script never changes a place, a comparison or a reason.
 data/rank/<criterion>.tsv          the table: id, work above, work below, reason, comparisons that disagree with the place / comparisons
 data/rank/<criterion>-steps.jsonl  every answer of every agent, with the hash of its text"""
 import hashlib, json, os, re, subprocess, sys, tempfile, time
-MODEL, EFFORT, TRIES = 'opus', 'medium', 6
+MODEL, EFFORT, TRIES = 'opus', 'high', 6
 
 TASK = """You place one new work in a ranked list of older works. The list goes from the most original work (rank 1) to the least original work.
 
