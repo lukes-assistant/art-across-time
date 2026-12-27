@@ -28,14 +28,16 @@ const WHEN = { now: 'in 2026', then: 'at creation', change: 'change' };
 
 /* The total adds all 15 scores, so it ignores the period choice. Its range is -5 to 15. */
 const total = w => Math.round(Object.entries(w.scores).reduce((t, [k, v]) => t + (SINGLE.has(k) ? v : v.then + v.now), 0) * 100) / 100;
-const noPeriod = key => key === 'total' || key === 'rank' || SINGLE.has(key);
+/* The sort key of each rank, with its name in the data and on the page. */
+const RANKS = { rank: ['originality', 'Originality rank'], rank2: ['originality-2', 'Originality rank 2'] };
+const noPeriod = key => key === 'total' || key in RANKS || SINGLE.has(key);
 const FILTERS = { total: 'Total (sum of 15)', ...CRITERIA };
 
 /* Sort and filter state. It lives in the address after "?", so a view can be shared. */
 let view = { sort: 'total', when: 'now', asc: false, min: {} };
 function value(w, key, when = view.when) {
   if (key === 'total') return total(w);
-  if (key === 'rank') return -rankIn(w, lastYear());   // rank 1 is the highest
+  if (key in RANKS) return -rankIn(w, lastYear(), key);   // rank 1 is the highest
   const v = w.scores[key];
   if (SINGLE.has(key)) return v;
   return when === 'change' ? Math.round((v.now - v.then) * 100) / 100 : v[when];
@@ -49,7 +51,7 @@ const passes = w => Object.entries(view.min).every(([k, m]) => value(w, k) >= m)
 function readView(query) {
   const p = new URLSearchParams(query);
   view = { sort: 'total', when: WHEN[p.get('when')] ? p.get('when') : 'now', asc: true, min: {} };
-  if (FILTERS[p.get('sort')] || ['date', 'rank'].includes(p.get('sort'))) view.sort = p.get('sort');
+  if (FILTERS[p.get('sort')] || ['date', ...Object.keys(RANKS)].includes(p.get('sort'))) view.sort = p.get('sort');
   view.asc = p.has('dir') ? p.get('dir') === 'asc' : view.sort === 'date';
   for (const part of (p.get('min') || '').split(',')) {
     const [k, v] = part.split(':');
@@ -101,13 +103,14 @@ function scoreTable(w) {
     return el('div', { className: 'score' }, el('small', { textContent: when === 'now' ? 'In 2026' : when || k === 'originality' ? 'At creation' : 'One score' }),
       el('b', { textContent: v.toFixed(2) }), bar, el('p', { textContent: when ? w.why[k][when] : w.why[k] }));
   };
-  const rank = w.rank && el('div', { className: 'score' }, el('small', { textContent: `Rank among the ${tableOf(NOTCHES[LAST]).length} works` }),
-    el('b', { textContent: rankIn(w, NOTCHES[LAST]) }), el('p', { textContent: w.rank.originality.why }),
-    el('p', {}, el('small', { textContent: `When it was new: rank ${rankIn(w, w.year)} of ${tableOf(w.year).length}.` })));
+  const ranks = Object.entries(RANKS).filter(([key]) => placeOf(w, key)).map(([key, [data, label]]) => el('div', { className: 'score' },
+    el('small', { textContent: `${label} among the ${tableOf(NOTCHES[LAST], key).length} works` }),
+    el('b', { textContent: rankIn(w, NOTCHES[LAST], key) }), el('p', { textContent: w.rank[data].why }),
+    el('p', {}, el('small', { textContent: `When it was new: rank ${rankIn(w, w.year, key)} of ${tableOf(w.year, key).length}.` }))));
   return el('div', { className: 'scores' },
     el('p', { className: 'total' }, el('b', { textContent: `Total: ${total(w).toFixed(2)}` }), ' The sum of the 15 scores, from −5 to 15.'), ...Object.entries(CRITERIA).map(([k, label]) =>
     el('section', {}, el('h3', {}, label, el('small', { textContent: SIGNED.has(k) ? '−1 to 1' : '0 to 1' })),
-      ...(SINGLE.has(k) ? [cell(k), k === 'originality' ? rank : null].filter(Boolean) : [cell(k, 'then'), cell(k, 'now')]))));
+      ...(SINGLE.has(k) ? [cell(k), ...(k === 'originality' ? ranks : [])] : [cell(k, 'then'), cell(k, 'now')]))));
 }
 
 /* The date control has 21 fixed notches, so 20 ranges with nearly the same number of works in each.
@@ -122,8 +125,9 @@ let works = [], medium = 'all', range = null;   // range is [first notch, last n
 const inRange = (w, r = range) => !r || (segment(w.year) >= r[0] && segment(w.year) < r[1]);
 /* The rank of a work in the table of a past year: the same order without the newer works. */
 const lastYear = () => range ? endYear(range[1]) : NOTCHES[LAST];
-const tableOf = year => works.filter(w => w.year <= year && w.rank);
-const rankIn = (w, year) => w.rank ? tableOf(year).filter(o => o.rank.originality.place <= w.rank.originality.place).length : Infinity;
+const placeOf = (w, key) => w.rank?.[RANKS[key][0]]?.place;
+const tableOf = (year, key) => works.filter(w => w.year <= year && placeOf(w, key));
+const rankIn = (w, year, key) => placeOf(w, key) ? tableOf(year, key).filter(o => placeOf(o, key) <= placeOf(w, key)).length : Infinity;
 
 const inMedium = w => medium === 'all' || group(w.medium) === medium;
 
@@ -191,10 +195,10 @@ function drawIndex() {
         el('div', { className: 'grid' }, ...part.map(w => card(w))));
     }
   } else if (list.length) {
-    const ranked = view.sort === 'rank', label = ranked ? 'Originality rank' : FILTERS[view.sort];
+    const ranked = view.sort in RANKS, label = ranked ? RANKS[view.sort][1] : FILTERS[view.sort];
     const values = new Map(list.map(w => [w, value(w, view.sort)]));
     list.sort((x, y) => dir * (values.get(x) - values.get(y)) || x.year - y.year);
-    out.push(el('h2', {}, label, el('small', { textContent: ranked ? `among the ${tableOf(lastYear()).length} works up to ${fmt(lastYear())}` : view.sort === 'total' ? 'both periods' : view.sort === 'originality' ? WHEN.then : SINGLE.has(view.sort) ? 'one score' : WHEN[view.when] })),
+    out.push(el('h2', {}, label, el('small', { textContent: ranked ? `among the ${tableOf(lastYear(), view.sort).length} works up to ${fmt(lastYear())}` : view.sort === 'total' ? 'both periods' : view.sort === 'originality' ? WHEN.then : SINGLE.has(view.sort) ? 'one score' : WHEN[view.when] })),
       el('div', { className: 'grid' }, ...list.map(w => card(w, ranked ? `Rank ${-values.get(w)}` : signed(values.get(w), view.sort)))));
   }
   if (!list.length) out.push(el('p', { className: 'status', textContent: 'No work matches these filters.' }));
@@ -258,7 +262,7 @@ NOTCHES.forEach((y, n) => {
 $('media').append(...Object.entries(MEDIA).map(([k, v]) => {
   const b = el('button', { textContent: v, onclick: () => go(range, k) }); b.dataset.m = k; return b;
 }));
-$('sort').append(...Object.entries({ date: 'Date', total: FILTERS.total, rank: 'Originality rank', ...CRITERIA })
+$('sort').append(...Object.entries({ date: 'Date', total: FILTERS.total, ...Object.fromEntries(Object.entries(RANKS).map(([key, [, label]]) => [key, label])), ...CRITERIA })
   .map(([value, textContent]) => el('option', { value, textContent })));
 $('sort').onchange = e => { view.sort = e.target.value; view.asc = view.sort === 'date'; refresh(); };
 $('when').onchange = e => {
@@ -280,6 +284,6 @@ $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
-fetch('data/curated.json?v=14').then(r => r.json())
+fetch('data/curated.json?v=15').then(r => r.json())
   .then(j => { works = j.filter(w => w.scores); render(); })   // only scored works appear
   .catch(() => { $('index').textContent = 'The index did not load.'; });
