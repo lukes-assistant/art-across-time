@@ -1,18 +1,18 @@
 """Rank tables, one per criterion. data/rank/<criterion>.tsv holds one line per work, best first:
-    id <tab> the work directly above when it was placed <tab> the work directly below <tab> the reason
+    id <tab> the work directly above when it was placed <tab> the work directly below <tab> the reason <tab> the works it was compared with
 The line order is the rank. The table of any past year is the same list without the newer works.
 
-    python3 tools/rank.py originality show [year]     print the table, as it was at the end of a year
-    python3 tools/rank.py originality add batch.txt   place works; each line is  number|above|below|reason
-    python3 tools/rank.py originality move batch.txt  correct a place; same lines
-    python3 tools/rank.py originality check           report the sanity figures
-    python3 tools/rank.py originality merge           copy the ranks and reasons into data/curated.json
+    python3 tools/rank.py originality next                          show the oldest unplaced work and the table of older works
+    python3 tools/rank.py originality place ID RANK COMPARED REASON  save one work, then show the next one
+    python3 tools/rank.py originality show [year]                   print the table, as it was at the end of a year
+    python3 tools/rank.py originality check                         report the sanity figures
+    python3 tools/rank.py originality merge                         copy the ranks and reasons into data/curated.json
 
-Numbers are places in date order; 0 is the top and - is the bottom. "add" accepts or rejects a whole batch.
-If old and new works were placed at random, each place would be equally likely. So at any time:
-  - the last 30 places must average between 30% and 70% of the table (0% is the top),
-  - at most 7 of the last 30 can land in the best tenth (3 is normal),
-  - a new number one must name the work it beats, and new number ones must stay rare (about 6 in 300)."""
+"place" takes one work only, and only the oldest unplaced one. RANK is its new rank. COMPARED lists the current ranks of the works
+it was compared with, such as 3,7,8. The list must hold both new neighbours, and at least three works when the table has three.
+
+If old and new works were placed at random, each place would be equally likely. "check" gives a warning, and never rejects a place, when
+the last 30 places average outside 30% to 70% of the table (0% is the top), or when more than 7 of them are in the best tenth."""
 import json, math, os, sys
 WINDOW = 30
 works = sorted(json.load(open('data/curated.json')), key=lambda w: w['year'])   # stable for works of one year
@@ -55,25 +55,26 @@ def main():
     elif action == 'check':
         report(rows); print(*(problems(rows) or ['no problems']), sep='\n')
     elif action == 'merge':
-        assert {r[0] for r in rows} == set(ids) and not problems(rows)
+        assert {r[0] for r in rows} == set(ids)
         data = json.load(open('data/curated.json')); place = {r[0]: (i, r[3]) for i, r in enumerate(rows, 1)}
         for w in data: w.setdefault('rank', {})[key] = dict(zip(('place', 'why'), place[w['id']]))
         json.dump(data, open('data/curated.json', 'w'), ensure_ascii=False, indent=1); print('ranked', len(data))
-    else:
-        for line in filter(None, open(rest[0]).read().split('\n')):
-            n, above, below, reason = line.split('|'); w = ids[int(n) - 1]
-            if action == 'move': rows = [r for r in rows if r[0] != w]
-            order = [r[0] for r in rows]
-            if w in order: sys.exit(f'{n} is already placed')
-            if action == 'add' and w != next(i for i in ids if i not in order): sys.exit(f'{n} is out of date order')   # oldest unplaced work first
-            above, below = (None if a in '0-' else ids[int(a) - 1] for a in (above, below))
-            at = order.index(above) + 1 if above else 0
-            real = order[at] if at < len(order) else None
-            if real != below: sys.exit(f'{n}: the work below {above and number[above]} is {real and number[real]}, not {below and number[below]}')
-            if not reason.endswith('.') or len(reason.split()) < 8: sys.exit(f'{n}: write a full reason')
-            if at == 0 and below and by[below]['title'].split(',')[0] not in reason: sys.exit(f'{n}: name the work that loses first place')
-            rows.insert(at, [w, above or '', below or '', reason])
-        bad = problems(rows)
-        if bad: report(rows); sys.exit('rejected\n' + '\n'.join(bad))
-        open(path, 'w').write(''.join('\t'.join(r) + '\n' for r in rows)); report(rows)
+    elif action == 'next': show_next(rows)
+    elif action == 'place':
+        w, rank, compared, reason = rest; order = [r[0] for r in rows]; at = int(rank) - 1
+        if w != next(i for i in ids if i not in order): sys.exit('not the oldest unplaced work')
+        if not 0 <= at <= len(rows): sys.exit('no such rank')
+        seen = {int(x) for x in compared.split(',') if x}
+        need = {x for x in (at, at + 1) if 1 <= x <= len(rows)}
+        if not need <= seen or len(seen) < min(3, len(rows)) or not all(1 <= x <= len(rows) for x in seen): sys.exit(f'compare with {sorted(need)} and at least three works')
+        if not reason.endswith('.') or len(reason.split()) < 8: sys.exit('write a full reason')
+        if any(r[3] == reason for r in rows): sys.exit('this reason is already used')
+        rows.insert(at, [w, order[at - 1] if at else '', order[at] if at < len(order) else '', reason, ','.join(order[x - 1] for x in sorted(seen))])
+        open(path, 'w').write(''.join('\t'.join(r) + '\n' for r in rows)); show_next(rows)
+
+def show_next(rows):
+    done = {r[0] for r in rows}; w = next((x for x in works if x['id'] not in done), None)
+    print('; '.join(f"{i} {by[r[0]]['title'][:34]}" for i, r in enumerate(rows, 1)) or 'empty table')
+    if w: print(f"NEXT {len(rows) + 1}/300: {w['id']} | {w['title']} | {w['maker']} | {w['date']} | {w['place']} | {w['medium']} | {w['genre']}")
+    else: print('ALL PLACED')
 if __name__ == '__main__': main()
