@@ -49,10 +49,12 @@ h3{font-size:18px;margin:20px 0 8px}
 .card .cap b{display:block;font-weight:600}
 .card .cap span{color:var(--mute)}
 .status{color:var(--mute)}
-dialog{width:min(1000px,96vw);max-height:94vh;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);padding:16px}
+dialog{width:min(1000px,96vw);max-height:94vh;max-height:calc(100dvh - 24px);overscroll-behavior:contain;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);padding:16px}
 dialog::backdrop{background:#000c}
-#vimg{display:block;margin:auto;max-width:100%;max-height:70vh}
-#close{position:sticky;top:0;float:right}
+#vimg{display:block;margin:auto;max-width:100%}
+#vimg[hidden]{display:none}
+#close{position:sticky;top:0;float:right;z-index:1;min-width:44px;min-height:44px}
+@media (max-width:600px){dialog{margin-top:calc(12px + env(safe-area-inset-top));padding:12px}}   /* fixed to the top, so the close button cannot leave the screen */
 #vtext h2{margin-top:12px}
 #vtext .meta,#vtext .rights{color:var(--mute)}
 #vtext .rights{font-size:12px}

@@ -128,10 +128,17 @@ const rankIn = (w, year) => w.rank ? tableOf(year).filter(o => o.rank.originalit
 const inMedium = w => medium === 'all' || group(w.medium) === medium;
 
 function show(item) {
-  const img = $('vimg');
-  img.hidden = !item.full; if (item.full) {
-    img.onerror = () => { img.onerror = () => { img.hidden = true; }; img.src = item.thumb; };
-    img.src = item.full; img.alt = item.title;
+  /* A new element each time, so the last work never shows. The small image, already loaded for the card, holds the place until the large one arrives. */
+  const img = el('img', { id: 'vimg', alt: item.title, hidden: !item.full });
+  const fit = pic => { img.style.width = `min(100%, 70vh * ${pic.naturalWidth / pic.naturalHeight})`; img.style.width = `min(100%, 70dvh * ${pic.naturalWidth / pic.naturalHeight})`; };
+  $('vimg').replaceWith(img);
+  if (item.full) {
+    const large = new Image();
+    img.onload = () => { img.hidden = false; if (!img.dataset.large) fit(img); };
+    large.onload = () => { img.hidden = false; img.dataset.large = 1; img.src = large.src; fit(large); img.style.maxWidth = `min(100%, ${large.naturalWidth}px)`; };
+    img.onerror = large.onerror = () => { img.hidden = !img.dataset.large && !(img.complete && img.naturalWidth); };
+    if (item.thumb) img.src = item.thumb;
+    large.src = item.full;
   }
   const t = $('vtext');
   t.replaceChildren(
