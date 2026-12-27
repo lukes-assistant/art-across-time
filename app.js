@@ -280,6 +280,6 @@ $('close').onclick = () => $('view').close();
 $('view').onclick = e => { if (e.target === $('view')) $('view').close(); };
 window.onhashchange = render;
 
-fetch('data/curated.json?v=13').then(r => r.json())
+fetch('data/curated.json?v=14').then(r => r.json())
   .then(j => { works = j.filter(w => w.scores); render(); })   // only scored works appear
   .catch(() => { $('index').textContent = 'The index did not load.'; });
