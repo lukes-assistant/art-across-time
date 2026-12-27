@@ -72,6 +72,12 @@
     "then": "It is all the surviving visual culture of its moment.",
     "now": "It is direct evidence of early symbolic thought."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 3,
+    "why": "It is the oldest work in the table, so no earlier image exists to compare with it."
+   }
   }
  },
  {
@@ -146,6 +152,12 @@
    "human_value": {
     "then": "It is the richest surviving record of a mind then.",
     "now": "It shows that people told stories very long ago."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 1,
+    "why": "A pig with human-like figures tells a story, which is a bigger invention than the Hand stencil."
    }
   }
  },
@@ -222,6 +234,12 @@
     "then": "It is a peak of early human imagination.",
     "now": "It is a shared treasure of humanity."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 35,
+    "why": "Shading and overlapped bodies show movement, but painted animals already existed."
+   }
   }
  },
  {
@@ -296,6 +314,12 @@
    "human_value": {
     "then": "It likely held strong meaning for its makers.",
     "now": "It is important evidence of early belief."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 95,
+    "why": "A carved woman raises a horn, a figure with a symbol and few known models in its time."
    }
   }
  },
@@ -372,6 +396,12 @@
     "then": "It was a great collective cultural work.",
     "now": "It is a treasure that people of every culture value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 170,
+    "why": "Huge animals run around a whole chamber, but painted animals and shading already existed at Chauvet."
+   }
   }
  },
  {
@@ -446,6 +476,12 @@
    "human_value": {
     "then": "It was a major achievement of its people.",
     "now": "It helped to prove that early people made great art."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 147,
+    "why": "Swellings in the rock become bodies and several colours shade them, a rare step beyond flat cave painting."
    }
   }
  },
@@ -522,6 +558,12 @@
     "then": "It expressed identity and belief.",
     "now": "It matters deeply to Aboriginal custodians and to history."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 185,
+    "why": "Slim dressed people with ornaments become the main subject, a clear change from animal painting."
+   }
   }
  },
  {
@@ -596,6 +638,12 @@
    "human_value": {
     "then": "It bound generations to one place.",
     "now": "Almost anyone can feel its human value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 300,
+    "why": "Hand stencils were already more than 50,000 years old, so this wall repeats the oldest idea."
    }
   }
  },
@@ -672,6 +720,12 @@
     "then": "It served state memory and ideology.",
     "now": "It documents the birth of an early state."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 6,
+    "why": "It joins rows, size by status and written names into one royal message, a larger step than cave shading."
+   }
   }
  },
  {
@@ -746,6 +800,12 @@
    "human_value": {
     "then": "It recorded the ideals of a city.",
     "now": "It is a key witness to Sumerian life."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 41,
+    "why": "Rows of small figures tell war and peace in order, but the Narmer Palette used rows first."
    }
   }
  },
@@ -822,6 +882,12 @@
     "then": "It served trade and identity.",
     "now": "It matters as evidence of the Indus world."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 261,
+    "why": "A seated horned figure with animals is a new sacred type, but the stamped seal is a known form."
+   }
   }
  },
  {
@@ -896,6 +962,12 @@
    "human_value": {
     "then": "It gave daily delight to a household.",
     "now": "It offers universal joy in nature."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 19,
+    "why": "A landscape without people becomes the whole subject, which no earlier work in the table does."
    }
   }
  },
@@ -972,6 +1044,12 @@
     "then": "It secured hope for one family.",
     "now": "It gives a warm view of ancient life."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 293,
+    "why": "The scene is lively, but hunting in the marshes was already a standard tomb subject."
+   }
   }
  },
  {
@@ -1046,6 +1124,12 @@
    "human_value": {
     "then": "Its value was private and religious.",
     "now": "It carries an idea of justice that many share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 294,
+    "why": "Scribes copied this judgement scene from a fixed pattern, so it adds less than the Nebamun wall."
    }
   }
  },
@@ -1122,6 +1206,12 @@
     "then": "It served royal power above all.",
     "now": "Its compassion now speaks widely."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 43,
+    "why": "Dying lions show pain with close observation, but hunt scenes and rows were older ideas."
+   }
   }
  },
  {
@@ -1196,6 +1286,12 @@
    "human_value": {
     "then": "It glorified one city and its gods.",
     "now": "It is a shared landmark of urban history."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 190,
+    "why": "Moulded glazed bricks build large animals on a wall, a new method for an old animal subject."
    }
   }
  },
@@ -1272,6 +1368,12 @@
     "then": "It drew on stories that all Greeks knew.",
     "now": "The idea of rest within war is universal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 63,
+    "why": "Exekias replaces battle with a quiet game and inner tension, a new choice for heroes."
+   }
   }
  },
  {
@@ -1346,6 +1448,12 @@
    "human_value": {
     "then": "It served one dynasty's image.",
     "now": "It has strong national and historical value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 273,
+    "why": "Calm rows of peoples with gifts are a new royal message, but the carved rows follow Assyrian models."
    }
   }
  },
@@ -1422,6 +1530,12 @@
     "then": "It consoled one family.",
     "now": "The leap into the unknown is a shared theme."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 193,
+    "why": "A single dive as an image of death is very rare, but the paint method is ordinary."
+   }
   }
  },
  {
@@ -1496,6 +1610,12 @@
    "human_value": {
     "then": "It expressed civic and sacred ideals.",
     "now": "It is widely treasured as world heritage."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 141,
+    "why": "Ordinary riders move in deep overlap on a temple, but processions in relief already existed."
    }
   }
  },
@@ -1572,6 +1692,12 @@
     "then": "It served one noble woman's passage.",
     "now": "It has strong cultural value, mainly in China."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 169,
+    "why": "One silk maps heaven, earth and the underworld around a portrait of the dead woman."
+   }
   }
  },
  {
@@ -1646,6 +1772,12 @@
    "human_value": {
     "then": "It honoured the dead of one culture.",
     "now": "It matters as evidence of Andean achievement."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 197,
+    "why": "One flying figure repeats in changing colours like a system, but woven ritual figures were known."
    }
   }
  },
@@ -1722,6 +1854,12 @@
     "then": "It displayed wealth and learning.",
     "now": "It preserves a memory that many value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 276,
+    "why": "Its deep space and falling horses are bold, but it probably copies an older Greek painting."
+   }
   }
  },
  {
@@ -1796,6 +1934,12 @@
    "human_value": {
     "then": "It served private belief and taste.",
     "now": "It has broad appeal as a window on Rome."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 263,
+    "why": "Life-size figures share the room with the viewer, but the subject and paint method were known."
    }
   }
  },
@@ -1872,6 +2016,12 @@
     "then": "It kept a loved face present.",
     "now": "Anyone can respond to a human face."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 82,
+    "why": "It joins a natural Roman face to an Egyptian mummy, so a real individual looks out from death."
+   }
   }
  },
  {
@@ -1946,6 +2096,12 @@
    "human_value": {
     "then": "It served Buddhist devotion.",
     "now": "Its compassion has wide appeal."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 266,
+    "why": "The soft body and glance are refined, but they develop an existing Buddhist wall tradition."
    }
   }
  },
@@ -2022,6 +2178,12 @@
     "then": "It chiefly served imperial and church power.",
     "now": "Its value is historical more than universal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 282,
+    "why": "Flat frontal figures on gold unite court and church, but late Roman art already used this form."
+   }
   }
  },
  {
@@ -2096,6 +2258,12 @@
    "human_value": {
     "then": "Its value was devotional within one faith.",
     "now": "Outside the faith its value is mostly artistic."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 233,
+    "why": "The two halves of the face show different moods, a new idea inside the known encaustic portrait."
    }
   }
  },
@@ -2172,6 +2340,12 @@
     "then": "It taught political morals to a court.",
     "now": "Its wider value is limited."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 292,
+    "why": "Pose and size show the character of each ruler, but portrait sets of rulers were already known."
+   }
   }
  },
  {
@@ -2246,6 +2420,12 @@
    "human_value": {
     "then": "It served one dynasty's ritual claims.",
     "now": "Its value is chiefly cultural and historical."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 215,
+    "why": "A queen pulls a thorn rope through her tongue, a rare subject with writing inside the scene."
    }
   }
  },
@@ -2322,6 +2502,12 @@
     "then": "It served monastic devotion.",
     "now": "Its religious form limits general reach."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 171,
+    "why": "Lines, birds and knots turn a page of text into pure ornament, a new role for a book page."
+   }
   }
  },
  {
@@ -2396,6 +2582,12 @@
    "human_value": {
     "then": "It honoured an emperor's horse.",
     "now": "The wish for freedom is widely shared."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 216,
+    "why": "A few ink lines alone carry the energy of one horse, but horse portraits were already popular."
    }
   }
  },
@@ -2472,6 +2664,12 @@
     "then": "It served one faith's worship.",
     "now": "Its beauty now reaches beyond that faith."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 232,
+    "why": "It pushes the Lindisfarne type of page further, so its wealth of detail is new but its idea is not."
+   }
   }
  },
  {
@@ -2546,6 +2744,12 @@
    "human_value": {
     "then": "It served Buddhist practice.",
     "now": "It is valued as world heritage."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 254,
+    "why": "The viewer walks past the story on many levels, but the single scenes follow Indian models."
    }
   }
  },
@@ -2622,6 +2826,12 @@
     "then": "It expressed a philosophy of nature.",
     "now": "Its view of nature speaks to many."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 98,
+    "why": "A mountain fills the picture and people almost vanish, which gives landscape a completely new scale."
+   }
   }
  },
  {
@@ -2696,6 +2906,12 @@
    "human_value": {
     "then": "It justified one side's conquest.",
     "now": "It is valuable history for many."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 146,
+    "why": "About 70 metres of stitched pictures and words tell recent history, but story bands were known."
    }
   }
  },
@@ -2772,6 +2988,12 @@
     "then": "It served a courtly literary culture.",
     "now": "Its value is strongest within Japan."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 104,
+    "why": "Removed roofs and tilted rooms show private feeling, a new way to picture a novel."
+   }
   }
  },
  {
@@ -2846,6 +3068,12 @@
    "human_value": {
     "then": "It served a sacred kingship.",
     "now": "It has high national and heritage value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 283,
+    "why": "The endless variation of dancers is impressive, but the type came from older Khmer and Indian art."
    }
   }
  },
@@ -2922,6 +3150,12 @@
     "then": "Laughter at human folly had value.",
     "now": "Comedy about people is universal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 123,
+    "why": "Animals act as people in a joke without any text, which is newer than a grand procession."
+   }
   }
  },
  {
@@ -2996,6 +3230,12 @@
    "human_value": {
     "then": "It guided ritual timing.",
     "now": "It is a rare surviving record of Maya science."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 172,
+    "why": "Pictures and number tables work together to predict the planets, but older Maya books are lost."
    }
   }
  },
@@ -3072,6 +3312,12 @@
     "then": "It recorded and entertained.",
     "now": "It offers a valued view of daily life."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 180,
+    "why": "Crowds, villages and daily work enter an Arabic book, but illustrated copies already existed."
+   }
   }
  },
  {
@@ -3146,6 +3392,12 @@
    "human_value": {
     "then": "It served devotion with human truth.",
     "now": "The grief transcends its faith."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 9,
+    "why": "Heavy bodies share one space and grieve like real people, a turning point for European painting."
    }
   }
  },
@@ -3222,6 +3474,12 @@
     "then": "It served civic and religious devotion.",
     "now": "Its value is closely tied to faith."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 267,
+    "why": "The many small stories are ambitious, but the main figures stay close to the Byzantine form."
+   }
   }
  },
  {
@@ -3296,6 +3554,12 @@
    "human_value": {
     "then": "It spoke to a learned group.",
     "now": "Its value is mostly cultural."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 150,
+    "why": "Six bare trees stand for six men above empty water, a very reduced and personal idea."
    }
   }
  },
@@ -3372,6 +3636,12 @@
     "then": "It served Orthodox devotion.",
     "now": "Its peace appeals beyond that faith."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 218,
+    "why": "Rublev removes the story and keeps three figures in a circle, a new clarity for an old subject."
+   }
   }
  },
  {
@@ -3446,6 +3716,12 @@
    "human_value": {
     "then": "It served a rich patron.",
     "now": "Its picture of the seasons speaks to many."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 129,
+    "why": "Snow and cold peasants become a full scene, a new subject for a prayer book."
    }
   }
  },
@@ -3522,6 +3798,12 @@
     "then": "It recorded two people for their circle.",
     "now": "It gives all viewers an intimate past world."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 27,
+    "why": "Oil light, a mirror and a signed presence turn a private room into a new kind of portrait."
+   }
   }
  },
  {
@@ -3596,6 +3878,12 @@
    "human_value": {
     "then": "It served courtly ideals.",
     "now": "The wish for a paradise is widely shared."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 243,
+    "why": "The story runs from left to right through a dream, but the mountains follow Guo Xi."
    }
   }
  },
@@ -3672,6 +3960,12 @@
     "then": "It served elite learning and pleasure.",
     "now": "It gives wide delight."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 143,
+    "why": "A large pagan nude without a church purpose is new for its time, but the pose comes from Rome."
+   }
   }
  },
  {
@@ -3746,6 +4040,12 @@
    "human_value": {
     "then": "It refined a contemplative culture.",
     "now": "Its value is strongest for East Asian art."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 225,
+    "why": "Hard broken lines push the Chinese model towards flat pattern, a clear but limited step."
    }
   }
  },
@@ -3822,6 +4122,12 @@
     "then": "It served aristocratic display.",
     "now": "Its wonder appeals to children and adults."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 287,
+    "why": "The fenced unicorn is a memorable symbol, but the flower ground and hunt story were common."
+   }
   }
  },
  {
@@ -3896,6 +4202,12 @@
    "human_value": {
     "then": "It served state religion.",
     "now": "It has strong value for Mexican heritage."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 184,
+    "why": "One carved disc holds the ages of the world and the calendar, but Aztec sun discs already existed."
    }
   }
  },
@@ -3972,6 +4284,12 @@
     "then": "It was a private portrait that few people saw.",
     "now": "It is a shared cultural reference."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 55,
+    "why": "Soft edges and a dreamlike landscape make the face seem alive, more new than a quiet heroic scene."
+   }
   }
  },
  {
@@ -4046,6 +4364,12 @@
    "human_value": {
     "then": "It offered art to many buyers.",
     "now": "It serves art history more than daily life."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 152,
+    "why": "Dürer brings measured ideal bodies into engraving, but the bodies follow ancient statues."
    }
   }
  },
@@ -4122,6 +4446,12 @@
     "then": "It served the church with universal force.",
     "now": "It speaks to believers and others."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 65,
+    "why": "The small gap between two hands replaces the usual act of creation, a new and simple device."
+   }
   }
  },
  {
@@ -4196,6 +4526,12 @@
    "human_value": {
     "then": "It honoured learning.",
     "now": "It celebrates reason for everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 164,
+    "why": "It unites thinkers from many times in one deep hall, but it perfects methods others had made."
    }
   }
  },
@@ -4272,6 +4608,12 @@
     "then": "It served royal legitimacy.",
     "now": "Its value is high within Persian culture."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 206,
+    "why": "Faces hide in living rocks and every part moves, but the subject and page follow Persian custom."
+   }
   }
  },
  {
@@ -4346,6 +4688,12 @@
    "human_value": {
     "then": "It chiefly recorded one court.",
     "now": "It carries great value for Nigeria and beyond."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 168,
+    "why": "Cast brass plaques record court life on palace pillars, a rare format with few known models."
    }
   }
  },
@@ -4422,6 +4770,12 @@
     "then": "It honoured common life.",
     "now": "Anyone can feel the season."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 91,
+    "why": "Weather and a wide winter valley become the true subject, more new than the private rooms of Genji."
+   }
   }
  },
  {
@@ -4496,6 +4850,12 @@
    "human_value": {
     "then": "It served royal biography.",
     "now": "Its value is mainly historical."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 194,
+    "why": "Persian, Indian and European methods mix in one rush of action, but court histories already existed."
    }
   }
  },
@@ -4572,6 +4932,12 @@
     "then": "It brought faith into daily life.",
     "now": "Its theme of change reaches many."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 31,
+    "why": "A holy event happens in a dark ordinary room, and a beam of light tells the story."
+   }
   }
  },
  {
@@ -4646,6 +5012,12 @@
    "human_value": {
     "then": "It retold a sacred story with force.",
     "now": "Its theme of resistance matters to many."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 230,
+    "why": "The women work with real force, but Caravaggio had already painted this violent moment."
    }
   }
  },
@@ -4722,6 +5094,12 @@
     "then": "It honoured one civic company.",
     "now": "It is a shared cultural treasure."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 97,
+    "why": "A static group portrait becomes a moving event, a clear break inside one portrait type."
+   }
   }
  },
  {
@@ -4796,6 +5174,12 @@
    "human_value": {
     "then": "It served the royal household.",
     "now": "It asks what seeing is."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 10,
+    "why": "The painter, the mirror and the viewer change places, so the picture questions what a picture is."
    }
   }
  },
@@ -4872,6 +5256,12 @@
     "then": "It was a modest private picture.",
     "now": "It gives simple, wide pleasure."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 237,
+    "why": "The direct glance and simple light are striking, but Dutch painters already made such head studies."
+   }
   }
  },
  {
@@ -4946,6 +5336,12 @@
    "human_value": {
     "then": "It gave courtly delight.",
     "now": "Its love of seasons appeals widely."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 137,
+    "why": "The river becomes a flat abstract pattern on gold, a step beyond earlier screens of the Rinpa school."
    }
   }
  },
@@ -5022,6 +5418,12 @@
     "then": "It served court devotion.",
     "now": "Its value is mainly regional."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 272,
+    "why": "The long face set a new ideal at one court, but the profile portrait was an old form."
+   }
   }
  },
  {
@@ -5096,6 +5498,12 @@
    "human_value": {
     "then": "It served private pleasure.",
     "now": "Its value is light enjoyment."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 249,
+    "why": "A secret joke about desire gets a light new form, but garden scenes were already in fashion."
    }
   }
  },
@@ -5172,6 +5580,12 @@
     "then": "It glorified one faction.",
     "now": "It warns how images make martyrs."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 113,
+    "why": "A murdered politician takes the pose of a dead Christ, a new use of religious form for current news."
+   }
   }
  },
  {
@@ -5246,6 +5660,12 @@
    "human_value": {
     "then": "It honoured the ordinary dead.",
     "now": "It defends human life."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 17,
+    "why": "Nameless victims face a machine-like firing squad, so war loses its hero for the first time here."
    }
   }
  },
@@ -5322,6 +5742,12 @@
     "then": "It expressed a private spirit.",
     "now": "Its wonder and doubt are universal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 148,
+    "why": "A man seen from behind makes the view an inner state, but back figures already existed."
+   }
   }
  },
  {
@@ -5396,6 +5822,12 @@
    "human_value": {
     "then": "It exposed official failure.",
     "now": "Its theme of abandonment endures."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 139,
+    "why": "A recent scandal gets the size of heroic history, but the bodies still follow academic models."
    }
   }
  },
@@ -5472,6 +5904,12 @@
     "then": "It gave art to ordinary buyers.",
     "now": "It speaks across cultures."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 45,
+    "why": "The wave becomes the main actor and Mount Fuji shrinks, with Japanese and European space combined."
+   }
   }
  },
  {
@@ -5546,6 +5984,12 @@
    "human_value": {
     "then": "It opened a new way to remember.",
     "now": "It is important evidence of a turning point."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 2,
+    "why": "Light itself makes the picture and records a living person, but a handmade first scene is a larger invention."
    }
   }
  },
@@ -5622,6 +6066,12 @@
     "then": "It gave affordable delight.",
     "now": "It shares a common human moment."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 182,
+    "why": "Thin black lines turn rain into a visible screen, but earlier prints had tried drawn rain."
+   }
   }
  },
  {
@@ -5696,6 +6146,12 @@
    "human_value": {
     "then": "It honoured the poorest.",
     "now": "Its respect for work is widely valued."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 212,
+    "why": "Poor workers get the calm weight of heroes, but rural labour had long been a subject."
    }
   }
  },
@@ -5772,6 +6228,12 @@
     "then": "It exposed social hypocrisy.",
     "now": "It matters mainly to art and social history."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 33,
+    "why": "A modern woman stares back from a flat, hard-lit body, which breaks the polite rule of the nude."
+   }
   }
  },
  {
@@ -5846,6 +6308,12 @@
    "human_value": {
     "then": "It offered a new way of seeing.",
     "now": "It shares the joy of morning light."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 22,
+    "why": "Quick marks record one moment of light and leave out detail, a new idea of a finished picture."
    }
   }
  },
@@ -5922,6 +6390,12 @@
     "then": "It studied city life.",
     "now": "It gives a shared image of leisure."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 18,
+    "why": "Small separate dots follow a theory of colour, a complete new system for making a picture."
+   }
   }
  },
  {
@@ -5996,6 +6470,12 @@
    "human_value": {
     "then": "It was nearly private then.",
     "now": "It comforts and moves millions."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 49,
+    "why": "Moving lines turn a night sky into feeling, but Van Gogh builds on Impressionist and Japanese models."
    }
   }
  },
@@ -6072,6 +6552,12 @@
     "then": "It was advertising for a night club.",
     "now": "Its value is cultural and pleasant."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 85,
+    "why": "Flat shapes and bold cropping make a street advertisement into modern art, but Chéret came first."
+   }
   }
  },
  {
@@ -6146,6 +6632,12 @@
    "human_value": {
     "then": "It gave shape to private fear.",
     "now": "It names a feeling all people know."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 12,
+    "why": "The whole world bends to one inner fear, so feeling and not sight controls the picture."
    }
   }
  },
@@ -6222,6 +6714,12 @@
     "then": "It asked universal questions.",
     "now": "The questions concern everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 124,
+    "why": "A life cycle reads from right to left in invented colour, but Gauguin had used these parts before."
+   }
   }
  },
  {
@@ -6296,6 +6794,12 @@
    "human_value": {
     "then": "It held one woman's faith and memory.",
     "now": "It gives voice to a person born into slavery."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 75,
+    "why": "A former slave joins Bible stories and real sky events in appliqué, a personal form without close models."
    }
   }
  },
@@ -6372,6 +6876,12 @@
     "then": "It offered pity without a fixed creed.",
     "now": "Everyone can feel for an injured innocent."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 258,
+    "why": "Two boys carry a hurt angel in a plain local landscape, a quiet new image in a familiar style."
+   }
   }
  },
  {
@@ -6446,6 +6956,12 @@
    "human_value": {
     "then": "It served one national movement.",
     "now": "Its value is strongest in India."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 167,
+    "why": "A nation becomes a gentle Hindu goddess in a new Indian style, but nations as women were known."
    }
   }
  },
@@ -6522,6 +7038,12 @@
     "then": "It mattered to a small art circle.",
     "now": "Its value lies mostly in art history."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 29,
+    "why": "Colour no longer describes the face at all, a sharp step beyond Van Gogh and Gauguin."
+   }
   }
  },
  {
@@ -6596,6 +7118,12 @@
    "human_value": {
     "then": "It spoke to an educated elite.",
     "now": "Its joke on slow change has some wide appeal."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 285,
+    "why": "The hidden political joke is clever, but the picture uses the academic Orientalist style without change."
    }
   }
  },
@@ -6672,6 +7200,12 @@
     "then": "It mattered to painters first.",
     "now": "Its value is high for the history of art."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 37,
+    "why": "Bodies and trees become one built structure of colour, the result of a method Cézanne began earlier."
+   }
   }
  },
  {
@@ -6746,6 +7280,12 @@
    "human_value": {
     "then": "It belonged to a small art circle.",
     "now": "It matters to all who study modern art."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 4,
+    "why": "Broken bodies and space end the single viewpoint, the largest change to picture space in the table."
    }
   }
  },
@@ -6822,6 +7362,12 @@
     "then": "It showed poor travellers with respect.",
     "now": "Migration is a theme for all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 109,
+    "why": "Shapes and levels carry the photograph more than any story, a new way to see a news scene."
+   }
   }
  },
  {
@@ -6896,6 +7442,12 @@
    "human_value": {
     "then": "It celebrated love.",
     "now": "It speaks to almost everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 130,
+    "why": "Flat gold pattern swallows two real bodies, but the gold ground comes from Byzantine mosaics."
    }
   }
  },
@@ -6972,6 +7524,12 @@
     "then": "It pleased artists more than the public.",
     "now": "The wonder is easy for anyone to share."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 166,
+    "why": "A sofa in an invented jungle is strange and new, but Rousseau had painted such jungles for years."
+   }
   }
  },
  {
@@ -7046,6 +7604,12 @@
    "human_value": {
     "then": "One collector owned it.",
     "now": "Joy in dance belongs to all people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 52,
+    "why": "Five bodies and three flat colours are enough for a large picture, a radical reduction of the figure."
    }
   }
  },
@@ -7122,6 +7686,12 @@
     "then": "It interested a small circle.",
     "now": "Its value is mainly for art history."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 39,
+    "why": "Objects break into small planes in shallow space, a new language that grows from the Demoiselles."
+   }
   }
  },
  {
@@ -7196,6 +7766,12 @@
    "human_value": {
     "then": "It drew on one village.",
     "now": "Longing for home is widely shared."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 125,
+    "why": "Village memories float at different sizes, a personal dream built with Cubist parts."
    }
   }
  },
@@ -7272,6 +7848,12 @@
     "then": "It spoke to a small group.",
     "now": "Love of animals has wide appeal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 159,
+    "why": "Animals carry feeling through symbolic colour, but Fauvist painters had already freed colour."
+   }
   }
  },
  {
@@ -7346,6 +7928,12 @@
    "human_value": {
     "then": "It amused the public more than it helped.",
     "now": "It matters mostly to modern art."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 28,
+    "why": "One body appears many times in one movement, which joins time-lapse photography with Cubist planes."
    }
   }
  },
@@ -7422,6 +8010,12 @@
     "then": "It spoke to Russian hopes.",
     "now": "Its value is strongest in Russia."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 186,
+    "why": "A red icon horse meets a modern flat scene, but both parts were already known."
+   }
   }
  },
  {
@@ -7496,6 +8090,12 @@
    "human_value": {
     "then": "It was a light experiment.",
     "now": "The humour is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 78,
+    "why": "Many legs and leash lines show speed in a small comic scene, close to motion photographs."
    }
   }
  },
@@ -7572,6 +8172,12 @@
     "then": "It was a private search.",
     "now": "Doubt about the self is common to all."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 199,
+    "why": "The twisted gaze and empty ground are sharp, but Schiele develops his own recent self-portraits."
+   }
   }
  },
  {
@@ -7646,6 +8252,12 @@
    "human_value": {
     "then": "It served one people.",
     "now": "Its value is mainly for Slavic history."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 279,
+    "why": "The night scene is grand, but it returns to nineteenth-century history painting."
    }
   }
  },
@@ -7722,6 +8334,12 @@
     "then": "It spoke for city artists.",
     "now": "City unease is widely known."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 210,
+    "why": "Sharp bodies make the city feel nervous, but Munch had already painted anxious streets."
+   }
   }
  },
  {
@@ -7796,6 +8414,12 @@
    "human_value": {
     "then": "It gave farmers dignity.",
     "now": "It records a lost moment for all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 102,
+    "why": "One portrait works as a sample in a planned record of all social types, a new use of the camera."
    }
   }
  },
@@ -7872,6 +8496,12 @@
     "then": "It served a small poetic circle.",
     "now": "Its puzzle interests many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 25,
+    "why": "A glove, a plaster head and a ball meet without reason, years before Surrealism had a name."
+   }
   }
  },
  {
@@ -7946,6 +8576,12 @@
    "human_value": {
     "then": "It was a private spiritual quest.",
     "now": "It inspires, chiefly those interested in art."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 15,
+    "why": "Spiritual symbols become large pure abstraction, from a private series that began in 1906."
    }
   }
  },
@@ -8022,6 +8658,12 @@
     "then": "It mattered to a small circle.",
     "now": "Its value lies mainly in art theory."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 5,
+    "why": "A single black shape removes every subject from painting, a reduction no earlier work here attempts."
+   }
   }
  },
  {
@@ -8096,6 +8738,12 @@
    "human_value": {
     "then": "It gave Canada an image of its land.",
     "now": "Love of wild places is shared by many."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 257,
+    "why": "Strong flat colour gives the northern land a local style, but it adapts Post-Impressionist methods."
    }
   }
  },
@@ -8172,6 +8820,12 @@
     "then": "It served one army.",
     "now": "It is a lesson in persuasion for everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 297,
+    "why": "The pointing man copies a British poster of 1914, so the idea was only three years old and borrowed."
+   }
   }
  },
  {
@@ -8246,6 +8900,12 @@
    "human_value": {
     "then": "It served private taste.",
     "now": "It has wide sensual appeal and narrow meaning."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 250,
+    "why": "The long simple body is personal, but the lying nude and the African influence were known."
    }
   }
  },
@@ -8322,6 +8982,12 @@
     "then": "It spoke to a tiny group.",
     "now": "Its value is mostly for art history."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 42,
+    "why": "Loose wood shapes with no fixed subject turn relief into free form, a new path for the medium."
+   }
   }
  },
  {
@@ -8396,6 +9062,12 @@
    "human_value": {
     "then": "It honoured ordinary soldiers.",
     "now": "It warns all people about war."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 275,
+    "why": "Blind soldiers form a modern war frieze, but the row design and style are traditional."
    }
   }
  },
@@ -8472,6 +9144,12 @@
     "then": "It served one side in a war.",
     "now": "Its value is mainly for design."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 32,
+    "why": "Pure geometry becomes a direct political message, a new use for abstract shapes."
+   }
   }
  },
  {
@@ -8546,6 +9224,12 @@
    "human_value": {
     "then": "It attacked the politics of its day.",
     "now": "Its view of gender still matters."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 7,
+    "why": "Cut press photographs become a chaotic picture of society, a new method made from other people's images."
    }
   }
  },
@@ -8622,6 +9306,12 @@
     "then": "It was a private work.",
     "now": "Its later meaning concerns all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 115,
+    "why": "A printed oil line and a childlike angel create a new kind of figure, small but very personal."
+   }
   }
  },
  {
@@ -8696,6 +9386,12 @@
    "human_value": {
     "then": "Few people had seen it.",
     "now": "Nature gives calm to everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 51,
+    "why": "Water fills the whole view without a horizon or edge, a step towards painting as an environment."
    }
   }
  },
@@ -8772,6 +9468,12 @@
     "then": "It was made for modern art circles.",
     "now": "It mostly rewards art lovers."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 239,
+    "why": "The flat puzzle of players is brilliant, but it sums up a Cubist method Picasso already owned."
+   }
   }
  },
  {
@@ -8846,6 +9548,12 @@
    "human_value": {
     "then": "It served an artistic theory.",
     "now": "Its general value is moderate."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 176,
+    "why": "Circles and lines work like music, but Kandinsky had made abstract pictures for a decade."
    }
   }
  },
@@ -8922,6 +9630,12 @@
     "then": "It amused a small group.",
     "now": "Its joke at a woman's body limits its value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 94,
+    "why": "Two painted sound holes turn a photographed body into an instrument, a simple new Surrealist trick."
+   }
   }
  },
  {
@@ -8996,6 +9710,12 @@
    "human_value": {
     "then": "It spoke to a small circle.",
     "now": "Play is easy for many to enjoy."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 67,
+    "why": "Small invented creatures fill a room without weight or logic, a new private language of signs."
    }
   }
  },
@@ -9072,6 +9792,12 @@
     "then": "It gave buyers calm scenes.",
     "now": "Weather and quiet have wide appeal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 289,
+    "why": "Snow over a red temple is beautiful, but the print revives the landscape type of Hiroshige."
+   }
   }
  },
  {
@@ -9146,6 +9872,12 @@
    "human_value": {
     "then": "It interested the New York art world.",
     "now": "Wonder at a flower is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 83,
+    "why": "One flower grows to the size of a landscape, a new scale that also learns from close-up photographs."
    }
   }
  },
@@ -9222,6 +9954,12 @@
     "then": "It served a small avant-garde.",
     "now": "Its value is highest in Brazil."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 50,
+    "why": "A giant foot and tiny head give Brazil its own modern figure, not a copy of a European one."
+   }
   }
  },
  {
@@ -9296,6 +10034,12 @@
    "human_value": {
     "then": "It was a tribute to one friend.",
     "now": "Its interest is mainly visual."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 119,
+    "why": "Numbers and names replace a face as a portrait of a poet, a new American form of likeness."
    }
   }
  },
@@ -9372,6 +10116,12 @@
     "then": "It amused a small circle.",
     "now": "Its lesson about images helps everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 13,
+    "why": "A painted pipe and a sentence that denies it make language itself the subject of a picture."
+   }
   }
  },
  {
@@ -9446,6 +10196,12 @@
    "human_value": {
     "then": "It sold luxury.",
     "now": "It gives an image of independence to some."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 241,
+    "why": "Chrome-smooth style presents a modern woman in control, but the forms soften known Cubism."
    }
   }
  },
@@ -9522,6 +10278,12 @@
     "then": "It offered order to a few.",
     "now": "Its value is mostly in design."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 38,
+    "why": "Three primary colours and black lines form a complete system, which he had developed since 1920."
+   }
   }
  },
  {
@@ -9596,6 +10358,12 @@
    "human_value": {
     "then": "It reflected a national self-image.",
     "now": "It prompts talk of identity."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 204,
+    "why": "Two plain farmers become a national riddle, but the hard style comes from Northern Renaissance panels."
    }
   }
  },
@@ -9672,6 +10440,12 @@
     "then": "It was a clever private vision.",
     "now": "Everyone thinks about time."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 54,
+    "why": "Exact academic painting gives soft watches the force of fact, a new way to show dream logic."
+   }
   }
  },
  {
@@ -9746,6 +10520,12 @@
    "human_value": {
     "then": "It spoke for soldiers.",
     "now": "It warns all people about war."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 228,
+    "why": "The modern dead fill an altarpiece, but the triptych and its horror come from Grünewald."
    }
   }
  },
@@ -9822,6 +10602,12 @@
     "then": "It was a small street scene.",
     "now": "Chance is a part of every life."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 110,
+    "why": "A jump is caught just before it ends, which made the exact instant a goal for photography."
+   }
   }
  },
  {
@@ -9896,6 +10682,12 @@
    "human_value": {
     "then": "It cheered people during the Depression.",
     "now": "Work and friendship concern everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 271,
+    "why": "Workers eat above the city in a planned publicity image, a bold scene in a normal news style."
    }
   }
  },
@@ -9972,6 +10764,12 @@
     "then": "It gave workers a grand image.",
     "now": "It speaks to all who work."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 160,
+    "why": "Factory machines gain the scale of sacred myth, but Mexican murals had already set the method."
+   }
   }
  },
  {
@@ -10046,6 +10844,12 @@
    "human_value": {
     "then": "It gave Black Americans a proud history.",
     "now": "It opens that history to all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 133,
+    "why": "Silhouettes and rings of light join African and modern forms, a new style for Black history."
    }
   }
  },
@@ -10122,6 +10926,12 @@
     "then": "It spoke for people without work.",
     "now": "Protest for bread concerns everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 220,
+    "why": "Many exact faces fill a protest on sackcloth, but the social mural idea came from Mexico."
+   }
   }
  },
  {
@@ -10196,6 +11006,12 @@
    "human_value": {
     "then": "It gave dignity to village women.",
     "now": "The limits on women concern many societies."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 248,
+    "why": "Indian women appear in still, earthy colour, a blend of Gauguin and Ajanta with a new viewpoint."
    }
   }
  },
@@ -10272,6 +11088,12 @@
     "then": "It helped people in need.",
     "now": "It builds empathy."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 262,
+    "why": "The worried mother became a model for social photography, but the pose repeats the Madonna."
+   }
   }
  },
  {
@@ -10346,6 +11168,12 @@
    "human_value": {
     "then": "It brought a distant war close.",
     "now": "The doubt about its truth lowers its value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 99,
+    "why": "The camera seems to catch the instant of death in battle, a view older war pictures could not give."
    }
   }
  },
@@ -10422,6 +11250,12 @@
     "then": "It defended civilians.",
     "now": "It warns all people about war."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 34,
+    "why": "Cubist fragments become a giant public protest against bombing, a new purpose for a known language."
+   }
   }
  },
  {
@@ -10496,6 +11330,12 @@
    "human_value": {
     "then": "It worked through private pain.",
     "now": "It helps viewers name their own."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 64,
+    "why": "Two selves share one open blood system, a new way to show divorce and mixed identity."
    }
   }
  },
@@ -10572,6 +11412,12 @@
     "then": "It told a story that others ignored.",
     "now": "Migration is a shared human story."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 128,
+    "why": "Sixty numbered panels with captions tell one people's migration, a new form between painting and film."
+   }
   }
  },
  {
@@ -10646,6 +11492,12 @@
    "human_value": {
     "then": "It offered calm in a war year.",
     "now": "Awe at the sky is shared by all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 264,
+    "why": "The planned tone control is exceptional, but the grand landscape photograph was already established."
    }
   }
  },
@@ -10722,6 +11574,12 @@
     "then": "It rallied people against invasion.",
     "now": "State propaganda limits its wider value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 298,
+    "why": "The mother with the oath is forceful, but the call to join copies older recruiting posters."
+   }
   }
  },
  {
@@ -10796,6 +11654,12 @@
    "human_value": {
     "then": "It reflected wartime unease.",
     "now": "Its feeling is widely shared."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 157,
+    "why": "Modern loneliness gets a clear image in glass and electric light, but Hopper had used the theme before."
    }
   }
  },
@@ -10872,6 +11736,12 @@
     "then": "It gave a worker respect.",
     "now": "Equal dignity concerns everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 173,
+    "why": "A cleaner before a flag answers a famous painting with a photograph, a sharp new form of criticism."
+   }
   }
  },
  {
@@ -10946,6 +11816,12 @@
    "human_value": {
     "then": "It gave joy to a small circle.",
     "now": "Its rhythm is easy for many to enjoy."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 69,
+    "why": "Coloured blocks give the strict grid a moving city beat, a late change to his own system."
    }
   }
  },
@@ -11022,6 +11898,12 @@
     "then": "It spoke for Afro-Cuban culture.",
     "now": "Its view of empire has wide value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 48,
+    "why": "Bodies, masks and sugar cane merge, so Afro-Cuban belief takes over the language of Cubism."
+   }
   }
  },
  {
@@ -11096,6 +11978,12 @@
    "human_value": {
     "then": "It questioned who sets the centre.",
     "now": "Its question about power concerns all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 60,
+    "why": "A map with south at the top changes a political view with one simple act."
    }
   }
  },
@@ -11172,6 +12060,12 @@
     "then": "It served one company.",
     "now": "Many women around the world claim it."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 290,
+    "why": "The strong worker is clear, but the poster uses the normal style of factory notices."
+   }
   }
  },
  {
@@ -11246,6 +12140,12 @@
    "human_value": {
     "then": "It united one nation.",
     "now": "It honours effort, and its meaning is national."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 274,
+    "why": "Six men form a natural monument, but the triangle design and the flag subject are traditional."
    }
   }
  },
@@ -11322,6 +12222,12 @@
     "then": "It retold a national legend.",
     "now": "The outsider theme travels well."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 89,
+    "why": "A flat black square becomes a helmet in open bush, which gives an old legend a modern sign."
+   }
   }
  },
  {
@@ -11396,6 +12302,12 @@
    "human_value": {
     "then": "It showed one neighbour with respect.",
     "now": "Longing and effort are common to all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 242,
+    "why": "The empty field creates quiet tension, but exact rural realism was already an American tradition."
    }
   }
  },
@@ -11472,6 +12384,12 @@
     "then": "It mattered to the art world.",
     "now": "Its value outside art is limited."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 8,
+    "why": "Poured lines cover the canvas without a centre, so the act of painting becomes the picture."
+   }
   }
  },
  {
@@ -11546,6 +12464,12 @@
    "human_value": {
     "then": "It interested the art world.",
     "now": "Its image of women remains disputed."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 106,
+    "why": "Violent abstract marks build and destroy a woman at once, a new mix of two opposed methods."
    }
   }
  },
@@ -11622,6 +12546,12 @@
     "then": "It mattered to a few painters.",
     "now": "Its value is mainly for art history."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 40,
+    "why": "Thin paint soaks into raw canvas and becomes one with it, a new method that started colour field art."
+   }
   }
  },
  {
@@ -11696,6 +12626,12 @@
    "human_value": {
     "then": "It decorated homes.",
     "now": "It raises questions on taste and stereotype."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 280,
+    "why": "The blue-green skin is unusual, but the portrait keeps a commercial and exotic formula."
    }
   }
  },
@@ -11772,6 +12708,12 @@
     "then": "It pleased lovers of mathematics.",
     "now": "The puzzle crosses age and culture."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 53,
+    "why": "Three directions of gravity fit into one logical room, a new kind of impossible space."
+   }
   }
  },
  {
@@ -11846,6 +12788,12 @@
    "human_value": {
     "then": "It spoke for a dark time in art circles.",
     "now": "Fear and power concern everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 58,
+    "why": "A calm master portrait becomes a scream behind lines, a new and violent use of an old painting."
    }
   }
  },
@@ -11922,6 +12870,12 @@
     "then": "It interested the New York art world.",
     "now": "Its question about symbols has some wide use."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 11,
+    "why": "The picture is both a flag and a painting of a flag, a new question for all later object art."
+   }
   }
  },
  {
@@ -11996,6 +12950,12 @@
    "human_value": {
     "then": "It amused an art group.",
     "now": "Its view of shopping fits many societies."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 62,
+    "why": "Cut advertisements collect the new consumer world in one room, an early plan for Pop art."
    }
   }
  },
@@ -12072,6 +13032,12 @@
     "then": "It spoke to a small art circle.",
     "now": "Its value is mainly for art theory."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 44,
+    "why": "Repeated house-paint bands refer to nothing outside the canvas, a new and very strict position."
+   }
   }
  },
  {
@@ -12146,6 +13112,12 @@
    "human_value": {
     "then": "It served a small avant-garde.",
     "now": "Its wider value is modest."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 73,
+    "why": "A painting steps off the wall in layers, an important move from flat picture to real space."
    }
   }
  },
@@ -12222,6 +13194,12 @@
     "then": "It recorded a man at a memorial.",
     "now": "It inspires some people and offends others."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 277,
+    "why": "The strong crop made an icon later, but the photograph itself is an ordinary press portrait."
+   }
   }
  },
  {
@@ -12296,6 +13274,12 @@
    "human_value": {
     "then": "It moved museum visitors.",
     "now": "Quiet feeling is open to all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 195,
+    "why": "The floating colours are intense, but Rothko had used this arrangement since about 1949."
    }
   }
  },
@@ -12372,6 +13356,12 @@
     "then": "It interested a small public.",
     "now": "The effect works on any eye."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 66,
+    "why": "Squares narrow until the flat surface seems to bend, a new art of pure eye response."
+   }
   }
  },
  {
@@ -12446,6 +13436,12 @@
    "human_value": {
     "then": "It commented on mass life.",
     "now": "Its value is mostly cultural commentary."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 14,
+    "why": "Thirty-two near-equal cans bring the supermarket shelf into art and remove the personal touch."
    }
   }
  },
@@ -12522,6 +13518,12 @@
     "then": "It spoke to a public in mourning.",
     "now": "The cost of fame concerns many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 36,
+    "why": "A press photograph repeats and fades like a machine print, a new image of fame and death."
+   }
   }
  },
  {
@@ -12596,6 +13598,12 @@
    "human_value": {
     "then": "It amused the art public.",
     "now": "Its value is mostly visual and ironic."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 77,
+    "why": "One comic frame grows to the size of history painting, which makes mass print style the subject."
    }
   }
  },
@@ -12672,6 +13680,12 @@
     "then": "It gave young people their own image.",
     "now": "Joy in dance is shared by all."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 181,
+    "why": "Young dancers in Bamako show their own modern life, but party photography was a known service."
+   }
   }
  },
  {
@@ -12746,6 +13760,12 @@
    "human_value": {
     "then": "It defended a child's rights.",
     "now": "Courage against hate concerns everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 217,
+    "why": "A popular magazine style faces racist violence, new for the artist but simple in form."
    }
   }
  },
@@ -12822,6 +13842,12 @@
     "then": "It joined two traditions of one nation.",
     "now": "Childhood memory has a wide appeal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 116,
+    "why": "Arabic writing, African masks and modern space form one new Sudanese language."
+   }
   }
  },
  {
@@ -12896,6 +13922,12 @@
    "human_value": {
     "then": "It showed a rich private life.",
     "now": "Summer ease has wide appeal."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 158,
+    "why": "A splash without a swimmer makes absence the subject, but the flat Pop manner was known."
    }
   }
  },
@@ -12972,6 +14004,12 @@
     "then": "It spoke hard truth to a divided country.",
     "now": "It warns against hate."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 207,
+    "why": "A bloody street scene puts race war at mural size, but it openly depends on Guernica."
+   }
   }
  },
  {
@@ -13046,6 +14084,12 @@
    "human_value": {
     "then": "Some saw respect, and others saw coldness.",
     "now": "Identity interests everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 222,
+    "why": "Two near-equal girls make a normal portrait feel strange, but Sander had used the plain front view."
    }
   }
  },
@@ -13122,6 +14166,12 @@
     "then": "It served one leader.",
     "now": "Its link to a violent time limits its value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 284,
+    "why": "The young Mao looks almost like a saint, but the painting follows state realism."
+   }
   }
  },
  {
@@ -13196,6 +14246,12 @@
    "human_value": {
     "then": "It showed all people their home.",
     "now": "It belongs to all people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 23,
+    "why": "People see their own world rise above another one, a viewpoint no earlier artist could have."
    }
   }
  },
@@ -13272,6 +14328,12 @@
     "then": "It spoke to a small group.",
     "now": "It gives a shape to deep fears."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 79,
+    "why": "Bone, machine and body become one creature, a new biomechanical world with Surrealist roots."
+   }
   }
  },
  {
@@ -13346,6 +14408,12 @@
    "human_value": {
     "then": "It spoke to the art world.",
     "now": "Its value is mainly for artists."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 131,
+    "why": "Nearly a thousand steel plates move through many styles, a new way to extend one painting."
    }
   }
  },
@@ -13422,6 +14490,12 @@
     "then": "It cheered a city in crisis.",
     "now": "Love of a place is shared by many."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 122,
+    "why": "One heart replaces a word, a small sign that made city branding a visual sentence."
+   }
   }
  },
  {
@@ -13496,6 +14570,12 @@
    "human_value": {
     "then": "It gave simple joy.",
     "now": "Joy in nature is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 251,
+    "why": "Broken strokes of red make a personal rhythm, but colour field and mosaic patterns came first."
    }
   }
  },
@@ -13572,6 +14652,12 @@
     "then": "It carried knowledge of his people.",
     "now": "Respect for the earth concerns all."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 126,
+    "why": "X-ray bodies and power lines turn Anishinaabe stories into a new school of painting."
+   }
   }
  },
  {
@@ -13646,6 +14732,12 @@
    "human_value": {
     "then": "It kept vital knowledge of one people.",
     "now": "It opens a deep view of land to others."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 59,
+    "why": "Several ancestral journeys share one huge canvas, which joins sacred map, story and abstract field."
    }
   }
  },
@@ -13722,6 +14814,12 @@
     "then": "It spoke to art lovers.",
     "now": "Time and beauty concern everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 234,
+    "why": "The airbrushed objects are very sharp, but they revive the old vanitas still life."
+   }
   }
  },
  {
@@ -13796,6 +14894,12 @@
    "human_value": {
     "then": "It gave angry youth a voice.",
     "now": "Its value is mainly in free speech."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 93,
+    "why": "Torn letters hide the eyes of the Queen, so a rough insult becomes a complete graphic style."
    }
   }
  },
@@ -13872,6 +14976,12 @@
     "then": "It promised simple pleasure.",
     "now": "Hope against power has wide appeal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 296,
+    "why": "The heroic group and light sword are iconic, but the design follows older fantasy covers."
+   }
   }
  },
  {
@@ -13946,6 +15056,12 @@
    "human_value": {
     "then": "It gave private thinkers a mirror.",
     "now": "It warns against worship of leaders."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 155,
+    "why": "Official words block the open sky, so state language becomes the real subject of a landscape."
    }
   }
  },
@@ -14022,6 +15138,12 @@
     "then": "It gave simple pleasure.",
     "now": "Its pleasure is easy and modest."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 188,
+    "why": "The street climbs at an impossible angle, a fresh view that still follows the city scenes of others."
+   }
   }
  },
  {
@@ -14096,6 +15218,12 @@
    "human_value": {
     "then": "It gave Black sitters dignity.",
     "now": "Pride in the self is widely shared."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 219,
+    "why": "A cool life-size self-portrait meets a white ground, with new confidence but a known format."
    }
   }
  },
@@ -14172,6 +15300,12 @@
     "then": "It gave Black viewers a place in myth.",
     "now": "The wish for home is universal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 201,
+    "why": "Black cut paper figures take over a Greek epic, but Bearden had used this collage method for years."
+   }
   }
  },
  {
@@ -14246,6 +15380,12 @@
    "human_value": {
     "then": "It spoke to the art world.",
     "now": "Roles for women concern many people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 20,
+    "why": "The artist acts as a film character that never existed, so the photograph records an invented self."
    }
   }
  },
@@ -14322,6 +15462,12 @@
     "then": "It spoke to a small group.",
     "now": "Anger in war is a shared theme."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 111,
+    "why": "Scribbles and a red cloud stand for epic death, so writing nearly replaces the image of war."
+   }
   }
  },
  {
@@ -14396,6 +15542,12 @@
    "human_value": {
     "then": "It offered calm to a small group.",
     "now": "Time concerns everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 138,
+    "why": "Each brush mark continues until the paint ends, so time itself makes the pattern."
    }
   }
  },
@@ -14472,6 +15624,12 @@
     "then": "It spoke for peace in simple form.",
     "now": "Peace is a wish of all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 244,
+    "why": "A bright invented beast carries a protest, but its flower forms come from Ukrainian folk painting."
+   }
   }
  },
  {
@@ -14546,6 +15704,12 @@
    "human_value": {
     "then": "It made people question easy beliefs.",
     "now": "False certainty concerns everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 26,
+    "why": "Anonymous sentences on street posters leave the image out completely and make the reader the subject."
    }
   }
  },
@@ -14622,6 +15786,12 @@
     "then": "It showed a strange nation to itself.",
     "now": "Calm in disaster is a wide theme."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 174,
+    "why": "A fireman buys a pumpkin near a burning house, a new dry humour for colour photography."
+   }
   }
  },
  {
@@ -14696,6 +15866,12 @@
    "human_value": {
     "then": "It amused a small circle.",
     "now": "Its use for others is small."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 46,
+    "why": "Urine changes metal paint into abstract stains, a rude new method that mocks the poured line."
    }
   }
  },
@@ -14772,6 +15948,12 @@
     "then": "It served family life.",
     "now": "Useful beauty has wide appeal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 226,
+    "why": "The free colour rhythm is strong, but the quilt continues a family method from earlier generations."
+   }
   }
  },
  {
@@ -14846,6 +16028,12 @@
    "human_value": {
     "then": "It gave fans a shared sign.",
     "now": "A star's signal gives quiet wonder."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 103,
+    "why": "A chart of star signals becomes a cover without a name, but the image came from a science book."
    }
   }
  },
@@ -14922,6 +16110,12 @@
     "then": "It showed Seri life with respect.",
     "now": "Change in old cultures concerns many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 211,
+    "why": "A woman in old dress carries a tape player through the desert, a new picture of two times."
+   }
   }
  },
  {
@@ -14996,6 +16190,12 @@
    "human_value": {
     "then": "It offered peace to a few.",
     "now": "Quiet attention can help anyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 183,
+    "why": "Pale bands reduce painting to near silence, but Martin had used such grids since the 1960s."
    }
   }
  },
@@ -15072,6 +16272,12 @@
     "then": "It spoke mainly to painters.",
     "now": "Its honesty has some wider value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 151,
+    "why": "A crude smoking hand takes the place of high abstraction, a break he had made ten years before."
+   }
   }
  },
  {
@@ -15146,6 +16352,12 @@
    "human_value": {
     "then": "It gave light pleasure.",
     "now": "Its gentle joke is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 255,
+    "why": "Inflated bodies are easy to recognise, but this work repeats a style from the 1950s and 1960s."
    }
   }
  },
@@ -15222,6 +16434,12 @@
     "then": "It gave a Black artist a strong voice.",
     "now": "Its energy reaches many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 86,
+    "why": "Street writing, anatomy and paint meet inside one open head, a new voice in gallery painting."
+   }
   }
  },
  {
@@ -15296,6 +16514,12 @@
    "human_value": {
     "then": "It joined two cultures in hard times.",
     "now": "Borders concern all people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 71,
+    "why": "Afghan embroiderers make a world map from flags, so the artist gives the design away to politics and others."
    }
   }
  },
@@ -15372,6 +16596,12 @@
     "then": "It faced a painful past.",
     "now": "Memory of mass murder concerns everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 114,
+    "why": "A Nazi hall becomes a memorial for a Jewish woman, with ash and straw as part of the meaning."
+   }
   }
  },
  {
@@ -15446,6 +16676,12 @@
    "human_value": {
     "then": "It mourned one man among friends.",
     "now": "Fair treatment by police concerns all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 213,
+    "why": "A quick wall drawing records police violence, but its signs belong to his existing style."
    }
   }
  },
@@ -15522,6 +16758,12 @@
     "then": "It spoke for victims of violence.",
     "now": "The cry against cruelty is universal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 291,
+    "why": "The crying face is powerful, but the title and form openly return to Munch."
+   }
   }
  },
  {
@@ -15596,6 +16838,12 @@
    "human_value": {
     "then": "It gave a private memory form.",
     "now": "Joy in nature is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 252,
+    "why": "The dense blue and yellow field is rich, but gesture painting was thirty years old."
    }
   }
  },
@@ -15672,6 +16920,12 @@
     "then": "It excited young readers.",
     "now": "Its fear of ruined cities is widely shared."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 178,
+    "why": "Film-like detail and speed changed comic design, but the cover uses known science fiction signs."
+   }
   }
  },
  {
@@ -15746,6 +17000,12 @@
    "human_value": {
     "then": "It gave young people work and history.",
     "now": "Shared public history helps many groups."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 135,
+    "why": "Hundreds of young people paint a missing history of California along a river channel."
    }
   }
  },
@@ -15822,6 +17082,12 @@
     "then": "It offered a private vision.",
     "now": "Closeness before death is a shared theme."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 191,
+    "why": "The bone-like world is personal, but it continues Surrealist ruins with old master light."
+   }
   }
  },
  {
@@ -15896,6 +17162,12 @@
    "human_value": {
     "then": "It raised sympathy for refugees.",
     "now": "Its use without her clear consent lowers its value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 278,
+    "why": "The eyes hold every viewer, but the form is a classic close portrait for a magazine."
    }
   }
  },
@@ -15972,6 +17244,12 @@
     "then": "It spoke about German division.",
     "now": "Its value is mainly historical."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 208,
+    "why": "A nightclub becomes a stage for divided Germany, but the crowded satire follows Dix and Guttuso."
+   }
   }
  },
  {
@@ -16046,6 +17324,12 @@
    "human_value": {
     "then": "It exposed torture.",
     "now": "It warns against cruel power."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 202,
+    "why": "Raw scraped canvas makes hired killers face the viewer, a new use of the heroic figure."
    }
   }
  },
@@ -16122,6 +17406,12 @@
     "then": "Some sitters seemed mocked.",
     "now": "It keeps a record of ordinary leisure."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 179,
+    "why": "Daylight flash and hard colour turn an ordinary beach holiday into sharp social comment."
+   }
   }
  },
  {
@@ -16196,6 +17486,12 @@
    "human_value": {
     "then": "They gave makers income and a voice.",
     "now": "They show how war enters the home."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 84,
+    "why": "Tanks and helicopters enter an old carpet pattern, so a home craft becomes a war report."
    }
   }
  },
@@ -16272,6 +17568,12 @@
     "then": "It spoke to Indian spiritual life.",
     "now": "A sense of origin has some wide appeal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 260,
+    "why": "The black circle gives Indian thought a clear abstract form, but tantric diagrams used it earlier."
+   }
   }
  },
  {
@@ -16346,6 +17648,12 @@
    "human_value": {
     "then": "It interested the New York scene.",
     "now": "City stress is widely known."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 189,
+    "why": "A man in a suit twists between dance and death, a new image taken from staged photographs."
    }
   }
  },
@@ -16422,6 +17730,12 @@
     "then": "It spoke for people without freedom.",
     "now": "Resistance to tyranny is a wide theme."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 221,
+    "why": "Joined small sheets show unity after prison, but the large black and white protest recalls Guernica."
+   }
   }
  },
  {
@@ -16496,6 +17810,12 @@
    "human_value": {
     "then": "It tried to protect a community.",
     "now": "Care for neighbours has wide value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 175,
+    "why": "A simple line gives a public health warning without permission, a direct new use of a city wall."
    }
   }
  },
@@ -16572,6 +17892,12 @@
     "then": "It gave a survivor's story to many readers.",
     "now": "It teaches the cost of hatred."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 56,
+    "why": "Mice and cats tell a survivor's true story, a new weight of subject for the comic book."
+   }
   }
  },
  {
@@ -16646,6 +17972,12 @@
    "human_value": {
     "then": "It showed hidden workers.",
     "now": "Fair labour concerns everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 238,
+    "why": "Thousands of miners look like an ancient scene, but social photography at this scale had models."
    }
   }
  },
@@ -16722,6 +18054,12 @@
     "then": "It showed one famous man.",
     "now": "A hidden self is a common theme."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 246,
+    "why": "Camouflage over his own face is a clever idea, but the silkscreen portrait was already his formula."
+   }
   }
  },
  {
@@ -16796,6 +18134,12 @@
    "human_value": {
     "then": "It questioned heroes for its readers.",
     "now": "Doubt about power has wide use."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 140,
+    "why": "A blood mark on a smiling badge starts the story on the cover, a new design for comics."
    }
   }
  },
@@ -16872,6 +18216,12 @@
     "then": "It showed dignity under apartheid.",
     "now": "The need for comfort is universal."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 214,
+    "why": "Prayer inside a commuter train shows Black life without the usual news image of conflict."
+   }
   }
  },
  {
@@ -16946,6 +18296,12 @@
    "human_value": {
     "then": "It asked a few viewers to remember.",
     "now": "The duty to remember concerns all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 107,
+    "why": "A dull empty room gains horror only from its title, a new way to paint what cannot be shown."
    }
   }
  },
@@ -17022,6 +18378,12 @@
     "then": "They kept contact when speech was dangerous.",
     "now": "The memory of missing people concerns all."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 68,
+    "why": "Folded pictures travel by post past borders, and the envelope becomes part of the work."
+   }
   }
  },
  {
@@ -17096,6 +18458,12 @@
    "human_value": {
     "then": "It fought stigma and mourned the dead.",
     "now": "It dignifies loss for everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 30,
+    "why": "Thousands of families make one growing memorial from cloth, a new public form for private loss."
    }
   }
  },
@@ -17172,6 +18540,12 @@
     "then": "It divided people sharply.",
     "now": "It opens debate on faith and freedom."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 100,
+    "why": "Beautiful golden light comes from urine, so the title and the image fight each other."
+   }
   }
  },
  {
@@ -17246,6 +18620,12 @@
    "human_value": {
     "then": "It helped a movement that saved lives.",
     "now": "To speak against neglect helps everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 136,
+    "why": "A small equation and a changed Nazi sign turn design into a fast activist tool."
    }
   }
  },
@@ -17322,6 +18702,12 @@
     "then": "It interested critics.",
     "now": "Its question about ownership has some use."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 21,
+    "why": "A photograph of another artist's photograph becomes a new work, which attacks the idea of originality itself."
+   }
   }
  },
  {
@@ -17396,6 +18782,12 @@
    "human_value": {
     "then": "It gave a Black child a dream of freedom.",
     "now": "The wish to fly free is universal."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 74,
+    "why": "A painted story, written words and a quilt border join in one format she created."
    }
   }
  },
@@ -17472,6 +18864,12 @@
     "then": "It showed a family moment.",
     "now": "Love and distance concern every parent."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 161,
+    "why": "A turned head hides the portrait, but Richter had painted from photographs since the 1960s."
+   }
   }
  },
  {
@@ -17546,6 +18944,12 @@
    "human_value": {
     "then": "It turned private grief into a story.",
     "now": "The stages of life concern all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 265,
+    "why": "The moonlit figures feel strange, but the dance of life subject recalls Munch and Goya."
    }
   }
  },
@@ -17622,6 +19026,12 @@
     "then": "It defended women's rights.",
     "now": "It moves many people, and others oppose it."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 118,
+    "why": "Magazine image and accusing text split a face, a new weapon made from advertising style."
+   }
   }
  },
  {
@@ -17696,6 +19106,12 @@
    "human_value": {
     "then": "It showed courage to the world.",
     "now": "It speaks for freedom everywhere."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 268,
+    "why": "The man's act is unique, but the photograph itself is a distant standard news view."
    }
   }
  },
@@ -17772,6 +19188,12 @@
     "then": "It gave a city a free gift.",
     "now": "Peace and play are shared wishes."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 286,
+    "why": "The wall is full of joy, but the linked figures repeat a sign system he had used for years."
+   }
   }
  },
  {
@@ -17846,6 +19268,12 @@
    "human_value": {
     "then": "It amused the art world.",
     "now": "Its lesson about advertising has some use."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 105,
+    "why": "A cigarette advertisement returns without its words, but Levine and Prince had already copied photographs."
    }
   }
  },
@@ -17922,6 +19350,12 @@
     "then": "It laughed at fading power.",
     "now": "It holds memory of the Cold War."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 187,
+    "why": "A political kiss gains a love slogan on the Berlin Wall, but the image copies a press photograph."
+   }
   }
  },
  {
@@ -17996,6 +19430,12 @@
    "human_value": {
     "then": "It asked people to care for Earth.",
     "now": "It belongs to all people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 24,
+    "why": "The whole Earth becomes less than one pixel, a new idea of a portrait without any detail."
    }
   }
  },
@@ -18072,6 +19512,12 @@
     "then": "It honoured Black Americans.",
     "now": "To belong in a nation is a wide concern."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 90,
+    "why": "Two changed colours give the American flag a Black identity, a small act that depends on a known sign."
+   }
   }
  },
  {
@@ -18146,6 +19592,12 @@
    "human_value": {
     "then": "It gave the artist comfort.",
     "now": "Simple delight is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 227,
+    "why": "The dotted pumpkin is unmistakable, but Kusama had worked with both dots and pumpkins for decades."
    }
   }
  },
@@ -18222,6 +19674,12 @@
     "then": "It gave Black women a full voice.",
     "now": "Love and power concern every home."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 96,
+    "why": "One kitchen table becomes a stage for a whole life, a new union of staged image and story."
+   }
   }
  },
  {
@@ -18296,6 +19754,12 @@
    "human_value": {
     "then": "It opened talk about women's bodies.",
     "now": "Pride in birth has wide value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 149,
+    "why": "A nude pregnant star breaks a rule of magazine covers, a new subject in a classic pose."
    }
   }
  },
@@ -18372,6 +19836,12 @@
     "then": "It showed a private mood.",
     "now": "A lonely lake touches many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 235,
+    "why": "Reflections turn a film scene into memory, but the method learns from Impressionism and Munch."
+   }
   }
  },
  {
@@ -18446,6 +19916,12 @@
    "human_value": {
     "then": "It spoke for people whom others ignore.",
     "now": "To be seen concerns everyone."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 120,
+    "why": "A borrowed sentence repeats until dirt hides it, so reading itself shows how a person disappears."
    }
   }
  },
@@ -18522,6 +19998,12 @@
     "then": "It unsettled trust in words.",
     "now": "Trust in language concerns all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 16,
+    "why": "Thousands of invented characters look real but say nothing, a complete language without meaning."
+   }
   }
  },
  {
@@ -18596,6 +20078,12 @@
    "human_value": {
     "then": "It questioned beauty rules.",
     "now": "Shame about bodies concerns many people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 153,
+    "why": "A huge self-portrait carries backwards text and heavy flesh, a new female answer to the nude."
    }
   }
  },
@@ -18672,6 +20160,12 @@
     "then": "It questioned war stories.",
     "now": "The silence of the dead concerns everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 145,
+    "why": "Dead soldiers joke in a digital battle scene, so history painting returns as an invented photograph."
+   }
   }
  },
  {
@@ -18746,6 +20240,12 @@
    "human_value": {
     "then": "It gave families shared fun.",
     "now": "It shows how eyes build depth."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 108,
+    "why": "A flat pattern hides a visible solid form, but the method comes from earlier vision research."
    }
   }
  },
@@ -18822,6 +20322,12 @@
     "then": "It gave quiet pleasure.",
     "now": "Sudden loss of control is a common experience."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 156,
+    "why": "More than a hundred shots form one false instant, a new digital craft based on a Hokusai design."
+   }
   }
  },
  {
@@ -18896,6 +20402,12 @@
    "human_value": {
     "then": "It offered calm to a few.",
     "now": "Every coast culture knows this view."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 112,
+    "why": "Half sea and half air could show any time in history, but this image belongs to a long series."
    }
   }
  },
@@ -18972,6 +20484,12 @@
     "then": "It raised money and awareness.",
     "now": "Doubt about help for the child limits its value."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 269,
+    "why": "The bird behind the child is a terrible new image, but the form is direct news photography."
+   }
   }
  },
  {
@@ -19046,6 +20564,12 @@
    "human_value": {
     "then": "It honoured her land.",
     "now": "Joy after rain is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 142,
+    "why": "Large layered dots create Country as one field of colour, a sharp personal change in desert painting."
    }
   }
  },
@@ -19122,6 +20646,12 @@
     "then": "It questioned views from both sides.",
     "now": "Freedom and faith concern many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 134,
+    "why": "Persian poetry covers a face divided by a gun, a new image between belief, body and power."
+   }
   }
  },
  {
@@ -19196,6 +20726,12 @@
    "human_value": {
     "then": "Some Black artists objected to it.",
     "now": "It teaches the cruelty behind polite stories."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 61,
+    "why": "Polite cut-paper outlines show the violence of slavery, so an old parlour craft attacks its own past."
    }
   }
  },
@@ -19272,6 +20808,12 @@
     "then": "It spoke for one generation.",
     "now": "Family and pressure concern many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 198,
+    "why": "Thin red lines join blank family faces, a new state portrait built from old studio photographs."
+   }
   }
  },
  {
@@ -19346,6 +20888,12 @@
    "human_value": {
     "then": "It interested art lovers.",
     "now": "Respect for real bodies has wide value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 256,
+    "why": "The heavy body receives patient attention, but Freud had painted nudes in this way for decades."
    }
   }
  },
@@ -19422,6 +20970,12 @@
     "then": "It troubled a small group.",
     "now": "What people keep or destroy concerns all."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 76,
+    "why": "The artist destroys a real ancient object in three frames, so loss becomes the artwork."
+   }
   }
  },
  {
@@ -19496,6 +21050,12 @@
    "human_value": {
     "then": "It carried a dangerous memory.",
     "now": "Laughter under pressure is widely known."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 205,
+    "why": "The same laughing man faces a mock firing squad, a new mask with borrowed designs from Goya and Manet."
    }
   }
  },
@@ -19572,6 +21132,12 @@
     "then": "It gave the public a new view of space.",
     "now": "Wonder at stars belongs to all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 80,
+    "why": "Data in three filters becomes a coloured landscape in space, a new role for the telescope."
+   }
   }
  },
  {
@@ -19646,6 +21212,12 @@
    "human_value": {
     "then": "It divided people of faith.",
     "now": "It opens a talk on who can be holy."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 92,
+    "why": "A Black Madonna combines glitter, dung and magazine bodies, a new meeting of holy and rude materials."
    }
   }
  },
@@ -19722,6 +21294,12 @@
     "then": "It amused art buyers.",
     "now": "Its value is mainly visual."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 162,
+    "why": "A cartoon mascot rides an old Japanese wave form, but Pop art had already joined such levels."
+   }
   }
  },
  {
@@ -19796,6 +21374,12 @@
    "human_value": {
     "then": "It gave simple calm.",
     "now": "A quiet hill is easy for all to enjoy."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 299,
+    "why": "A green hill under a blue sky is pleasant, but the view and method are completely ordinary."
    }
   }
  },
@@ -19872,6 +21456,12 @@
     "then": "It gave quiet pleasure.",
     "now": "Calm space can speak to anyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 253,
+    "why": "Ink space meets oil light with great control, but his mixed style was already forty years old."
+   }
   }
  },
  {
@@ -19946,6 +21536,12 @@
    "human_value": {
     "then": "It spoke to collectors.",
     "now": "Its value is limited outside art."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 165,
+    "why": "Digital removal makes a river as strict as an abstract painting, a new use of false fact."
    }
   }
  },
@@ -20022,6 +21618,12 @@
     "then": "They made short messages warmer.",
     "now": "They help people share feelings across languages."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 47,
+    "why": "Tiny pixel signs become a shared picture language, but another Japanese phone had an earlier set."
+   }
   }
  },
  {
@@ -20096,6 +21698,12 @@
    "human_value": {
     "then": "It faced South Africa's past.",
     "now": "Shared guilt is a human theme."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 70,
+    "why": "One drawing is erased and changed for film, so old marks stay visible as memory."
    }
   }
  },
@@ -20172,6 +21780,12 @@
     "then": "It showed hidden labour.",
     "now": "Waste concerns all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 223,
+    "why": "Broken ships look like giant sculpture, but Burtynsky extends the industrial landscape tradition."
+   }
   }
  },
  {
@@ -20246,6 +21860,12 @@
    "human_value": {
     "then": "It gave Iran a human face abroad.",
     "now": "Growing up under fear concerns many people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 247,
+    "why": "Plain black shapes tell an Iranian childhood, but Maus had opened this path for comics."
    }
   }
  },
@@ -20322,6 +21942,12 @@
     "then": "It spoke for a generation in change.",
     "now": "Greed and betrayal are shared themes."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 209,
+    "why": "Masked young pioneers replace the apostles, a sharp new satire built on a famous design."
+   }
   }
  },
  {
@@ -20396,6 +22022,12 @@
    "human_value": {
     "then": "Many families found it too painful.",
     "now": "It honours a person whom statistics hide."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 101,
+    "why": "One still frame gives awful calm to a real death, unlike the action that war photographs seek."
    }
   }
  },
@@ -20472,6 +22104,12 @@
     "then": "It gave a free gift to the street.",
     "now": "Hope and loss belong to all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 192,
+    "why": "A child and a balloon make a clear street sign, but the stencil method came from Blek le Rat."
+   }
   }
  },
  {
@@ -20546,6 +22184,12 @@
    "human_value": {
     "then": "It gave quiet to a few.",
     "now": "Wonder at the sky is universal."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 240,
+    "why": "The reversed sky turns stars into black marks, but Celmins had drawn night skies for decades."
    }
   }
  },
@@ -20622,6 +22266,12 @@
     "then": "It amused art viewers.",
     "now": "Its value outside art is small."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 245,
+    "why": "The strange bodies are memorable, but Currin mainly mixes Northern Renaissance style with kitsch."
+   }
   }
  },
  {
@@ -20696,6 +22346,12 @@
    "human_value": {
     "then": "It spoke to art audiences.",
     "now": "Crowds and nations concern many people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 127,
+    "why": "Building plans, flags and marks form one moving crowd, a new map-like space for abstraction."
    }
   }
  },
@@ -20772,6 +22428,12 @@
     "then": "It questioned Brazil's origin story.",
     "now": "The harm of empire concerns many nations."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 81,
+    "why": "A calm tile wall opens to show painted flesh, so the surface itself reveals colonial violence."
+   }
   }
  },
  {
@@ -20846,6 +22508,12 @@
    "human_value": {
     "then": "It spoke about daily need.",
     "now": "Water is a need of all people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 259,
+    "why": "The artist searches for water on Mars, a witty new story in the known style of Kinshasa."
    }
   }
  },
@@ -20922,6 +22590,12 @@
     "then": "It spoke about Black women's bodies.",
     "now": "The harm of beauty rules concerns many people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 117,
+    "why": "Fashion, medical and animal images build a new female body, a wider future for collage."
+   }
   }
  },
  {
@@ -20996,6 +22670,12 @@
    "human_value": {
     "then": "It amused people who knew both systems.",
     "now": "The power of brands concerns many people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 288,
+    "why": "Worker heroes stand beside a drink brand, but the artist had repeated this pair since 1990."
    }
   }
  },
@@ -21072,6 +22752,12 @@
     "then": "It recorded a neglected town.",
     "now": "Family love and illness concern everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 224,
+    "why": "Two women look back as makers of their own record, a fresh position inside documentary portraiture."
+   }
   }
  },
  {
@@ -21146,6 +22832,12 @@
    "human_value": {
     "then": "He gave it to the public through Tate.",
     "now": "Love of trees is easy to share."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 163,
+    "why": "Fifty canvases and computer planning allow one huge outdoor view, but the scene is a traditional subject."
    }
   }
  },
@@ -21222,6 +22914,12 @@
     "then": "It gave Indigenous people the central role.",
     "now": "Who tells history concerns all nations."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 144,
+    "why": "A trickster hero enters a grand wilderness painting and turns colonial history back on itself."
+   }
   }
  },
  {
@@ -21296,6 +22994,12 @@
    "human_value": {
     "then": "It gave hope to many voters.",
     "now": "Its meaning is tied to one country and party."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 281,
+    "why": "The flat colours were quickly famous, but the portrait uses old political poster style."
    }
   }
  },
@@ -21372,6 +23076,12 @@
     "then": "Sale money went to the waste pickers.",
     "now": "Respect for all work helps everyone."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 88,
+    "why": "Waste pickers build their own giant portrait from rubbish, so material, maker and subject become one."
+   }
   }
  },
  {
@@ -21446,6 +23156,12 @@
    "human_value": {
     "then": "It honoured freedom leaders.",
     "now": "The wish for freedom is universal."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 154,
+    "why": "The photographer plays many Black leaders himself, a new use of the self-portrait after Sherman."
    }
   }
  },
@@ -21522,6 +23238,12 @@
     "then": "It joined trade history and craft.",
     "now": "Waste and beauty concern all people."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 57,
+    "why": "Used bottle tops form a soft metal cloth with no fixed shape, a new material and format."
+   }
   }
  },
  {
@@ -21596,6 +23318,12 @@
    "human_value": {
     "then": "It informed the public.",
     "now": "Views on the raid limit its wider value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 236,
+    "why": "The leader sits to the side and the event stays unseen, an unusual choice in an official picture."
    }
   }
  },
@@ -21672,6 +23400,12 @@
     "then": "It gave people joy.",
     "now": "It brings people closer to an animal at risk."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 87,
+    "why": "An animal presses the button, so the author is unclear, but the picture itself is a normal close portrait."
+   }
   }
  },
  {
@@ -21746,6 +23480,12 @@
    "human_value": {
     "then": "It gave a community a grand image.",
     "now": "Pride in daily life has wide appeal."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 203,
+    "why": "Black beauty culture receives the scale and puzzles of Las Meninas, with a hidden cartoon skull."
    }
   }
  },
@@ -21822,6 +23562,12 @@
     "then": "It honoured Nigerian childhood.",
     "now": "Life between two homes is widely known."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 132,
+    "why": "Printed Nigerian images fill the skin and room like memory, a new skin of two cultures."
+   }
   }
  },
  {
@@ -21897,7 +23643,13 @@
   "full": "https://www.designboom.com/twitterimages/uploads/2016/08/eduardo-kobra-world-largest-mural-rio-olympics-designboom-01.jpg",
   "file_page": "https://designboom.com/?p=355209",
   "license": "Image from designboom, rights not checked",
-  "credit": "Eduardo Kobra"
+  "credit": "Eduardo Kobra",
+  "rank": {
+   "originality": {
+    "place": 295,
+    "why": "The five faces reach record size, but the bright pattern repeats Kobra's usual mural style."
+   }
+  }
  },
  {
   "date": "2016",
@@ -21971,6 +23723,12 @@
    "human_value": {
     "then": "It gave protesters courage.",
     "now": "Calm courage speaks to all."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 270,
+    "why": "The calm woman against armed police is striking, but the image follows earlier single-protester photographs."
    }
   }
  },
@@ -22047,6 +23805,12 @@
     "then": "It marked a moment in representation.",
     "now": "Its value is strongest in the United States."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 229,
+    "why": "Grey skin and flat colour change an official portrait, a personal method she already used."
+   }
   }
  },
  {
@@ -22121,6 +23885,12 @@
    "human_value": {
     "then": "It gave many Black visitors pride.",
     "now": "Fair representation has wide value."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 231,
+    "why": "Flowers replace the office behind a president, but Wiley had long used patterned backgrounds."
    }
   }
  },
@@ -22197,6 +23967,12 @@
     "then": "It raised a question for the market.",
     "now": "The debate on machines and art has some use."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 72,
+    "why": "A trained network generates a portrait for sale as art, but its makers used another person's code."
+   }
   }
  },
  {
@@ -22271,6 +24047,12 @@
    "human_value": {
     "then": "It gave protesters public support.",
     "now": "Equal treatment concerns all people."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 121,
+    "why": "A city street becomes one huge official sentence, but painted street slogans were an old protest form."
    }
   }
  },
@@ -22347,6 +24129,12 @@
     "then": "It served buyers and sellers first.",
     "now": "Its example of daily work has some use."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 200,
+    "why": "Thirteen years of daily images become one digital token, new mainly as a way to own art."
+   }
   }
  },
  {
@@ -22422,6 +24210,12 @@
     "then": "It raised a question more than it moved people.",
     "now": "Its value lies in the debate on authorship."
    }
+  },
+  "rank": {
+   "originality": {
+    "place": 177,
+    "why": "Text prompts replace the hand in a prize picture, but the image follows common fantasy style."
+   }
   }
  },
  {
@@ -22496,6 +24290,12 @@
    "human_value": {
     "then": "It joined strangers in play.",
     "now": "Shared work online has wide interest."
+   }
+  },
+  "rank": {
+   "originality": {
+    "place": 196,
+    "why": "Millions of strangers fight for single pixels on one shared picture, but this repeats an event from 2017."
    }
   }
  }

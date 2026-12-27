@@ -23,6 +23,15 @@ Each work has nine criteria. Six are scored "then" (against surviving art up to 
 
 The scores are opinions. Works from 2016 onward have a lasting impact of 0.
 
+## Ranks
+
+`data/rank/originality.tsv` holds the originality rank of each work, best first. The line order is the rank. Each line also names the two neighbours at the time of placement and gives the reason.
+
+- This command shows the table at the end of 1900: `python3 tools/rank.py originality show 1900`.
+- `tools/rank.py` accepts new works only between two named neighbours, and it rejects a batch that drifts to one end of the table.
+- An older work can be added later. No other line changes.
+- Run `python3 tools/rank.py originality merge` last, because it copies the ranks into `data/curated.json`.
+
 To add a work, add a row to `data/curation.tsv`, add its scores to `data/scores.tsv`, then run `tools/resolve.py` and `tools/thumbs.py` from the repository root.
 
 After that, run `tools/ranges.py` and copy the line it prints into `app.js`, so the date notches fit the works again.
