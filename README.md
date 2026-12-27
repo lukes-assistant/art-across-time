@@ -25,11 +25,10 @@ The scores are opinions. Works from 2016 onward have a lasting impact of 0.
 
 ## Ranks
 
-`data/rank/originality.tsv` holds the originality rank of each work, best first. The line order is the rank. Each line also names the two neighbours at the time of placement, gives the reason, and lists the compared works.
+`data/rank/originality.tsv` holds the originality rank of each work, best first. The line order is the rank. Each line also names the two neighbours at the time of placement and gives the reason. `data/rank/originality-steps.jsonl` holds every answer of every agent.
 
-- This command shows the table at the end of 1900: `python3 tools/rank.py originality show 1900`.
-- `python3 tools/rank.py originality next` shows the table and the oldest work without a rank.
-- `python3 tools/rank.py originality place ID RANK COMPARED REASON` saves one work. `COMPARED` holds the current ranks of at least three works, with both new neighbours.
+- `python3 tools/rank_agents.py originality` places each work that has no rank yet, from the oldest to the newest. It starts one new, isolated agent for each work. The agent gets the ordered list of older works and the new work, and returns the updated list and the reason.
+- `python3 tools/rank.py originality show 1900` shows the table at the end of 1900.
 - `python3 tools/rank.py originality check` warns about drift to one end of the table. It does not change a place.
 - An older work can be added later. No other line changes.
 - Run `python3 tools/rank.py originality merge` last, because it copies the ranks into `data/curated.json`.

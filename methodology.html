@@ -21,14 +21,23 @@
     <li>We count only surviving art. New discoveries can change the scores.</li>
   </ul>
   <h2>Originality rank</h2>
-  <p>The rank puts the 300 works in one order, from the most original idea to the least. It compares each work only with the other works on this site. It is separate from the scores, so the two can disagree.</p>
+  <p>The rank puts the 300 works in one order, from the most original idea to the least. Originality means how new the idea or the form of a work was at the time of its creation. The rank is separate from the scores, so the two can disagree.</p>
   <ol>
-    <li>We place the works one at a time, from the oldest to the newest.</li>
-    <li>We compare each work with at least three works that are already in the table. These include its two new neighbours.</li>
-    <li>We write a one-sentence reason and save the place before we look at the next work.</li>
-    <li>The table of a past year is the same order without the newer works. The date control shows it.</li>
+    <li>One AI agent ranks the two earliest works.</li>
+    <li>A new agent, with no memory of the earlier steps, gets the ordered list of all older works and the next work. The list gives the title, maker, date, place and medium of each work.</li>
+    <li>The agent reads the list, writes the reason, puts the work into the list and returns the updated list.</li>
+    <li>The next new agent gets this updated list and the next work. This continues, one work at a time, to the newest work.</li>
   </ol>
-  <p>Every rank must have the same chance in every period. A check warns us if 30 works in a row land too high or too low on average, or if more than 7 of them reach the best tenth. The warning does not change a place.</p>
+  <p>The agents cannot see the scores, an earlier rank, the reasons of other agents or the works that come later. The task tells them to use only what existed at the date of the new work, and to ignore fame and later influence. No person and no program changes a place or a reason.</p>
+  <p>The table of a past year is the same order without the newer works. The date control shows it. Each reason describes the list at the moment when the work was placed. Newer works can now stand between the works that it names.</p>
+  <h3>Limits</h3>
+  <ul>
+    <li>The agents judge from the text and from what they know about art. They do not see the pictures.</li>
+    <li>The agents know later art history. The task forbids them to use it, but we cannot remove it.</li>
+    <li>No one checked the facts in the reasons against a source.</li>
+    <li>For works 3 to 48, the agents also wrote one short comparison with each older work. We then removed this part because it made each step longer. The places stayed.</li>
+    <li>The rank is an opinion. Another run can give a different order.</li>
+  </ul>
   <h2>The nine measures</h2>
   <p>Each graph shows how we define the scores of <em>all</em> art, not only the 300 works. A higher curve means that more art has that score. We chose the exact curve shapes to show each idea. No one measured them.</p>
   <div id="charts"></div>
